@@ -6,6 +6,7 @@
 
 import type Lenis from 'lenis';
 import { initSaved } from './saved';
+import { initHotkeys } from './hotkeys';
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -248,6 +249,7 @@ document.addEventListener('astro:page-load', () => {
   initLangMemory();
   initMenu();
   initSaved();
+  initHotkeys();
   initReveals();
   initCounters();
   initSplits();

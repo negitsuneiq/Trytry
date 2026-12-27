@@ -28,6 +28,11 @@ const cfg = s.saved;
         <p><a class="btn btn-primary" href={href(lang, 'library')}>{s.saved.emptyCta} <span class="arrow" aria-hidden="true">→</span></a></p>
       </div>
 
+      <section class="grp" hidden data-sp-group="progress" aria-labelledby="sp-p">
+        <h2 id="sp-p" class="grp-h"><span class="display h-md">{s.saved.progressHead}</span></h2>
+        <ul class="srows" data-sp-list></ul>
+      </section>
+
       <section class="grp" hidden data-sp-group="courses" aria-labelledby="sp-c">
         <h2 id="sp-c" class="grp-h"><span class="display h-md">{s.saved.coursesHead}</span> <span class="mono muted" data-sp-n></span></h2>
         <ul class="srows" data-sp-list></ul>
@@ -104,6 +109,18 @@ const cfg = s.saved;
     align-items: baseline;
     gap: 14px;
     margin-bottom: 14px;
+  }
+  .sp-done {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .sp-done::before {
+    content: '';
+    width: 90px;
+    height: 7px;
+    border: 1px solid var(--line-strong);
+    background: linear-gradient(var(--accent), var(--accent)) 0 0 / calc(var(--done) * 100%) 100% no-repeat;
   }
   .srows {
     list-style: none;

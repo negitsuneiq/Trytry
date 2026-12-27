@@ -30,7 +30,7 @@ const topicCounts = [...docs.flatMap((d) => d.topics).reduce((m, tp) => m.set(tp
 );
 ---
 
-<Base lang={lang} title={u.name} description={`${u.department}, ${u.name}. ${s.home.docsCount(docs.length)}.`}>
+<Base lang={lang} title={u.name} description={s.universitiesPage.metaDescription(u.name, docs.length, coursesForUniversity(u.slug).length)}>
   <section class="page-top">
     <div class="wrap">
       <div class="head">

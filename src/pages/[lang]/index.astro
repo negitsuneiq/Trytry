@@ -4,6 +4,8 @@ import BinaScene from '../../components/home/BinaScene.astro';
 import DefinitionScene from '../../components/home/DefinitionScene.astro';
 import DepartmentsRail from '../../components/home/DepartmentsRail.astro';
 import LibraryScene from '../../components/home/LibraryScene.astro';
+import PathGrid from '../../components/PathGrid.astro';
+import { studyPaths } from '../../lib/study';
 import QedScene from '../../components/home/QedScene.astro';
 import { t, type Lang } from '../../i18n/strings';
 import { langPaths } from '../../lib/routes';
@@ -19,6 +21,13 @@ const s = t(lang);
     <DefinitionScene lang={lang} />
     <DepartmentsRail lang={lang} />
     <LibraryScene lang={lang} />
+    <section class="start" aria-labelledby="start-h">
+      <div class="wrap">
+        <h2 id="start-h" class="display h-lg">{s.paths.homeTitle}</h2>
+        <p class="lede">{s.paths.homeBody}</p>
+        <PathGrid paths={studyPaths} lang={lang} heading="h3" compact />
+      </div>
+    </section>
     <QedScene lang={lang} />
 
     <aside class="margin" aria-hidden="true">
@@ -58,6 +67,14 @@ const s = t(lang);
   .home:global(.is-staged) :global(.rail-scene) {
     z-index: 3;
   }
+  .start {
+    padding-block: clamp(48px, 7vw, 96px) clamp(24px, 4vw, 48px);
+  }
+  .start .lede {
+    max-width: 56ch;
+    margin: 16px 0 clamp(28px, 4vw, 44px);
+  }
+  .home > .start,
   .home > :global(.library-scene),
   .home > :global(.qed-scene) {
     position: relative;

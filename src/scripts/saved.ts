@@ -6,6 +6,8 @@
 
 export type Kind = 'doc' | 'course';
 type Entry = [id: string, ts: number];
+/** A finished document, with the course it was finished in (for per-course progress without the index). */
+type Done = [id: string, ts: number, course?: string];
 
 /** Snapshot of the last opened document, so the home page can draw its strip without loading the index. */
 export interface Last {
@@ -27,6 +29,8 @@ interface Data {
   c: Entry[];
   /** opened documents, newest first (the first RECENT are "recently viewed") */
   s: Entry[];
+  /** finished documents, newest first */
+  f: Done[];
   /** last opened course */
   lc: Entry | null;
   /** last opened document */
@@ -37,8 +41,9 @@ const KEY = 'ol-list-v1';
 export const SEEN_MAX = 500;
 export const RECENT = 8;
 const LIST_MAX = 500;
+const DONE_MAX = 4000;
 
-const blank = (): Data => ({ v: 1, d: [], c: [], s: [], lc: null, l: null });
+const blank = (): Data => ({ v: 1, d: [], c: [], s: [], f: [], lc: null, l: null });
 let mem: Data | null = null;
 let persistent = true;
 
@@ -56,6 +61,7 @@ function parse(raw: string | null): Data {
       d: entries(o.d, LIST_MAX),
       c: entries(o.c, LIST_MAX),
       s: entries(o.s, SEEN_MAX),
+      f: (entries(o.f, DONE_MAX) as Done[]).map((e) => (typeof e[2] === 'string' ? [e[0], e[1], e[2]] : [e[0], e[1]])),
       lc: entries([o.lc], 1)[0] ?? null,
       l: l && typeof l.i === 'string' && typeof l.t === 'string' ? { i: l.i, t: l.t, c: typeof l.c === 'string' ? l.c : undefined, k: typeof l.k === 'string' ? l.k : undefined } : null,
     };
@@ -117,6 +123,25 @@ export const toggleSaved = (k: Kind, id: string) => {
   return on;
 };
 
+export function setDone(id: string, on: boolean, course?: string): void {
+  const d = read();
+  const rest = d.f.filter((e) => e[0] !== id);
+  d.f = on ? [(course ? [id, Date.now(), course] : [id, Date.now()]) as Done, ...rest].slice(0, DONE_MAX) : rest;
+  write(d);
+  emit();
+}
+/** Course slug → number of finished documents and the time of the latest one, most recent course first. */
+export function courseProgress(d = read()): Map<string, { n: number; at: number }> {
+  const out = new Map<string, { n: number; at: number }>();
+  for (const [, at, course] of d.f) {
+    if (!course) continue;
+    const p = out.get(course);
+    if (p) p.n++;
+    else out.set(course, { n: 1, at });
+  }
+  return out;
+}
+
 export function clearList(): void {
   const d = read();
   d.d = [];
@@ -149,6 +174,10 @@ interface SaveCfg {
   list: string;
   /** "{n} / {m} viewed" */
   seenCount: string;
+  /** "Mark as finished" / "Finished" / "{n} / {m} finished" */
+  done: string;
+  undone: string;
+  doneCount: string;
 }
 let cfgCache: { el: Element; cfg: SaveCfg } | null = null;
 function cfg(): SaveCfg | null {
@@ -191,6 +220,34 @@ export function syncDom(): void {
     if (cnt) cnt.textContent = String(n);
   });
 
+  const done = new Set(data.f.map((e) => e[0]));
+  document.querySelectorAll<HTMLElement>('[data-done]').forEach((b) => {
+    const on = done.has(b.dataset.id ?? '');
+    b.setAttribute('aria-pressed', String(on));
+    b.closest('li')?.toggleAttribute('data-finished', on);
+    const text = b.querySelector<HTMLElement>('[data-done-text]');
+    if (text && c) text.textContent = on ? c.done : c.undone;
+  });
+  const progress = courseProgress(data);
+  document.querySelectorAll<HTMLElement>('[data-course-progress]').forEach((el) => {
+    const total = Number(el.dataset.total) || 0;
+    const n = Math.min(total, progress.get(el.dataset.courseProgress ?? '')?.n ?? 0);
+    el.hidden = n === 0;
+    el.toggleAttribute('data-full', n > 0 && n === total);
+    el.style.setProperty('--done', total ? String(n / total) : '0');
+    const text = el.querySelector<HTMLElement>('[data-progress-text]');
+    if (text && c) text.textContent = c.doneCount.replace('{n}', String(n)).replace('{m}', String(total));
+  });
+  // A study path counts its steps: one is behind you once its suggested course is finished.
+  document.querySelectorAll<HTMLElement>('[data-path-progress]').forEach((el) => {
+    const steps = (JSON.parse(el.dataset.pathProgress!) as [string, number][]).map(([slug, total]) => Math.min(1, (progress.get(slug)?.n ?? 0) / total));
+    const sum = steps.reduce((a, b) => a + b, 0);
+    el.hidden = sum === 0;
+    el.style.setProperty('--done', steps.length ? String(sum / steps.length) : '0');
+    const text = el.querySelector<HTMLElement>('[data-progress-text]');
+    if (text) text.textContent = (el.dataset.text ?? '').replace('{n}', String(steps.filter((x) => x === 1).length)).replace('{m}', String(steps.length));
+  });
+
   const seen = new Set(data.s.map((e) => e[0]));
   let nSeen = 0;
   document.querySelectorAll<HTMLElement>('[data-doc-id]').forEach((r) => {
@@ -199,7 +256,8 @@ export function syncDom(): void {
     if (on && r.closest('[data-course-view]')) nSeen++;
   });
   document.querySelectorAll<HTMLElement>('[data-seen-count]').forEach((p) => {
-    p.hidden = nSeen === 0;
+    // Once something is ticked off, the progress bar says more than "viewed" does.
+    p.hidden = nSeen === 0 || progress.has(p.closest<HTMLElement>('[data-course-view]')?.dataset.courseView ?? '');
     if (c) p.textContent = c.seenCount.replace('{n}', String(nSeen)).replace('{m}', p.dataset.total ?? '');
   });
 }
@@ -241,6 +299,8 @@ export function initSaved(): void {
   if (!wired) {
     wired = true;
     document.addEventListener('click', (e) => {
+      const f = (e.target as Element | null)?.closest<HTMLElement>('[data-done]');
+      if (f?.dataset.id) return setDone(f.dataset.id, f.getAttribute('aria-pressed') !== 'true', f.dataset.course || undefined);
       const b = (e.target as Element | null)?.closest<HTMLElement>('[data-save]');
       if (!b?.dataset.id) return;
       e.preventDefault();

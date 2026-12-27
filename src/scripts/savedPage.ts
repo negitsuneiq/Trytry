@@ -7,7 +7,7 @@ import { BOOKMARK_SVG } from '../lib/saveBtn';
 import { uniShort } from '../lib/cover';
 import { readCfg, loadIndex } from './cards';
 import { readCourseCfg, loadCourses, courseCounts } from './courseCards';
-import { read, setSaved, clearList, onChange, isPersistent, syncDom, RECENT, type Kind } from './saved';
+import { read, courseProgress, setSaved, clearList, onChange, isPersistent, syncDom, RECENT, type Kind } from './saved';
 
 interface Cfg {
   remove: string;
@@ -15,6 +15,7 @@ interface Cfg {
   unsave: string;
   recentCourse: string;
   gone: string;
+  doneCount: string;
   error: string;
 }
 
@@ -30,7 +31,7 @@ export function initSavedPage(): (() => void) | null {
   const cc = readCourseCfg()!;
   const statusEl = $('[data-sp-status]');
   const emptyEl = $('[data-sp-empty]');
-  const groups = Object.fromEntries((['courses', 'docs', 'recent'] as const).map((k) => [k, root.querySelector<HTMLElement>(`[data-sp-group="${k}"]`)!])) as Record<'courses' | 'docs' | 'recent', HTMLElement>;
+  const groups = Object.fromEntries((['progress', 'courses', 'docs', 'recent'] as const).map((k) => [k, root.querySelector<HTMLElement>(`[data-sp-group="${k}"]`)!])) as Record<'progress' | 'courses' | 'docs' | 'recent', HTMLElement>;
   const clearBox = $('[data-sp-clear]');
   const clearBtn = $<HTMLButtonElement>('[data-sp-clear-btn]');
   const confirm = $('[data-sp-confirm]');
@@ -62,6 +63,17 @@ export function initSavedPage(): (() => void) | null {
       `</li>`
     );
   };
+  const progressRow = (slug: string, n: number): string => {
+    const r = courses!.get(slug);
+    if (!r) return '';
+    const done = Math.min(n, r.d);
+    return (
+      `<li><a class="sp-main" href="${card.course}${esc(slug)}/"><span class="sp-t" lang="en">${r.c ? `<span class="sp-code mono">${esc(r.c)}</span>` : ''}${esc(r.t)}</span>` +
+      `<span class="sp-m mono"><span class="sp-done" style="--done:${(done / r.d).toFixed(3)}">${esc(cfg.doneCount.replace('{n}', String(done)).replace('{m}', String(r.d)))}</span><span aria-hidden="true">·</span><span lang="en">${esc(uniShort(r.u, card.unis[r.u]?.[0]))}</span></span></a>` +
+      saveBtn('course', slug) +
+      `</li>`
+    );
+  };
   const rmBtn = (kind: Kind, id: string, name: string) => `<button type="button" class="sp-rm mono" data-sp-rm="${kind}" data-id="${esc(id)}" aria-label="${esc(cfg.remove)}: ${esc(name.replace(/\$/g, ''))}">${esc(cfg.remove)}</button>`;
   const saveBtn = (kind: Kind, id: string) => `<button type="button" class="save sp-save" data-save="${kind}" data-id="${esc(id)}" aria-pressed="false" aria-label="${esc(cfg.save)}">${BOOKMARK_SVG}</button>`;
 
@@ -76,7 +88,7 @@ export function initSavedPage(): (() => void) | null {
   const render = async () => {
     const my = ++token;
     const d = read();
-    const any = d.d.length + d.c.length + d.s.length + (d.lc ? 1 : 0) > 0;
+    const any = d.d.length + d.c.length + d.s.length + d.f.length + (d.lc ? 1 : 0) > 0;
     if (any && !recs) {
       statusEl.hidden = false;
       try {
@@ -96,8 +108,9 @@ export function initSavedPage(): (() => void) | null {
     const keep = act?.closest('[data-sp-group="recent"]') && act.dataset.save ? `[data-sp-group="recent"] [data-save="${act.dataset.save}"][data-id="${act.dataset.id}"]` : null;
     statusEl.hidden = true;
     const nothing = fresh.d.length + fresh.c.length === 0;
-    emptyEl.hidden = !nothing;
+    emptyEl.hidden = !nothing || fresh.f.length > 0;
     clearBox.hidden = nothing;
+    fillGroup('progress', [...courseProgress(fresh)].map(([slug, p]) => progressRow(slug, p.n)).filter(Boolean));
     fillGroup('courses', fresh.c.map((e) => courseRow(e[0], true)), fresh.c.length);
     fillGroup('docs', fresh.d.map((e) => docRow(e[0], true)), fresh.d.length);
     const recent = [

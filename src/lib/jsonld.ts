@@ -1,6 +1,7 @@
 // Structured data (schema.org JSON-LD) for the base layout. Document pages are
 // recognised from their URL, so the page itself needs no extra props.
 import { documents, universityBySlug } from './data';
+import type { Course } from './courses';
 import { LICENSE_INFO } from './schema';
 import { plainTex } from './math';
 import { SITE } from '../site.config';
@@ -39,6 +40,40 @@ export function documentJsonLd(doc: import('./schema').DocumentRecord, url: stri
     ...(doc.description ? { description: doc.description } : {}),
     isBasedOn: doc.source_url,
     ...(uni ? { provider: { '@type': 'CollegeOrUniversity', name: uni.name, url: uni.department_url } } : {}),
+  };
+}
+
+/** The trail above a page's heading: [name, absolute URL] from the outside in. */
+export function breadcrumbJsonLd(trail: [string, string][]) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: trail.map(([name, item], i) => ({ '@type': 'ListItem', position: i + 1, name, item })),
+  };
+}
+
+export function courseJsonLd(course: Course, url: string, description: string) {
+  const uni = universityBySlug.get(course.university);
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Course',
+    name: plainTex(course.title),
+    ...(course.code ? { courseCode: course.code } : {}),
+    description,
+    url,
+    inLanguage: 'en',
+    isAccessibleForFree: true,
+    educationalLevel: course.level === 'graduate' ? 'Graduate' : 'Undergraduate',
+    ...(course.instructors.length ? { author: course.instructors.slice(0, 4).map((name) => ({ '@type': 'Person', name })) } : {}),
+    ...(uni ? { provider: { '@type': 'CollegeOrUniversity', name: uni.name, url: uni.department_url } } : {}),
+  };
+}
+
+export function courseListJsonLd(list: Course[], urlOf: (c: Course) => string) {
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    itemListElement: list.map((c, i) => ({ '@type': 'ListItem', position: i + 1, url: urlOf(c) })),
   };
 }
 

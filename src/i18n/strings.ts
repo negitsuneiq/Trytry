@@ -27,6 +27,7 @@ const en = {
     universities: 'Universities',
     topics: 'Topics',
     courses: 'Courses',
+    paths: 'Study paths',
     about: 'About',
     license: 'Licence & Takedown',
     saved: 'My reading list',
@@ -179,6 +180,7 @@ const en = {
     statusBroken: 'Broken',
     statusRedirected: 'Redirected',
     statusUnchecked: 'Not yet checked',
+    goneNote: 'The university has taken the original page down. The licensed copy stored here is unchanged.',
     similar: 'Similar documents',
     externalNote:
       'This file lives on the university’s own site. Its licence does not let us host a copy, so we only link to it.',
@@ -221,6 +223,8 @@ const en = {
   universitiesPage: {
     title: 'Universities',
     lede: 'The nineteen universities covered by Open Lemma, in ranking order.',
+    metaDescription: (name: string, docs: number, courses: number) =>
+      `${docs} open documents from mathematics at ${name}${courses ? `, in ${courses === 1 ? '1 course' : `${courses} courses`}` : ''}: lecture notes, problem sets and exams.`,
   },
   coursesPage: {
     title: 'Courses',
@@ -275,6 +279,36 @@ const en = {
   topicsPage: {
     title: 'Topics',
     lede: 'Seventeen areas, each mapped to classes of the Mathematics Subject Classification 2020.',
+    metaDescription: (topic: string, docs: number, courses: number, books: number) =>
+      `${topic}: ${docs} free lecture notes, problem sets and exams from leading universities${courses ? `, in ${courses === 1 ? '1 course' : `${courses} courses`}` : ''}${books ? `, plus ${books === 1 ? '1 open book' : `${books} open books`}` : ''}.`,
+  },
+  paths: {
+    lede: 'Nine routes through the courses of the library, in the order they build on each other. Tick off documents as you finish them; your progress stays in this browser.',
+    steps: (n: number) => (n === 1 ? '1 step' : `${n} steps`),
+    after: 'First',
+    noNeeds: 'Needs no university mathematics',
+    step: 'Step',
+    others: 'Same step, other universities',
+    book: 'Open book',
+    progress: '{n} / {m} steps finished',
+    otherPaths: 'Other paths',
+    how: 'The order is guided by the prerequisites in MIT’s subject catalogue; the choice of courses is ours. Any course of a step will do, you do not need all of them.',
+    inPath: 'On a study path',
+    position: (n: number, total: number) => `step ${n} of ${total}`,
+    before: 'Before it',
+    next: 'After it',
+    similar: 'Similar courses',
+    metaDescription: (title: string, n: number, steps: string) => `${title}: a study path of ${n} steps through free university courses. ${steps}.`,
+    homeTitle: 'Not sure where to start?',
+    homeBody: 'Follow a path: courses from different universities, in the order they build on each other.',
+  },
+  cite: {
+    open: 'Cite',
+    title: 'Cite this document',
+    copy: 'Copy',
+    copied: 'Copied',
+    text: 'Plain text',
+    accessed: 'accessed',
   },
   about: {
     title: 'About',
@@ -351,6 +385,10 @@ const en = {
     seen: 'viewed',
     seenCount: '{n} / {m} viewed',
     resume: 'Where you left off',
+    finish: 'Mark as finished',
+    finished: 'Finished',
+    doneCount: '{n} / {m} finished',
+    progressHead: 'In progress',
   },
   footer: {
     tagline: 'A non-commercial library of open mathematics.',
@@ -390,6 +428,7 @@ const tr: Dict = {
     universities: 'Üniversiteler',
     topics: 'Konular',
     courses: 'Dersler',
+    paths: 'Çalışma yolları',
     about: 'Hakkında',
     license: 'Lisans ve Kaldırma Talebi',
     saved: 'Okuma listem',
@@ -542,6 +581,7 @@ const tr: Dict = {
     statusBroken: 'Kırık',
     statusRedirected: 'Yönlendirildi',
     statusUnchecked: 'Henüz kontrol edilmedi',
+    goneNote: 'Üniversite özgün sayfayı kaldırmış. Burada saklanan lisanslı kopya değişmeden duruyor.',
     similar: 'Benzer belgeler',
     externalNote:
       'Bu dosya üniversitenin kendi sitesinde duruyor. Lisansı kopya barındırmamıza izin vermediği için yalnızca bağlantı veriyoruz.',
@@ -584,6 +624,8 @@ const tr: Dict = {
   universitiesPage: {
     title: 'Üniversiteler',
     lede: 'Open Lemma’nın kapsadığı on dokuz üniversite, sıralamaya göre.',
+    metaDescription: (name: string, docs: number, courses: number) =>
+      `${name} matematik derslerinden ${docs} açık belge${courses ? `, ${courses} derste` : ''}: ders notları, problem setleri ve sınavlar.`,
   },
   coursesPage: {
     title: 'Dersler',
@@ -638,6 +680,36 @@ const tr: Dict = {
   topicsPage: {
     title: 'Konular',
     lede: 'Her biri Matematik Konu Sınıflandırması 2020’deki sınıflara eşlenmiş on yedi alan.',
+    metaDescription: (topic: string, docs: number, courses: number, books: number) =>
+      `${topic}: önde gelen üniversitelerden ${docs} ücretsiz ders notu, problem seti ve sınav${courses ? `, ${courses} ders` : ''}${books ? `, ${books} açık kitap` : ''}.`,
+  },
+  paths: {
+    lede: 'Kütüphanedeki derslerden, birbirinin üstüne kurulan sırayla dokuz yol. Bitirdiğin belgeleri işaretle; ilerlemen bu tarayıcıda kalır.',
+    steps: (n: number) => `${n} adım`,
+    after: 'Önce',
+    noNeeds: 'Üniversite matematiği gerektirmez',
+    step: 'Adım',
+    others: 'Aynı adım, başka üniversiteler',
+    book: 'Açık kitap',
+    progress: '{n} / {m} adım bitti',
+    otherPaths: 'Diğer yollar',
+    how: 'Sıralamada MIT’nin ders kataloğundaki önkoşullar esas alındı, ders seçimi bize ait. Bir adımdaki derslerden biri yeter, hepsi gerekmez.',
+    inPath: 'Çalışma yolunda',
+    position: (n: number, total: number) => `${n}. adım, toplam ${total}`,
+    before: 'Öncesinde',
+    next: 'Sonrasında',
+    similar: 'Benzer dersler',
+    metaDescription: (title: string, n: number, steps: string) => `${title}: ücretsiz üniversite dersleriyle ${n} adımlık çalışma yolu. ${steps}.`,
+    homeTitle: 'Nereden başlasam diyorsan',
+    homeBody: 'Bir yol seç: farklı üniversitelerin dersleri, birbirinin üstüne kurulan sırayla.',
+  },
+  cite: {
+    open: 'Atıf yap',
+    title: 'Bu belgeye atıf',
+    copy: 'Kopyala',
+    copied: 'Kopyalandı',
+    text: 'Düz metin',
+    accessed: 'erişim',
   },
   about: {
     title: 'Hakkında',
@@ -714,6 +786,10 @@ const tr: Dict = {
     seen: 'görüldü',
     seenCount: '{n} / {m} görüldü',
     resume: 'Kaldığın yerden',
+    finish: 'Bitirdim',
+    finished: 'Bitti',
+    doneCount: '{n} / {m} bitti',
+    progressHead: 'Devam eden dersler',
   },
   footer: {
     tagline: 'Açık matematiğin ticari olmayan kütüphanesi.',

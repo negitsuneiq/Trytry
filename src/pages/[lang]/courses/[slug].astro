@@ -1,6 +1,7 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import DocRows from '../../../components/DocRows.astro';
+import UniCourses from '../../../components/UniCourses.astro';
 import { t, type Lang } from '../../../i18n/strings';
 import { langCross } from '../../../lib/routes';
 import { courses, type Course } from '../../../lib/courses';
@@ -10,6 +11,9 @@ import { topicName } from '../../../lib/topics';
 import { href } from '../../../lib/paths';
 import { authorsLine, yearRange } from '../../../lib/format';
 import { saveText } from '../../../lib/saveBtn';
+import { placesOf } from '../../../lib/study';
+import { breadcrumbJsonLd, courseJsonLd } from '../../../lib/jsonld';
+import ProgressLine from '../../../components/ProgressLine.astro';
 
 export function getStaticPaths() {
   return langCross(courses.map((course) => ({ params: { slug: course.slug }, props: { course } })));
@@ -42,10 +46,28 @@ function byTerm(rows: Row[]): { head: string | null; rows: Row[]; by: string[] }
 const years = yearRange(course.docs);
 const heading = [course.code, course.title].filter(Boolean).join(' ');
 const titleLong = course.title.length > 48;
+const description = s.course.metaDescription(course.code ?? '', course.title, uniName, course.docs.length);
+const abs = (p: string) => new URL(p, Astro.site).href;
+const url = abs(href(lang, `courses/${course.slug}`));
+const ld = [
+  courseJsonLd(course, url, description),
+  breadcrumbJsonLd([[s.nav.courses, abs(href(lang, 'courses'))], [uniName, abs(href(lang, `universities/${course.university}`))], [heading, url]]),
+];
+const places = placesOf(course.slug).slice(0, 2);
+// Other courses to compare with: the ones on the same step of a path, then the
+// ones that share the main topic and the level.
+const similar = [
+  ...new Set([
+    ...places.flatMap((p) => [...(p.step.main ? [p.step.main] : []), ...p.step.others]),
+    ...courses.filter((c) => c.topics[0] === course.topics[0] && c.level === course.level).sort((a, b) => b.docs.length - a.docs.length),
+  ]),
+]
+  .filter((c) => c.slug !== course.slug)
+  .slice(0, 6);
 const saveBtn = saveText('course', course.slug, false, { add: s.saved.save, remove: s.saved.unsave, addCourse: s.saved.saveCourse }, true);
 ---
 
-<Base lang={lang} title={heading} description={s.course.metaDescription(course.code ?? '', course.title, uniName, course.docs.length)}>
+<Base lang={lang} title={heading} description={description} jsonLd={ld}>
   <section class="page-top" data-course-view={course.slug}>
     <div class="wrap">
       <nav class="crumbs mono muted" aria-label={s.a11y.breadcrumb}>
@@ -61,6 +83,7 @@ const saveBtn = saveText('course', course.slug, false, { add: s.saved.save, remo
 
       <div class="acts">
         <Fragment set:html={saveBtn} />
+        <ProgressLine course={{ slug: course.slug, total: course.docs.length }} />
         <p class="mono muted seen-count" hidden data-seen-count data-total={course.docs.length} aria-live="polite"></p>
       </div>
 
@@ -125,11 +148,41 @@ const saveBtn = saveText('course', course.slug, false, { add: s.saved.save, remo
                     <span class="muted n">{tg.rows.length}</span>
                   </h3>
                 )}
-                <DocRows rows={tg.rows} lang={lang} instructors={tg.by} />
+                <DocRows rows={tg.rows} lang={lang} instructors={tg.by} course={course.slug} />
               </>
             ))}
           </section>
         ))
+      }
+
+      {
+        places.map(({ path, step, prev, next }) => (
+          <section class="grp place" aria-labelledby={`p-${path.slug}`}>
+            <p class="mono muted">{s.paths.inPath}</p>
+            <h2 id={`p-${path.slug}`} class="display h-md">
+              <a href={href(lang, `paths/${path.slug}`)}>{path.title[lang]}</a> <span class="mono muted">{s.paths.position(step.n, path.steps.length)}</span>
+            </h2>
+            <dl>
+              {([[s.paths.before, prev], [s.paths.next, next]] as const).map(([label, x]) => x && (
+                <div>
+                  <dt class="mono muted">{label}</dt>
+                  <dd>
+                    {x.title[lang]}
+                    {x.main && <a class="link-u" href={href(lang, `courses/${x.main.slug}`)} lang="en">{[x.main.code, x.main.title].filter(Boolean).join(' ')}</a>}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        ))
+      }
+
+      {
+        similar.length > 0 && (
+          <div class="grp">
+            <UniCourses courses={similar} lang={lang} title={s.paths.similar} id="similar-courses" showUni />
+          </div>
+        )
       }
     </div>
   </section>
@@ -177,7 +230,7 @@ const saveBtn = saveText('course', course.slug, false, { add: s.saved.save, remo
     border-top: 1px solid var(--line);
   }
   .facts > div {
-    padding: 14px 0;
+    padding: 14px 16px 14px 0;
     border-bottom: 1px solid var(--line);
   }
   .facts dd {
@@ -232,6 +285,28 @@ const saveBtn = saveText('course', course.slug, false, { add: s.saved.save, remo
   }
   .grp > .term:first-of-type {
     margin-top: 6px;
+  }
+  .place {
+    padding: clamp(20px, 3vw, 32px);
+    border: 1px solid var(--line-strong);
+  }
+  .place h2 {
+    margin-top: 8px;
+  }
+  .place h2 a:hover {
+    color: var(--accent);
+  }
+  .place dl {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 18px 32px;
+    margin-top: 20px;
+  }
+  .place dd {
+    display: grid;
+    gap: 2px;
+    justify-items: start;
+    margin-top: 4px;
   }
   .grp-h {
     display: flex;

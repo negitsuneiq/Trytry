@@ -1,0 +1,54 @@
+---
+// A thin progress line with its count, filled in by scripts/saved.ts from the
+// documents finished in this browser. Hidden until there is something to show.
+interface Props {
+  /** Course slug and its number of documents … */
+  course?: { slug: string; total: number };
+  /** … or the steps of a study path: [course slug, documents] of each suggested course. */
+  path?: { steps: [string, number][]; text: string };
+}
+const { course, path } = Astro.props;
+---
+
+<p
+  class="prog mono"
+  hidden
+  aria-live="polite"
+  data-course-progress={course?.slug}
+  data-total={course?.total}
+  data-path-progress={path ? JSON.stringify(path.steps) : undefined}
+  data-text={path?.text}
+>
+  <span class="bar" aria-hidden="true"><span></span></span>
+  <span data-progress-text></span>
+</p>
+
+<style>
+  .prog {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--fg-muted);
+    font-size: 0.75rem;
+  }
+  .prog[hidden] {
+    display: none;
+  }
+  .bar {
+    width: 120px;
+    height: 7px;
+    border: 1px solid var(--line-strong);
+    flex: none;
+  }
+  .bar span {
+    display: block;
+    height: 100%;
+    background: var(--accent);
+    transform: scaleX(var(--done, 0));
+    transform-origin: 0 50%;
+    transition: transform 0.6s var(--ease-out);
+  }
+  .prog[data-full] {
+    color: var(--accent);
+  }
+</style>

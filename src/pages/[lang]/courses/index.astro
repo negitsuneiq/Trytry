@@ -19,7 +19,9 @@ const byUni = universities
 <Base lang={lang} title={s.coursesPage.title} description={s.coursesPage.lede}>
   <section class="page-top">
     <div class="wrap">
-      <SectionHead index={String(courses.length)} title={s.coursesPage.title} lede={s.coursesPage.lede} level="h1" />
+      <SectionHead index={String(courses.length)} title={s.coursesPage.title} lede={s.coursesPage.lede} level="h1">
+        <p data-reveal>{s.paths.homeTitle} <a class="link-u" href={href(lang, 'paths')}>{s.nav.paths} →</a></p>
+      </SectionHead>
 
       {
         courses.length === 0 ? (
