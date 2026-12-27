@@ -60778,5 +60778,5155 @@
     ],
     "year": 2021,
     "priority": 80
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/Lectures/topic7.pdf",
+    "id": "berkeley-math-202b-riesz-representation",
+    "title": "The Riesz Representation Theorems",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "functional-analysis",
+      "analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/Exams/202Bfinalexam2013.pdf",
+    "id": "berkeley-math-202b-final-2013",
+    "title": "Math 202B: Final Examination, Spring 2013",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "exam",
+    "topics": [
+      "analysis",
+      "functional-analysis"
+    ],
+    "year": 2013,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/Exams/202Bfinalexamsolns.pdf",
+    "id": "berkeley-math-202b-final-solutions-2014",
+    "title": "Math 202B: Final Examination Solutions, Spring 2014",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "exam",
+    "topics": [
+      "analysis",
+      "functional-analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~wfithian/courses/stat210a/hw0.pdf",
+    "id": "berkeley-stat-210a-homework-0",
+    "title": "Stat 210A Theoretical Statistics: Homework 0",
+    "authors": [
+      "William Fithian"
+    ],
+    "course_code": "STAT 210A",
+    "course_title": "Theoretical Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2023,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~wfithian/courses/stat210a/hw1.pdf",
+    "id": "berkeley-stat-210a-homework-1",
+    "title": "Stat 210A Theoretical Statistics: Homework 1",
+    "authors": [
+      "William Fithian"
+    ],
+    "course_code": "STAT 210A",
+    "course_title": "Theoretical Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2023,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~wfithian/courses/stat210a/hw2.pdf",
+    "id": "berkeley-stat-210a-homework-2",
+    "title": "Stat 210A Theoretical Statistics: Homework 2",
+    "authors": [
+      "William Fithian"
+    ],
+    "course_code": "STAT 210A",
+    "course_title": "Theoretical Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2023,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~wfithian/courses/stat210a/hw3.pdf",
+    "id": "berkeley-stat-210a-homework-3",
+    "title": "Stat 210A Theoretical Statistics: Homework 3",
+    "authors": [
+      "William Fithian"
+    ],
+    "course_code": "STAT 210A",
+    "course_title": "Theoretical Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2023,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~wfithian/courses/stat210a/hw4.pdf",
+    "id": "berkeley-stat-210a-homework-4",
+    "title": "Stat 210A Theoretical Statistics: Homework 4",
+    "authors": [
+      "William Fithian"
+    ],
+    "course_code": "STAT 210A",
+    "course_title": "Theoretical Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2023,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~wfithian/courses/stat210a/hw5.pdf",
+    "id": "berkeley-stat-210a-homework-5",
+    "title": "Stat 210A Theoretical Statistics: Homework 5",
+    "authors": [
+      "William Fithian"
+    ],
+    "course_code": "STAT 210A",
+    "course_title": "Theoretical Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2023,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~wfithian/courses/stat210a/hw6.pdf",
+    "id": "berkeley-stat-210a-homework-6",
+    "title": "Stat 210A Theoretical Statistics: Homework 6",
+    "authors": [
+      "William Fithian"
+    ],
+    "course_code": "STAT 210A",
+    "course_title": "Theoretical Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2023,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~wfithian/courses/stat210a/hw7.pdf",
+    "id": "berkeley-stat-210a-homework-7",
+    "title": "Stat 210A Theoretical Statistics: Homework 7",
+    "authors": [
+      "William Fithian"
+    ],
+    "course_code": "STAT 210A",
+    "course_title": "Theoretical Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2023,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~wfithian/courses/stat210a/hw8.pdf",
+    "id": "berkeley-stat-210a-homework-8",
+    "title": "Stat 210A Theoretical Statistics: Homework 8",
+    "authors": [
+      "William Fithian"
+    ],
+    "course_code": "STAT 210A",
+    "course_title": "Theoretical Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2023,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~wfithian/courses/stat210a/hw9.pdf",
+    "id": "berkeley-stat-210a-homework-9",
+    "title": "Stat 210A Theoretical Statistics: Homework 9",
+    "authors": [
+      "William Fithian"
+    ],
+    "course_code": "STAT 210A",
+    "course_title": "Theoretical Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2023,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~wfithian/courses/stat210a/hw10.pdf",
+    "id": "berkeley-stat-210a-homework-10",
+    "title": "Stat 210A Theoretical Statistics: Homework 10",
+    "authors": [
+      "William Fithian"
+    ],
+    "course_code": "STAT 210A",
+    "course_title": "Theoretical Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2023,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~wfithian/courses/stat210a/hw11.pdf",
+    "id": "berkeley-stat-210a-homework-11",
+    "title": "Stat 210A Theoretical Statistics: Homework 11",
+    "authors": [
+      "William Fithian"
+    ],
+    "course_code": "STAT 210A",
+    "course_title": "Theoretical Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2023,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~wfithian/courses/stat210a/hw12.pdf",
+    "id": "berkeley-stat-210a-homework-12",
+    "title": "Stat 210A Theoretical Statistics: Homework 12",
+    "authors": [
+      "William Fithian"
+    ],
+    "course_code": "STAT 210A",
+    "course_title": "Theoretical Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2023,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~serganov/math252/tens.pdf",
+    "id": "berkeley-math-252-tensor-product-exercises",
+    "title": "Math 252: Tensor Product Exercises",
+    "authors": [
+      "Vera Serganova"
+    ],
+    "course_code": "MATH 252",
+    "course_title": "Representation Theory",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "algebra"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~serganov/math252/set6.pdf",
+    "id": "berkeley-math-252-problem-set-6",
+    "title": "Math 252: Problem Set 6",
+    "authors": [
+      "Vera Serganova"
+    ],
+    "course_code": "MATH 252",
+    "course_title": "Representation Theory",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "algebra"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~serganov/math252/fin252_15.pdf",
+    "id": "berkeley-math-252-final-exam-2015",
+    "title": "Math 252: Final Exam",
+    "authors": [
+      "Vera Serganova"
+    ],
+    "course_code": "MATH 252",
+    "course_title": "Representation Theory",
+    "level": "graduate",
+    "type": "exam",
+    "topics": [
+      "algebra"
+    ],
+    "year": 2015,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~aldous/205A/notes.pdf",
+    "id": "berkeley-stat-205a-lecture-notes",
+    "title": "Statistics 205A: Constructing Random Variables and Related Notes",
+    "authors": [
+      "David Aldous"
+    ],
+    "course_code": "STAT 205A",
+    "course_title": "Probability Theory",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability"
+    ],
+    "year": 1999,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~aldous/205A/hw.pdf",
+    "id": "berkeley-stat-205a-homework",
+    "title": "Statistics 205A: Homework Collection",
+    "authors": [
+      "David Aldous"
+    ],
+    "course_code": "STAT 205A",
+    "course_title": "Probability Theory",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "probability"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~apaulin/NumberTheoryNotes.pdf",
+    "id": "berkeley-paulin-number-theory-notes",
+    "title": "Number Theory: From Number Fields to the Langlands Program",
+    "authors": [
+      "Alexander Paulin"
+    ],
+    "course_code": null,
+    "course_title": "Number Theory",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "number-theory",
+      "algebra"
+    ],
+    "year": 2026,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~gbergman/ug.hndts/m104_Rudin_exs.pdf",
+    "id": "berkeley-bergman-rudin-supplementary-exercises",
+    "title": "Supplements to the Exercises in Chapters 1-7 of Rudin's Principles of Mathematical Analysis",
+    "authors": [
+      "George M. Bergman"
+    ],
+    "course_code": "MATH 104",
+    "course_title": "Introduction to Analysis",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~gbergman/ug.hndts/m104_Rudin_notes.pdf",
+    "id": "berkeley-bergman-rudin-course-notes",
+    "title": "Comments for the Instructor Using Rudin's Principles of Mathematical Analysis",
+    "authors": [
+      "George M. Bergman"
+    ],
+    "course_code": "MATH 104",
+    "course_title": "Introduction to Analysis",
+    "level": "undergraduate",
+    "type": "other",
+    "topics": [
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~gbergman/ug.hndts/m110_Fr+Ins+Sp_exs.pdf",
+    "id": "berkeley-bergman-linear-algebra-exercises",
+    "title": "Exercises Supplementing Friedberg, Insel and Spence, Linear Algebra",
+    "authors": [
+      "George M. Bergman"
+    ],
+    "course_code": "MATH 110",
+    "course_title": "Linear Algebra",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "algebra"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~gbergman/ug.hndts/m110_inf_bases.pdf",
+    "id": "berkeley-bergman-infinite-bases",
+    "title": "Infinite Bases, and Unique Expressions for Vectors",
+    "authors": [
+      "George M. Bergman"
+    ],
+    "course_code": "MATH H110",
+    "course_title": "Honors Linear Algebra",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "algebra"
+    ],
+    "year": 2008,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~gbergman/ug.hndts/mH113_D+F_exs.pdf",
+    "id": "berkeley-bergman-dummit-foote-exercises",
+    "title": "Exercises Supplementing Dummit and Foote's Abstract Algebra",
+    "authors": [
+      "George M. Bergman"
+    ],
+    "course_code": "MATH H113",
+    "course_title": "Honors Introduction to Abstract Algebra",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "algebra"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~gbergman/ug.hndts/m113_Rotman_exs.pdf",
+    "id": "berkeley-bergman-rotman-exercises",
+    "title": "Exercises Supplementing Rotman's A First Course in Abstract Algebra",
+    "authors": [
+      "George M. Bergman"
+    ],
+    "course_code": "MATH 113",
+    "course_title": "Introduction to Abstract Algebra",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "algebra"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~gbergman/ug.hndts/m113_B+B_exs.pdf",
+    "id": "berkeley-bergman-beachy-blair-exercises",
+    "title": "Exercises Supplementing Beachy and Blair's Abstract Algebra",
+    "authors": [
+      "George M. Bergman"
+    ],
+    "course_code": "MATH 113",
+    "course_title": "Introduction to Abstract Algebra",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "algebra"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~gbergman/ug.hndts/A_n_simple.pdf",
+    "id": "berkeley-bergman-alternating-group-simple",
+    "title": "Proof that the Alternating Group A_n Is Simple",
+    "authors": [
+      "George M. Bergman"
+    ],
+    "course_code": "MATH 113",
+    "course_title": "Introduction to Abstract Algebra",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "algebra"
+    ],
+    "year": 2000,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~gbergman/ug.hndts/m114_IStwrt_GT3_exs.pdf",
+    "id": "berkeley-bergman-galois-theory-exercises",
+    "title": "Exercises Supplementing Ian Stewart's Galois Theory",
+    "authors": [
+      "George M. Bergman"
+    ],
+    "course_code": "MATH 114",
+    "course_title": "Galois Theory",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "algebra"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~gbergman/ug.hndts/m185_S+T_exs.pdf",
+    "id": "berkeley-bergman-complex-analysis-exercises",
+    "title": "Exercises Supplementing Stewart and Tall, Complex Analysis",
+    "authors": [
+      "George M. Bergman"
+    ],
+    "course_code": "MATH 185",
+    "course_title": "Introduction to Complex Analysis",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~gbergman/ug.hndts/m055_Rosen_exs.pdf",
+    "id": "berkeley-bergman-discrete-math-exercises",
+    "title": "Exercises Supplementing Rosen's Discrete Mathematics",
+    "authors": [
+      "George M. Bergman"
+    ],
+    "course_code": "MATH 55",
+    "course_title": "Discrete Mathematics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics",
+      "logic"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~gbergman/ug.hndts/sets_etc,t=1.pdf",
+    "id": "berkeley-bergman-sets-logic-notes",
+    "title": "Some Notes on Sets, Logic, and Mathematical Language",
+    "authors": [
+      "George M. Bergman"
+    ],
+    "course_code": null,
+    "course_title": "Upper-division mathematics supplement",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "logic"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~gbergman/ug.hndts/ode_symms.pdf",
+    "id": "berkeley-bergman-ode-symmetries",
+    "title": "A Useful Principle in Solving Differential Equations",
+    "authors": [
+      "George M. Bergman"
+    ],
+    "course_code": "MATH H1B",
+    "course_title": "Honors Calculus",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "differential-equations"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~nikhil/courses/121a/hw1.pdf",
+    "id": "berkeley-math-121a-homework-1",
+    "title": "Math 121A: Homework 1",
+    "authors": [
+      "Nikhil Srivastava"
+    ],
+    "course_code": "MATH 121A",
+    "course_title": "Mathematical Tools for the Physical Sciences",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "mathematical-physics",
+      "analysis"
+    ],
+    "year": 2015,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~nikhil/courses/121a/mt1practice.pdf",
+    "id": "berkeley-math-121a-sample-midterm-1",
+    "title": "Math 121A: Sample Midterm 1",
+    "authors": [
+      "Nikhil Srivastava"
+    ],
+    "course_code": "MATH 121A",
+    "course_title": "Mathematical Tools for the Physical Sciences",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "mathematical-physics",
+      "analysis"
+    ],
+    "year": 2015,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~nikhil/courses/121a/mt2practice.pdf",
+    "id": "berkeley-math-121a-sample-midterm-2",
+    "title": "Math 121A: Sample Midterm 2",
+    "authors": [
+      "Nikhil Srivastava"
+    ],
+    "course_code": "MATH 121A",
+    "course_title": "Mathematical Tools for the Physical Sciences",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "mathematical-physics",
+      "analysis"
+    ],
+    "year": 2015,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~nikhil/courses/121a/finalprac.pdf",
+    "id": "berkeley-math-121a-sample-final",
+    "title": "Math 121A: Sample Final Exam",
+    "authors": [
+      "Nikhil Srivastava"
+    ],
+    "course_code": "MATH 121A",
+    "course_title": "Mathematical Tools for the Physical Sciences",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "mathematical-physics",
+      "analysis"
+    ],
+    "year": 2015,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~nikhil/courses/121a/handout2.pdf",
+    "id": "berkeley-math-121a-asymptotic-notation",
+    "title": "Asymptotic Notation and Applications of Series",
+    "authors": [
+      "Nikhil Srivastava"
+    ],
+    "course_code": "MATH 121A",
+    "course_title": "Mathematical Tools for the Physical Sciences",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "analysis"
+    ],
+    "year": 2015,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~rezakhan/Symplectic.pdf",
+    "id": "berkeley-rezakhanlou-symplectic-geometry",
+    "title": "Lectures on Symplectic Geometry",
+    "authors": [
+      "Fraydoun Rezakhanlou"
+    ],
+    "course_code": "MATH 242",
+    "course_title": "Symplectic Geometry",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "geometry",
+      "dynamical-systems"
+    ],
+    "year": 2025,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~rezakhan/dyn-partII.pdf",
+    "id": "berkeley-rezakhanlou-dynamical-systems-2",
+    "title": "Lectures on Dynamical Systems (Part II)",
+    "authors": [
+      "Fraydoun Rezakhanlou"
+    ],
+    "course_code": "MATH 219",
+    "course_title": "Dynamical Systems",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "dynamical-systems"
+    ],
+    "year": 2025,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~rezakhan/SPDE.pdf",
+    "id": "berkeley-rezakhanlou-stochastic-pde",
+    "title": "Stochastic PDE",
+    "authors": [
+      "Fraydoun Rezakhanlou"
+    ],
+    "course_code": "MATH 279",
+    "course_title": "Stochastic PDEs",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "differential-equations"
+    ],
+    "year": 2026,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~rezakhan/MMPS.pdf",
+    "id": "berkeley-rezakhanlou-math-methods-physical-sciences",
+    "title": "Mathematical Methods in Physical Sciences",
+    "authors": [
+      "Fraydoun Rezakhanlou"
+    ],
+    "course_code": "MATH 224",
+    "course_title": "Mathematical Methods for the Physical Sciences",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "mathematical-physics",
+      "functional-analysis"
+    ],
+    "year": 2022,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~rezakhan/randommatrix.pdf",
+    "id": "berkeley-rezakhanlou-random-matrices",
+    "title": "Lectures on Random Matrices",
+    "authors": [
+      "Fraydoun Rezakhanlou"
+    ],
+    "course_code": null,
+    "course_title": "Random Matrices",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "mathematical-physics"
+    ],
+    "year": 2012,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~rezakhan/LD.pdf",
+    "id": "berkeley-rezakhanlou-large-deviations",
+    "title": "Lectures on the Large Deviation Principle",
+    "authors": [
+      "Fraydoun Rezakhanlou"
+    ],
+    "course_code": null,
+    "course_title": "Large Deviations",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability"
+    ],
+    "year": 2017,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~rezakhan/SGKPZ.pdf",
+    "id": "berkeley-rezakhanlou-stochastic-growth-kpz",
+    "title": "Stochastic Growth and KPZ Equation",
+    "authors": [
+      "Fraydoun Rezakhanlou"
+    ],
+    "course_code": null,
+    "course_title": "Stochastic Growth",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "mathematical-physics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~vaintrob/141/m1term.pdf",
+    "id": "berkeley-math-141-midterm-1",
+    "title": "Math 141: Midterm 1",
+    "authors": [
+      "Dmitry Vaintrob"
+    ],
+    "course_code": "MATH 141",
+    "course_title": "Elementary Differential Topology",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~vaintrob/141/m2term.pdf",
+    "id": "berkeley-math-141-midterm-2",
+    "title": "Math 141: Midterm 2",
+    "authors": [
+      "Dmitry Vaintrob"
+    ],
+    "course_code": "MATH 141",
+    "course_title": "Elementary Differential Topology",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~vaintrob/141/m2practicesol.pdf",
+    "id": "berkeley-math-141-midterm-2-practice-solutions",
+    "title": "Math 141: Midterm 2 and Final Exam Practice Problems with Solutions",
+    "authors": [
+      "Dmitry Vaintrob"
+    ],
+    "course_code": "MATH 141",
+    "course_title": "Elementary Differential Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~kozai/m141f14/midterm_solutions.pdf",
+    "id": "berkeley-math-141-midterm-solutions-2014",
+    "title": "Math 141: Midterm with Solutions (2014)",
+    "authors": [],
+    "course_code": "MATH 141",
+    "course_title": "Elementary Differential Topology",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~kozai/m141f14/final_solns.pdf",
+    "id": "berkeley-math-141-final-solutions-2014",
+    "title": "Math 141: Final Exam with Solutions (2014)",
+    "authors": [],
+    "course_code": "MATH 141",
+    "course_title": "Elementary Differential Topology",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~ribet/115/final_ans.pdf",
+    "id": "berkeley-math-115-final-2012",
+    "title": "Math 115: Final Examination with Solutions",
+    "authors": [
+      "Kenneth A. Ribet"
+    ],
+    "course_code": "MATH 115",
+    "course_title": "Introduction to Number Theory",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "number-theory"
+    ],
+    "year": 2012,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.ucla.edu/~petersen/manifolds.pdf",
+    "id": "ucla-petersen-manifolds",
+    "title": "Manifolds, Transversality, and de Rham Cohomology",
+    "authors": [
+      "Peter Petersen"
+    ],
+    "course_code": null,
+    "course_title": "Differential Topology",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "http://www.math.ucla.edu/%7Epetersen/DiffGeo.pdf",
+    "id": "ucla-petersen-differential-geometry",
+    "title": "Classical Differential Geometry",
+    "authors": [
+      "Peter Petersen"
+    ],
+    "course_code": null,
+    "course_title": "Differential Geometry",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "geometry"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.ucla.edu/~petersen/linalg_analysis.pdf",
+    "id": "ucla-petersen-linear-algebra-additions",
+    "title": "Additions to Linear Algebra",
+    "authors": [
+      "Peter Petersen"
+    ],
+    "course_code": null,
+    "course_title": "Linear Algebra",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "algebra"
+    ],
+    "year": 2012,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.ucla.edu/~honda/math225a/revised%20course%20notes.pdf",
+    "id": "ucla-math-225a-differential-geometry",
+    "title": "Differential Geometry Course Notes",
+    "authors": [
+      "Ko Honda"
+    ],
+    "course_code": "MATH 225A",
+    "course_title": "Differential Topology",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "geometry",
+      "topology"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.ucla.edu/~honda/math225b/Differential_Topology_Problems.pdf",
+    "id": "ucla-math-225b-differential-topology-problems",
+    "title": "Differential Topology Problems",
+    "authors": [
+      "Ko Honda"
+    ],
+    "course_code": "MATH 225B",
+    "course_title": "Differential Geometry",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.ucla.edu/~mikehill/Teaching/Math121/Lecture11.pdf",
+    "id": "ucla-math-121-midterm-1-2016",
+    "title": "Math 121: Midterm I",
+    "authors": [
+      "Mike Hill"
+    ],
+    "course_code": "MATH 121",
+    "course_title": "Introduction to Topology",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "topology"
+    ],
+    "year": 2016,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.ucla.edu/~mikehill/Teaching/Math121/Lecture22.pdf",
+    "id": "ucla-math-121-midterm-2-2016",
+    "title": "Math 121: Midterm II",
+    "authors": [
+      "Mike Hill"
+    ],
+    "course_code": "MATH 121",
+    "course_title": "Introduction to Topology",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "topology"
+    ],
+    "year": 2016,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "http://www.math.ucla.edu/~lvese/164.1.15w/HW1.pdf",
+    "id": "ucla-math-164-homework-1",
+    "title": "Math 164 Optimization: Homework 1",
+    "authors": [
+      "Luminita Vese"
+    ],
+    "course_code": "MATH 164",
+    "course_title": "Optimization",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2015,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "http://www.math.ucla.edu/~lvese/164.1.15w/HW2.pdf",
+    "id": "ucla-math-164-homework-2",
+    "title": "Math 164 Optimization: Homework 2",
+    "authors": [
+      "Luminita Vese"
+    ],
+    "course_code": "MATH 164",
+    "course_title": "Optimization",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2015,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "http://www.math.ucla.edu/~lvese/164.1.15w/HW3.pdf",
+    "id": "ucla-math-164-homework-3",
+    "title": "Math 164 Optimization: Homework 3",
+    "authors": [
+      "Luminita Vese"
+    ],
+    "course_code": "MATH 164",
+    "course_title": "Optimization",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2015,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "http://www.math.ucla.edu/~lvese/164.1.15w/HW4.pdf",
+    "id": "ucla-math-164-homework-4",
+    "title": "Math 164 Optimization: Homework 4",
+    "authors": [
+      "Luminita Vese"
+    ],
+    "course_code": "MATH 164",
+    "course_title": "Optimization",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2015,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "http://www.math.ucla.edu/~lvese/164.1.15w/HW5.pdf",
+    "id": "ucla-math-164-homework-5",
+    "title": "Math 164 Optimization: Homework 5",
+    "authors": [
+      "Luminita Vese"
+    ],
+    "course_code": "MATH 164",
+    "course_title": "Optimization",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2015,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "http://www.math.ucla.edu/~lvese/164.1.15w/HW6.pdf",
+    "id": "ucla-math-164-homework-6",
+    "title": "Math 164 Optimization: Homework 6",
+    "authors": [
+      "Luminita Vese"
+    ],
+    "course_code": "MATH 164",
+    "course_title": "Optimization",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2015,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "http://www.math.ucla.edu/~lvese/164.1.15w/HW7.pdf",
+    "id": "ucla-math-164-homework-7",
+    "title": "Math 164 Optimization: Homework 7",
+    "authors": [
+      "Luminita Vese"
+    ],
+    "course_code": "MATH 164",
+    "course_title": "Optimization",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2015,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "http://www.math.ucla.edu/~lvese/164.1.15w/HW8.pdf",
+    "id": "ucla-math-164-homework-8",
+    "title": "Math 164 Optimization: Homework 8",
+    "authors": [
+      "Luminita Vese"
+    ],
+    "course_code": "MATH 164",
+    "course_title": "Optimization",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2015,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "http://www.math.ucla.edu/~lvese/164.1.15w/HW9.pdf",
+    "id": "ucla-math-164-homework-9",
+    "title": "Math 164 Optimization: Homework 9",
+    "authors": [
+      "Luminita Vese"
+    ],
+    "course_code": "MATH 164",
+    "course_title": "Optimization",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2015,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "http://www.math.ucla.edu/~lvese/164.1.15w/Midterm_Math164Winter2006_SOL.pdf",
+    "id": "ucla-math-164-midterm-solutions-2006",
+    "title": "Math 164 Optimization: Midterm Exam Solutions, Winter 2006",
+    "authors": [
+      "Luminita Vese"
+    ],
+    "course_code": "MATH 164",
+    "course_title": "Optimization",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2006,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "http://www.math.ucla.edu/~lvese/164.1.15w/Summary.pdf",
+    "id": "ucla-math-164-second-order-conditions",
+    "title": "Sufficient Conditions for a Strict Local Minimizer",
+    "authors": [
+      "Luminita Vese"
+    ],
+    "course_code": "MATH 164",
+    "course_title": "Optimization",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.ucla.edu/~radko/115ah.1.03f/handouts/practice_problems.pdf",
+    "id": "ucla-math-115ah-practice-midterm-1",
+    "title": "Math 115AH: Practice Problems for Midterm 1",
+    "authors": [],
+    "course_code": "MATH 115AH",
+    "course_title": "Honors Linear Algebra",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "algebra"
+    ],
+    "year": 2003,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.ucla.edu/~mbonk/33a.3.13f/PracExam.pdf",
+    "id": "ucla-math-33a-practice-midterm-2013",
+    "title": "Math 33A: Practice Midterm",
+    "authors": [],
+    "course_code": "MATH 33A",
+    "course_title": "Linear Algebra and Applications",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "algebra"
+    ],
+    "year": 2013,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/selick/B44.pdf",
+    "id": "toronto-matb44-differential-equations-1",
+    "title": "Differential Equations I",
+    "authors": [
+      "Paul Selick"
+    ],
+    "course_code": "MATB44",
+    "course_title": "Differential Equations I",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "differential-equations"
+    ],
+    "year": 2011,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/selick/C46.pdf",
+    "id": "toronto-matc46-differential-equations-2",
+    "title": "Differential Equations II",
+    "authors": [
+      "Lisa Jeffrey",
+      "Paul Selick"
+    ],
+    "course_code": "MATC46",
+    "course_title": "Differential Equations II",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "differential-equations"
+    ],
+    "year": 2011,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/selick/real.pdf",
+    "id": "toronto-matc37-real-analysis",
+    "title": "Real Analysis: Measure Theory",
+    "authors": [
+      "Paul Selick"
+    ],
+    "course_code": "MATC37",
+    "course_title": "Real Analysis",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/selick/complex.pdf",
+    "id": "toronto-matd34-complex-analysis",
+    "title": "Complex Analysis II",
+    "authors": [
+      "Paul Selick"
+    ],
+    "course_code": "MATD34",
+    "course_title": "Complex Analysis II",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "http://www.math.toronto.edu/~selick/algtop.pdf",
+    "id": "toronto-selick-algebraic-topology",
+    "title": "Lecture Notes for MAT1301: Topology",
+    "authors": [
+      "Paul Selick"
+    ],
+    "course_code": "MAT 1301",
+    "course_title": "Algebraic Topology",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "topology"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/selick/homalg.pdf",
+    "id": "toronto-selick-homological-algebra",
+    "title": "Homological Algebra",
+    "authors": [
+      "Paul Selick"
+    ],
+    "course_code": null,
+    "course_title": "Homological Algebra",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "algebra",
+      "topology"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/selick/fibre.pdf",
+    "id": "toronto-selick-fibre-bundles",
+    "title": "Fibre Bundles, Characteristic Classes and K-theory",
+    "authors": [
+      "Paul Selick"
+    ],
+    "course_code": null,
+    "course_title": "Fibre Bundles and K-theory",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/selick/alg.pdf",
+    "id": "toronto-selick-algebra",
+    "title": "Algebra: Groups, Rings, Galois Theory and Representation Theory",
+    "authors": [
+      "Paul Selick"
+    ],
+    "course_code": null,
+    "course_title": "Algebra",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "algebra"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.utoronto.ca/ivrii/PDE-textbook/PDE-textbook.pdf",
+    "id": "toronto-apm346-partial-differential-equations",
+    "title": "Partial Differential Equations",
+    "authors": [
+      "Victor Ivrii"
+    ],
+    "course_code": "APM346",
+    "course_title": "Partial Differential Equations",
+    "level": "undergraduate",
+    "type": "book",
+    "topics": [
+      "differential-equations"
+    ],
+    "year": 2026,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/nhoell/MAT224/Practice_Final.pdf",
+    "id": "toronto-mat224-practice-final-2019",
+    "title": "MAT224 Linear Algebra II: Practice Final Exam",
+    "authors": [
+      "Nicholas Hoell"
+    ],
+    "course_code": "MAT224",
+    "course_title": "Linear Algebra II",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "algebra"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/nhoell/MAT224/Test1_solutions.pdf",
+    "id": "toronto-mat224-midterm-1-solutions-2018",
+    "title": "MAT224 Linear Algebra II: Midterm 1 Solutions, Fall 2018",
+    "authors": [
+      "Nicholas Hoell"
+    ],
+    "course_code": "MAT224",
+    "course_title": "Linear Algebra II",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "algebra"
+    ],
+    "year": 2018,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/nhoell/MAT224/test2_solutions.pdf",
+    "id": "toronto-mat224-midterm-2-solutions-2018",
+    "title": "MAT224 Linear Algebra II: Midterm 2 Solutions, 2018",
+    "authors": [
+      "Nicholas Hoell"
+    ],
+    "course_code": "MAT224",
+    "course_title": "Linear Algebra II",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "algebra"
+    ],
+    "year": 2018,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/nhoell/MAT224/Test2_answers.pdf",
+    "id": "toronto-mat224-midterm-2-answers-2019",
+    "title": "MAT224 Linear Algebra II: Midterm 2 Answers, Winter 2019",
+    "authors": [
+      "Nicholas Hoell"
+    ],
+    "course_code": "MAT224",
+    "course_title": "Linear Algebra II",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "algebra"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/practice_midterm.pdf",
+    "id": "toronto-mat344-midterm-practice-2019",
+    "title": "MAT344 Combinatorics: Practice Questions for the Midterm",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://web.math.princeton.edu/~rvan/acm217/ACM217.pdf",
+    "id": "caltech-acm-217-stochastic-calculus",
+    "title": "Stochastic Calculus, Filtering, and Stochastic Control",
+    "authors": [
+      "Ramon van Handel"
+    ],
+    "course_code": "ACM 217",
+    "course_title": "Advanced Topics in Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "optimization"
+    ],
+    "year": 2007,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://kcborder.caltech.edu/Courses/Ec121a/Notes/Maximization.pdf",
+    "id": "caltech-border-optimization-notes",
+    "title": "Miscellaneous Notes on Optimization Theory and Related Topics",
+    "authors": [
+      "KC Border"
+    ],
+    "course_code": null,
+    "course_title": "Optimization Theory",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2015,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://web.math.princeton.edu/~rvan/orf557/hmm080728.pdf",
+    "id": "princeton-orf-557-hidden-markov-models",
+    "title": "Hidden Markov Models",
+    "authors": [
+      "Ramon van Handel"
+    ],
+    "course_code": "ORF 557",
+    "course_title": "Hidden Markov Models",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "statistics"
+    ],
+    "year": 2008,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele522_optimization/lectures/grad_descent_unconstrained.pdf",
+    "id": "princeton-ele-522-grad-descent-unconstrained",
+    "title": "Gradient methods for unconstrained problems",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 522",
+    "course_title": "Large-Scale Optimization for Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele522_optimization/lectures/grad_descent_constrained.pdf",
+    "id": "princeton-ele-522-grad-descent-constrained",
+    "title": "Gradient methods for constrained problems",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 522",
+    "course_title": "Large-Scale Optimization for Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele522_optimization/lectures/subgradient_methods.pdf",
+    "id": "princeton-ele-522-subgradient-methods",
+    "title": "Subgradient methods",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 522",
+    "course_title": "Large-Scale Optimization for Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele522_optimization/lectures/mirror_descent.pdf",
+    "id": "princeton-ele-522-mirror-descent",
+    "title": "Mirror descent",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 522",
+    "course_title": "Large-Scale Optimization for Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele522_optimization/lectures/proximal_gradient.pdf",
+    "id": "princeton-ele-522-proximal-gradient",
+    "title": "Proximal gradient methods",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 522",
+    "course_title": "Large-Scale Optimization for Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele522_optimization/lectures/accelerated_gradient.pdf",
+    "id": "princeton-ele-522-accelerated-gradient",
+    "title": "Accelerated gradient methods",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 522",
+    "course_title": "Large-Scale Optimization for Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele522_optimization/lectures/smoothing.pdf",
+    "id": "princeton-ele-522-smoothing",
+    "title": "Smoothing for nonsmooth optimization",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 522",
+    "course_title": "Large-Scale Optimization for Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele522_optimization/lectures/dual_method.pdf",
+    "id": "princeton-ele-522-dual-method",
+    "title": "Dual and primal-dual methods",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 522",
+    "course_title": "Large-Scale Optimization for Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele522_optimization/lectures/ADMM.pdf",
+    "id": "princeton-ele-522-admm",
+    "title": "Alternating direction method of multipliers",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 522",
+    "course_title": "Large-Scale Optimization for Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele522_optimization/lectures/stochastic_gradient.pdf",
+    "id": "princeton-ele-522-stochastic-gradient",
+    "title": "Stochastic gradient methods",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 522",
+    "course_title": "Large-Scale Optimization for Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele522_optimization/lectures/variance_reduction.pdf",
+    "id": "princeton-ele-522-variance-reduction",
+    "title": "Variance reduction for stochastic gradient methods",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 522",
+    "course_title": "Large-Scale Optimization for Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele522_optimization/lectures/quasi_Newton.pdf",
+    "id": "princeton-ele-522-quasi-newton",
+    "title": "Quasi-Newton methods",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 522",
+    "course_title": "Large-Scale Optimization for Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele520_math_data/lectures/spectral_method.pdf",
+    "id": "princeton-ele-520-spectral-method",
+    "title": "Spectral methods",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 520",
+    "course_title": "Mathematics of Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele520_math_data/lectures/matrix_concentration.pdf",
+    "id": "princeton-ele-520-matrix-concentration",
+    "title": "Matrix concentration inequalities",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 520",
+    "course_title": "Mathematics of Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele520_math_data/lectures/large_scale_eigenvalue_problems.pdf",
+    "id": "princeton-ele-520-large-scale-eigenvalue-problems",
+    "title": "Large-scale eigenvalue problems",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 520",
+    "course_title": "Mathematics of Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "numerical-analysis"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele520_math_data/lectures/tensor_decomposition.pdf",
+    "id": "princeton-ele-520-tensor-decomposition",
+    "title": "Tensor decomposition and completion",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 520",
+    "course_title": "Mathematics of Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics",
+      "numerical-analysis"
+    ],
+    "year": 2018,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele520_math_data/lectures/randomized_linear_algebra.pdf",
+    "id": "princeton-ele-520-randomized-linear-algebra",
+    "title": "Randomized linear algebra",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 520",
+    "course_title": "Mathematics of Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "numerical-analysis",
+      "probability"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele520_math_data/lectures/compressed_sensing.pdf",
+    "id": "princeton-ele-520-compressed-sensing",
+    "title": "Compressed Sensing and Sparse Recovery",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 520",
+    "course_title": "Mathematics of Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "information-computation",
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele520_math_data/lectures/matrix_recovery.pdf",
+    "id": "princeton-ele-520-matrix-recovery",
+    "title": "Low-Rank Matrix Recovery",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 520",
+    "course_title": "Mathematics of Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization",
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele520_math_data/lectures/sparse_representation.pdf",
+    "id": "princeton-ele-520-sparse-representation",
+    "title": "Sparse Representation",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 520",
+    "course_title": "Mathematics of Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "information-computation"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele520_math_data/lectures/model_selection.pdf",
+    "id": "princeton-ele-520-model-selection",
+    "title": "Model Selection and Lasso",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 520",
+    "course_title": "Mathematics of Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele520_math_data/lectures/lasso_algorithm_extension.pdf",
+    "id": "princeton-ele-520-lasso-algorithm-extension",
+    "title": "Lasso: Algorithms and Extensions",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 520",
+    "course_title": "Mathematics of Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics",
+      "optimization"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele520_math_data/lectures/graphical_lasso.pdf",
+    "id": "princeton-ele-520-graphical-lasso",
+    "title": "Gaussian Graphical Models and Graphical Lasso",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 520",
+    "course_title": "Mathematics of Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele520_math_data/lectures/phase_transition.pdf",
+    "id": "princeton-ele-520-phase-transition",
+    "title": "Phase Transition and Convex Geometry",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 520",
+    "course_title": "Mathematics of Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics",
+      "geometry"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele520_math_data/lectures/robust_PCA.pdf",
+    "id": "princeton-ele-520-robust-pca",
+    "title": "Robust Principal Component Analysis",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 520",
+    "course_title": "Mathematics of Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics",
+      "optimization"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://yuxinchen2020.github.io/ele520_math_data/lectures/super_resolution.pdf",
+    "id": "princeton-ele-520-super-resolution",
+    "title": "Super-Resolution",
+    "authors": [
+      "Yuxin Chen"
+    ],
+    "course_code": "ELE 520",
+    "course_title": "Mathematics of Data Science",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "information-computation",
+      "optimization"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.utsc.utoronto.ca/people/kupers/wp-content/uploads/sites/50/2020/12/complex-analysis-2019.pdf",
+    "id": "harvard-math-113-complex-analysis-kupers",
+    "title": "Lectures on Complex Analysis",
+    "authors": [
+      "Alexander Kupers"
+    ],
+    "course_code": "MATH 113",
+    "course_title": "Complex Analysis",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "analysis"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/readings/Chapter0.pdf",
+    "id": "toronto-sta2101-regression-measurement-error",
+    "title": "Regression with Measurement Error",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/lectures/2101f19LargeSample.pdf",
+    "id": "toronto-sta2101-largesample",
+    "title": "STA 2101: Large Sample Tools",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/lectures/2101f19RandomVectors.pdf",
+    "id": "toronto-sta2101-randomvectors",
+    "title": "STA 2101: Random Vectors",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/lectures/2101f19Likelihood1.pdf",
+    "id": "toronto-sta2101-likelihood1",
+    "title": "STA 2101: Likelihood, Part One",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/lectures/2101f19Likelihood2.pdf",
+    "id": "toronto-sta2101-likelihood2",
+    "title": "STA 2101: Likelihood, Part Two",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/lectures/2101f19LogisticRegression.pdf",
+    "id": "toronto-sta2101-logisticregression",
+    "title": "STA 2101: Logistic Regression",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/lectures/2101f19RandomExplanVars.pdf",
+    "id": "toronto-sta2101-randomexplanvars",
+    "title": "STA 2101: Random Explanatory Variables",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/lectures/2101f19OmittedVariables.pdf",
+    "id": "toronto-sta2101-omittedvariables",
+    "title": "STA 2101: Omitted Variables and Instrumental Variables",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/lectures/2101f19DoubleMeasurement1.pdf",
+    "id": "toronto-sta2101-doublemeasurement1",
+    "title": "STA 2101: Double Measurement Regression, Part One",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/lectures/2101f19DoubleMeasurement2.pdf",
+    "id": "toronto-sta2101-doublemeasurement2",
+    "title": "STA 2101: Double Measurement Regression, Part Two",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/lectures/2101f19GeneralModel.pdf",
+    "id": "toronto-sta2101-generalmodel",
+    "title": "STA 2101: The General Structural Equation Model",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/lectures/2101f19CFA2.pdf",
+    "id": "toronto-sta2101-cfa2",
+    "title": "STA 2101: Confirmatory Factor Analysis, Part Two",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/lectures/2101f19Rules.pdf",
+    "id": "toronto-sta2101-rules",
+    "title": "STA 2101: Rules for Two-stage Proofs of Identifiability",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/lectures/302f20MGF.pdf",
+    "id": "toronto-sta302-mgf",
+    "title": "STA 302: Moment-generating Functions",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/lectures/302f20MoreLinearAlgebra.pdf",
+    "id": "toronto-sta302-morelinearalgebra",
+    "title": "STA 302: More Linear Algebra",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics",
+      "algebra"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/lectures/302f20RandomVectors.pdf",
+    "id": "toronto-sta302-randomvectors",
+    "title": "STA 302: Random Vectors",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/lectures/302f20LeastSquares.pdf",
+    "id": "toronto-sta302-leastsquares",
+    "title": "STA 302: Least Squares Estimation",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/lectures/302f20MoreLeastSquares.pdf",
+    "id": "toronto-sta302-moreleastsquares",
+    "title": "STA 302: More Properties of Least Squares Estimation",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/lectures/302f20MVN.pdf",
+    "id": "toronto-sta302-mvn",
+    "title": "STA 302: The Multivariate Normal Distribution",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/lectures/302f20Inference.pdf",
+    "id": "toronto-sta302-inference",
+    "title": "STA 302: Tests and Confidence Intervals",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/lectures/302f20Interpretation.pdf",
+    "id": "toronto-sta302-interpretation",
+    "title": "STA 302: Interpretation of Regression Coefficients",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/lectures/302f20CatIV.pdf",
+    "id": "toronto-sta302-cativ",
+    "title": "STA 302: Categorical Predictor Variables",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/lectures/302f20PolynomialRegression.pdf",
+    "id": "toronto-sta302-polynomialregression",
+    "title": "STA 302: Polynomial Regression",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/lectures/302f20PredictionIntervals.pdf",
+    "id": "toronto-sta302-predictionintervals",
+    "title": "STA 302: Prediction Intervals",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/lectures/302f20Diagnostics.pdf",
+    "id": "toronto-sta302-diagnostics",
+    "title": "STA 302: Regression Diagnostics",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/lectures/302f20GLS.pdf",
+    "id": "toronto-sta302-gls",
+    "title": "STA 302: Weighted and Generalized Least Squares",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/lectures/302f20CenteredModel.pdf",
+    "id": "toronto-sta302-centeredmodel",
+    "title": "STA 302: Centered Explanatory Variables",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/lectures/302f20RandomIVs.pdf",
+    "id": "toronto-sta302-randomivs",
+    "title": "STA 302: Random Explanatory Variables",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/lectures/302f20OmittedVariables.pdf",
+    "id": "toronto-sta302-omittedvariables",
+    "title": "STA 302: Omitted Variables and Instrumental Variables",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/quizzes/302f20Quiz1.pdf",
+    "id": "toronto-sta302-quiz-1",
+    "title": "STA 302: Quiz 1",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/quizzes/302f20Quiz3.pdf",
+    "id": "toronto-sta302-quiz-3",
+    "title": "STA 302: Quiz 3",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/quizzes/302f20Quiz4.pdf",
+    "id": "toronto-sta302-quiz-4",
+    "title": "STA 302: Quiz 4",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/quizzes/302f20Quiz6.pdf",
+    "id": "toronto-sta302-quiz-6",
+    "title": "STA 302: Quiz 6",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/quizzes/302f20Quiz7.pdf",
+    "id": "toronto-sta302-quiz-7",
+    "title": "STA 302: Quiz 7",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/quizzes/302f20Quiz8.pdf",
+    "id": "toronto-sta302-quiz-8",
+    "title": "STA 302: Quiz 8",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/quizzes/302f20Quiz9.pdf",
+    "id": "toronto-sta302-quiz-9",
+    "title": "STA 302: Quiz 9",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/quizzes/302f20Quiz10.pdf",
+    "id": "toronto-sta302-quiz-10",
+    "title": "STA 302: Quiz 10",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/quizzes/302f20Quiz11.pdf",
+    "id": "toronto-sta302-quiz-11",
+    "title": "STA 302: Quiz 11",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/260s20/examstudy/260s20Test1A.pdf",
+    "id": "toronto-sta260-test-1a-2020",
+    "title": "STA 260: Test 1A",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 260",
+    "course_title": "Probability and Statistics II",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "statistics",
+      "probability"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~zworski/Notes_279.pdf",
+    "id": "berkeley-math-279-pde-condensed-matter",
+    "title": "PDE Methods in Condensed Matter Physics",
+    "authors": [
+      "Zhongkai Tao",
+      "Maciej Zworski"
+    ],
+    "course_code": "MATH 279",
+    "course_title": "Topics in Partial Differential Equations",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "differential-equations",
+      "mathematical-physics"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/ProblemSets/probset1.pdf",
+    "id": "berkeley-math-202b-problem-set-1",
+    "title": "Math 202B: Problem Set 1",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "analysis",
+      "functional-analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/ProblemSets/probset2.pdf",
+    "id": "berkeley-math-202b-problem-set-2",
+    "title": "Math 202B: Problem Set 2",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "analysis",
+      "functional-analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/ProblemSets/probset3.pdf",
+    "id": "berkeley-math-202b-problem-set-3",
+    "title": "Math 202B: Problem Set 3",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "analysis",
+      "functional-analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/ProblemSets/probset4.pdf",
+    "id": "berkeley-math-202b-problem-set-4",
+    "title": "Math 202B: Problem Set 4",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "analysis",
+      "functional-analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/ProblemSets/probset5.pdf",
+    "id": "berkeley-math-202b-problem-set-5",
+    "title": "Math 202B: Problem Set 5",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "analysis",
+      "functional-analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/ProblemSets/probset6.pdf",
+    "id": "berkeley-math-202b-problem-set-6",
+    "title": "Math 202B: Problem Set 6",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "analysis",
+      "functional-analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/ProblemSets/probset8.pdf",
+    "id": "berkeley-math-202b-problem-set-8",
+    "title": "Math 202B: Problem Set 8",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "analysis",
+      "functional-analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/ProblemSets/probset9.pdf",
+    "id": "berkeley-math-202b-problem-set-9",
+    "title": "Math 202B: Problem Set 9",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "analysis",
+      "functional-analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/ProblemSets/probset10.pdf",
+    "id": "berkeley-math-202b-problem-set-10",
+    "title": "Math 202B: Problem Set 10",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "analysis",
+      "functional-analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/ProblemSets/probset11.pdf",
+    "id": "berkeley-math-202b-problem-set-11",
+    "title": "Math 202B: Problem Set 11",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "analysis",
+      "functional-analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/ProblemSets/probset12.pdf",
+    "id": "berkeley-math-202b-problem-set-12",
+    "title": "Math 202B: Problem Set 12",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "analysis",
+      "functional-analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/ProblemSets/probset13.pdf",
+    "id": "berkeley-math-202b-problem-set-13",
+    "title": "Math 202B: Problem Set 13",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "analysis",
+      "functional-analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/Lectures/L1.pdf",
+    "id": "berkeley-math-202b-l1",
+    "title": "Product Measures",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/Lectures/topic2.pdf",
+    "id": "berkeley-math-202b-topic2",
+    "title": "Lebesgue Measure on Rⁿ",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/Lectures/topic3.pdf",
+    "id": "berkeley-math-202b-topic3",
+    "title": "Normed Vector Spaces and the Hahn–Banach Theorem",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "functional-analysis",
+      "analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/Lectures/topic4.pdf",
+    "id": "berkeley-math-202b-topic4",
+    "title": "The Baire Category Theorem and Applications to Banach Spaces",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "functional-analysis",
+      "analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/Lectures/topicfourier.pdf",
+    "id": "berkeley-math-202b-topicfourier",
+    "title": "Fourier Series and Fourier Transform: Convolution",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/Lectures/topicfourier2.pdf",
+    "id": "berkeley-math-202b-topicfourier2",
+    "title": "Fourier Series and Fourier Transform",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/Lectures/fourier3.pdf",
+    "id": "berkeley-math-202b-fourier3",
+    "title": "On Convergence of Fourier Series",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/Lectures/diff.pdf",
+    "id": "berkeley-math-202b-diff",
+    "title": "Differentiation of Integrals and the Maximal Function",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~mchrist/Math202B/Exams/mtexamsolns.pdf",
+    "id": "berkeley-math-202b-midterm-solutions-2014",
+    "title": "Math 202B: Midterm Examination Solutions with Comments",
+    "authors": [
+      "Michael Christ"
+    ],
+    "course_code": "MATH 202B",
+    "course_title": "Introduction to Topology and Analysis",
+    "level": "graduate",
+    "type": "exam",
+    "topics": [
+      "analysis",
+      "functional-analysis"
+    ],
+    "year": 2014,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://web.math.princeton.edu/~rvan/acm217/hw1.pdf",
+    "id": "caltech-acm-217-homework-1",
+    "title": "ACM 217: Homework 1",
+    "authors": [
+      "Ramon van Handel"
+    ],
+    "course_code": "ACM 217",
+    "course_title": "Advanced Topics in Stochastic Analysis",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "probability"
+    ],
+    "year": 2007,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://web.math.princeton.edu/~rvan/acm217/hw2.pdf",
+    "id": "caltech-acm-217-homework-2",
+    "title": "ACM 217: Homework 2",
+    "authors": [
+      "Ramon van Handel"
+    ],
+    "course_code": "ACM 217",
+    "course_title": "Advanced Topics in Stochastic Analysis",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "probability"
+    ],
+    "year": 2007,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://web.math.princeton.edu/~rvan/acm217/hw3.pdf",
+    "id": "caltech-acm-217-homework-3",
+    "title": "ACM 217: Homework 3",
+    "authors": [
+      "Ramon van Handel"
+    ],
+    "course_code": "ACM 217",
+    "course_title": "Advanced Topics in Stochastic Analysis",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "probability"
+    ],
+    "year": 2007,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://web.math.princeton.edu/~rvan/acm217/hw4.pdf",
+    "id": "caltech-acm-217-homework-4",
+    "title": "ACM 217: Homework 4",
+    "authors": [
+      "Ramon van Handel"
+    ],
+    "course_code": "ACM 217",
+    "course_title": "Advanced Topics in Stochastic Analysis",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "probability"
+    ],
+    "year": 2007,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://web.math.princeton.edu/~rvan/acm217/hw5.pdf",
+    "id": "caltech-acm-217-homework-5",
+    "title": "ACM 217: Homework 5",
+    "authors": [
+      "Ramon van Handel"
+    ],
+    "course_code": "ACM 217",
+    "course_title": "Advanced Topics in Stochastic Analysis",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "probability"
+    ],
+    "year": 2007,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://web.math.princeton.edu/~rvan/acm217/handout040307.pdf",
+    "id": "caltech-acm-217-infinite-moments",
+    "title": "ACM 217 Handout: Random Variables with Infinite Moments",
+    "authors": [
+      "Ramon van Handel"
+    ],
+    "course_code": "ACM 217",
+    "course_title": "Advanced Topics in Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability"
+    ],
+    "year": 2007,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://web.math.princeton.edu/~rvan/acm217/handout040507.pdf",
+    "id": "caltech-acm-217-completeness-lp",
+    "title": "ACM 217 Handout: Completeness of Lᵖ",
+    "authors": [
+      "Ramon van Handel"
+    ],
+    "course_code": "ACM 217",
+    "course_title": "Advanced Topics in Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "functional-analysis"
+    ],
+    "year": 2007,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://kcborder.caltech.edu/Notes/IFT.pdf",
+    "id": "caltech-border-ift",
+    "title": "Notes on the Implicit Function Theorem",
+    "authors": [
+      "KC Border"
+    ],
+    "course_code": null,
+    "course_title": null,
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://kcborder.caltech.edu/Notes/LeibnizRule.pdf",
+    "id": "caltech-border-leibnizrule",
+    "title": "Differentiating an Integral: Leibniz' Rule",
+    "authors": [
+      "KC Border"
+    ],
+    "course_code": null,
+    "course_title": null,
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://kcborder.caltech.edu/Notes/IntegrationByParts.pdf",
+    "id": "caltech-border-integrationbyparts",
+    "title": "Notes on Integration by Parts",
+    "authors": [
+      "KC Border"
+    ],
+    "course_code": null,
+    "course_title": null,
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://kcborder.caltech.edu/Notes/Alternative.pdf",
+    "id": "caltech-border-alternative",
+    "title": "Alternative Linear Inequalities",
+    "authors": [
+      "KC Border"
+    ],
+    "course_code": null,
+    "course_title": null,
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization",
+      "algebra"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://kcborder.caltech.edu/Notes/SeparatingHyperplane.pdf",
+    "id": "caltech-border-separatinghyperplane",
+    "title": "Separating Hyperplane Theorems",
+    "authors": [
+      "KC Border"
+    ],
+    "course_code": null,
+    "course_title": null,
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization",
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://kcborder.caltech.edu/Notes/Supergrad.pdf",
+    "id": "caltech-border-supergrad",
+    "title": "Supergradients",
+    "authors": [
+      "KC Border"
+    ],
+    "course_code": null,
+    "course_title": null,
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization",
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://kcborder.caltech.edu/Notes/ConeExample.pdf",
+    "id": "caltech-border-coneexample",
+    "title": "A Polyhedral Cone Counterexample",
+    "authors": [
+      "KC Border"
+    ],
+    "course_code": null,
+    "course_title": null,
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://kcborder.caltech.edu/Notes/MetricSpaces.pdf",
+    "id": "caltech-border-metricspaces",
+    "title": "What to Remember about Metric Spaces",
+    "authors": [
+      "KC Border"
+    ],
+    "course_code": null,
+    "course_title": null,
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "topology",
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://kcborder.caltech.edu/Notes/IntroTopology.pdf",
+    "id": "caltech-border-introtopology",
+    "title": "Introduction to Point-Set Topology",
+    "authors": [
+      "KC Border"
+    ],
+    "course_code": null,
+    "course_title": null,
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "topology"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://kcborder.caltech.edu/Notes/Correspondences.pdf",
+    "id": "caltech-border-correspondences",
+    "title": "Introduction to Correspondences",
+    "authors": [
+      "KC Border"
+    ],
+    "course_code": null,
+    "course_title": null,
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "topology",
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://kcborder.caltech.edu/Notes/StochasticDominance.pdf",
+    "id": "caltech-border-stochasticdominance",
+    "title": "Comparing Probability Distributions",
+    "authors": [
+      "KC Border"
+    ],
+    "course_code": null,
+    "course_title": null,
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://kcborder.caltech.edu/Notes/Kolmogorov.pdf",
+    "id": "caltech-border-kolmogorov",
+    "title": "Expository Notes on the Kolmogorov Extension Problem",
+    "authors": [
+      "KC Border"
+    ],
+    "course_code": null,
+    "course_title": null,
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://kcborder.caltech.edu/Notes/AsymptoticCones.pdf",
+    "id": "caltech-border-asymptoticcones",
+    "title": "Sums of Sets, etc.",
+    "authors": [
+      "KC Border"
+    ],
+    "course_code": null,
+    "course_title": null,
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "analysis",
+      "optimization"
+    ],
+    "year": null,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~vaintrob/141/fpracsol.pdf",
+    "id": "berkeley-math-141-final-practice-solutions",
+    "title": "Math 141: Final Practice Solutions",
+    "authors": [
+      "Dmitry Vaintrob"
+    ],
+    "course_code": "MATH 141",
+    "course_title": "Elementary Differential Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~vaintrob/141/m2practice.pdf",
+    "id": "berkeley-math-141-midterm-2-practice-problems",
+    "title": "Math 141: Midterm 2 and Final Exam Practice Problems",
+    "authors": [
+      "Dmitry Vaintrob"
+    ],
+    "course_code": "MATH 141",
+    "course_title": "Elementary Differential Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~vaintrob/141/pset2.pdf",
+    "id": "berkeley-math-141-homework-2",
+    "title": "Math 141: Homework 2",
+    "authors": [
+      "Dmitry Vaintrob"
+    ],
+    "course_code": "MATH 141",
+    "course_title": "Elementary Differential Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~vaintrob/141/pset3.pdf",
+    "id": "berkeley-math-141-homework-3",
+    "title": "Math 141: Homework 3",
+    "authors": [
+      "Dmitry Vaintrob"
+    ],
+    "course_code": "MATH 141",
+    "course_title": "Elementary Differential Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~vaintrob/141/pset4.pdf",
+    "id": "berkeley-math-141-homework-4",
+    "title": "Math 141: Homework 4",
+    "authors": [
+      "Dmitry Vaintrob"
+    ],
+    "course_code": "MATH 141",
+    "course_title": "Elementary Differential Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~vaintrob/141/pset5.pdf",
+    "id": "berkeley-math-141-homework-5",
+    "title": "Math 141: Homework 5",
+    "authors": [
+      "Dmitry Vaintrob"
+    ],
+    "course_code": "MATH 141",
+    "course_title": "Elementary Differential Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~vaintrob/141/pset6.pdf",
+    "id": "berkeley-math-141-homework-6",
+    "title": "Math 141: Homework 6",
+    "authors": [
+      "Dmitry Vaintrob"
+    ],
+    "course_code": "MATH 141",
+    "course_title": "Elementary Differential Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~vaintrob/141/pset8.pdf",
+    "id": "berkeley-math-141-homework-8",
+    "title": "Math 141: Homework 8",
+    "authors": [
+      "Dmitry Vaintrob"
+    ],
+    "course_code": "MATH 141",
+    "course_title": "Elementary Differential Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~vaintrob/141/m1practice.pdf",
+    "id": "berkeley-math-141-midterm-1-practice-problems",
+    "title": "Math 141: Midterm 1 and Final Exam Practice Problems",
+    "authors": [
+      "Dmitry Vaintrob"
+    ],
+    "course_code": "MATH 141",
+    "course_title": "Elementary Differential Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~vaintrob/141/m1practicesol.pdf",
+    "id": "berkeley-math-141-midterm-1-practice-solutions",
+    "title": "Math 141: Midterm 1 and Final Exam Practice Problems with Solutions",
+    "authors": [
+      "Dmitry Vaintrob"
+    ],
+    "course_code": "MATH 141",
+    "course_title": "Elementary Differential Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~ribet/115/mt1ans.pdf",
+    "id": "berkeley-math-115-midterm-1-2012",
+    "title": "Math 115: First Midterm Exam with Solutions",
+    "authors": [
+      "Kenneth A. Ribet"
+    ],
+    "course_code": "MATH 115",
+    "course_title": "Introduction to Number Theory",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "number-theory"
+    ],
+    "year": 2012,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~ribet/115/mt2ans.pdf",
+    "id": "berkeley-math-115-midterm-2-2012",
+    "title": "Math 115: Last Midterm Exam with Solutions",
+    "authors": [
+      "Kenneth A. Ribet"
+    ],
+    "course_code": "MATH 115",
+    "course_title": "Introduction to Number Theory",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "number-theory"
+    ],
+    "year": 2012,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://math.berkeley.edu/~ribet/115/hw11.pdf",
+    "id": "berkeley-math-115-homework-11-2012",
+    "title": "Math 115: Homework 11",
+    "authors": [
+      "Kenneth A. Ribet"
+    ],
+    "course_code": "MATH 115",
+    "course_title": "Introduction to Number Theory",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "number-theory"
+    ],
+    "year": 2012,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/nhoell/MAT224/Practice_test2.pdf",
+    "id": "toronto-mat224-practice-midterm-2-2019",
+    "title": "MAT224 Linear Algebra II: Practice Midterm 2",
+    "authors": [
+      "Nicholas Hoell"
+    ],
+    "course_code": "MAT224",
+    "course_title": "Linear Algebra II",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "algebra"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/nhoell/MAT224/Practice_test1.pdf",
+    "id": "toronto-mat224-practice-midterm-1-2019",
+    "title": "MAT224 Linear Algebra II: Practice Midterm 1",
+    "authors": [
+      "Nicholas Hoell"
+    ],
+    "course_code": "MAT224",
+    "course_title": "Linear Algebra II",
+    "level": "undergraduate",
+    "type": "exam",
+    "topics": [
+      "algebra"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/nhoell/MAT224/Warm-up.pdf",
+    "id": "toronto-mat224-warm-up",
+    "title": "MAT224 Linear Algebra II: Warm-Up",
+    "authors": [
+      "Nicholas Hoell"
+    ],
+    "course_code": "MAT224",
+    "course_title": "Linear Algebra II",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "algebra"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/nhoell/MAT224/Problems_2.pdf",
+    "id": "toronto-mat224-more-problems",
+    "title": "MAT224 Linear Algebra II: More Linear Algebra II Problems",
+    "authors": [
+      "Nicholas Hoell"
+    ],
+    "course_code": "MAT224",
+    "course_title": "Linear Algebra II",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "algebra"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/nhoell/MAT224/Extra_probs1.pdf",
+    "id": "toronto-mat224-extra-problems-1",
+    "title": "MAT224 Linear Algebra II: Extra Problems I",
+    "authors": [
+      "Nicholas Hoell"
+    ],
+    "course_code": "MAT224",
+    "course_title": "Linear Algebra II",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "algebra"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/Lec_01.pdf",
+    "id": "toronto-mat344-week-1",
+    "title": "MAT344 Combinatorics: Lecture Notes, Week 1",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/ps1.pdf",
+    "id": "toronto-mat344-problem-set-1",
+    "title": "MAT344 Combinatorics: Problem Set 1",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/Lec_02.pdf",
+    "id": "toronto-mat344-week-2",
+    "title": "MAT344 Combinatorics: Lecture Notes, Week 2",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/ps2.pdf",
+    "id": "toronto-mat344-problem-set-2",
+    "title": "MAT344 Combinatorics: Problem Set 2",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/tutorial-1-solutions.pdf",
+    "id": "toronto-mat344-tutorial-1",
+    "title": "MAT344 Combinatorics: Tutorial 1 with Solutions",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/Lec_03.pdf",
+    "id": "toronto-mat344-week-3",
+    "title": "MAT344 Combinatorics: Lecture Notes, Week 3",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/ps3.pdf",
+    "id": "toronto-mat344-problem-set-3",
+    "title": "MAT344 Combinatorics: Problem Set 3",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/tutorial-2-solutions.pdf",
+    "id": "toronto-mat344-tutorial-2",
+    "title": "MAT344 Combinatorics: Tutorial 2 with Solutions",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/Lec_04.pdf",
+    "id": "toronto-mat344-week-4",
+    "title": "MAT344 Combinatorics: Lecture Notes, Week 4",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/ps4.pdf",
+    "id": "toronto-mat344-problem-set-4",
+    "title": "MAT344 Combinatorics: Problem Set 4",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/tutorial-3-solutions.pdf",
+    "id": "toronto-mat344-tutorial-3",
+    "title": "MAT344 Combinatorics: Tutorial 3 with Solutions",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/Lec_05.pdf",
+    "id": "toronto-mat344-week-5",
+    "title": "MAT344 Combinatorics: Lecture Notes, Week 5",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/tutorial-4-solutions.pdf",
+    "id": "toronto-mat344-tutorial-4",
+    "title": "MAT344 Combinatorics: Tutorial 4 with Solutions",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/ps5.pdf",
+    "id": "toronto-mat344-problem-set-5",
+    "title": "MAT344 Combinatorics: Problem Set 5",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/Lec_07.pdf",
+    "id": "toronto-mat344-week-7",
+    "title": "MAT344 Combinatorics: Lecture Notes, Week 7",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/ps6.pdf",
+    "id": "toronto-mat344-problem-set-6",
+    "title": "MAT344 Combinatorics: Problem Set 6",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/tutorial-5-solutions.pdf",
+    "id": "toronto-mat344-tutorial-5",
+    "title": "MAT344 Combinatorics: Tutorial 5 with Solutions",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/Lec_08.pdf",
+    "id": "toronto-mat344-week-8",
+    "title": "MAT344 Combinatorics: Lecture Notes, Week 8",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/tutorial-6-solutions.pdf",
+    "id": "toronto-mat344-tutorial-6",
+    "title": "MAT344 Combinatorics: Tutorial 6 with Solutions",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/ps7.pdf",
+    "id": "toronto-mat344-problem-set-7",
+    "title": "MAT344 Combinatorics: Problem Set 7",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/Lec_09.pdf",
+    "id": "toronto-mat344-week-9",
+    "title": "MAT344 Combinatorics: Lecture Notes, Week 9",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/ps8.pdf",
+    "id": "toronto-mat344-problem-set-8",
+    "title": "MAT344 Combinatorics: Problem Set 8",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/tutorial-7-solutions.pdf",
+    "id": "toronto-mat344-tutorial-7",
+    "title": "MAT344 Combinatorics: Tutorial 7 with Solutions",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/Lec_10.pdf",
+    "id": "toronto-mat344-week-10",
+    "title": "MAT344 Combinatorics: Lecture Notes, Week 10",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/ps9.pdf",
+    "id": "toronto-mat344-problem-set-9",
+    "title": "MAT344 Combinatorics: Problem Set 9",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/tutorial-8-solutions.pdf",
+    "id": "toronto-mat344-tutorial-8",
+    "title": "MAT344 Combinatorics: Tutorial 8 with Solutions",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/Lec_11.pdf",
+    "id": "toronto-mat344-week-11",
+    "title": "MAT344 Combinatorics: Lecture Notes, Week 11",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/ps10.pdf",
+    "id": "toronto-mat344-problem-set-10",
+    "title": "MAT344 Combinatorics: Problem Set 10",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/tutorial-9-solutions.pdf",
+    "id": "toronto-mat344-tutorial-9",
+    "title": "MAT344 Combinatorics: Tutorial 9 with Solutions",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/practice_final.pdf",
+    "id": "toronto-mat344-final-practice-2019",
+    "title": "MAT344 Combinatorics: Practice Questions for the Final",
+    "authors": [
+      "Balazs Elek"
+    ],
+    "course_code": "MAT344",
+    "course_title": "Introduction to Combinatorics",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/formulas/2101f19Formulas2.pdf",
+    "id": "toronto-sta2101-formulas",
+    "title": "STA 2101: Formula Sheet",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "other",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/assignments/2101f19Assignment1.pdf",
+    "id": "toronto-sta2101-assignment-1",
+    "title": "STA 2101: Assignment 1",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/assignments/2101f19Assignment2.pdf",
+    "id": "toronto-sta2101-assignment-2",
+    "title": "STA 2101: Assignment 2",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/assignments/2101f19Assignment3.pdf",
+    "id": "toronto-sta2101-assignment-3",
+    "title": "STA 2101: Assignment 3",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/assignments/2101f19Assignment4.pdf",
+    "id": "toronto-sta2101-assignment-4",
+    "title": "STA 2101: Assignment 4",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/assignments/2101f19Assignment5.pdf",
+    "id": "toronto-sta2101-assignment-5",
+    "title": "STA 2101: Assignment 5",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/assignments/2101f19Assignment6.pdf",
+    "id": "toronto-sta2101-assignment-6",
+    "title": "STA 2101: Assignment 6",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/assignments/2101f19Assignment7.pdf",
+    "id": "toronto-sta2101-assignment-7",
+    "title": "STA 2101: Assignment 7",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/assignments/2101f19Assignment8.pdf",
+    "id": "toronto-sta2101-assignment-8",
+    "title": "STA 2101: Assignment 8",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/assignments/2101f19Assignment9.pdf",
+    "id": "toronto-sta2101-assignment-9",
+    "title": "STA 2101: Assignment 9",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/lectures/2101f19Outline.pdf",
+    "id": "toronto-sta2101-identifiability-rules",
+    "title": "STA 2101: Rules for Parameter Identifiability",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/readings/AppendixA.pdf",
+    "id": "toronto-sta2101-appendix-a",
+    "title": "STA 2101: Review and Background Material (Appendix A)",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 2101",
+    "course_title": "Methods of Applied Statistics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics",
+      "probability"
+    ],
+    "year": 2019,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/formulas/302f20Formulas10.pdf",
+    "id": "toronto-sta302-formulas",
+    "title": "STA 302: Formula Sheet",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "other",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/assignments/302f20Assignment1.pdf",
+    "id": "toronto-sta302-assignment-1",
+    "title": "STA 302: Assignment 1",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/assignments/302f20Assignment2.pdf",
+    "id": "toronto-sta302-assignment-2",
+    "title": "STA 302: Assignment 2",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/assignments/302f20Assignment3.pdf",
+    "id": "toronto-sta302-assignment-3",
+    "title": "STA 302: Assignment 3",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/assignments/302f20Assignment4.pdf",
+    "id": "toronto-sta302-assignment-4",
+    "title": "STA 302: Assignment 4",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/assignments/302f20Assignment5.pdf",
+    "id": "toronto-sta302-assignment-5",
+    "title": "STA 302: Assignment 5",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/assignments/302f20Assignment6.pdf",
+    "id": "toronto-sta302-assignment-6",
+    "title": "STA 302: Assignment 6",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/assignments/302f20Assignment7.pdf",
+    "id": "toronto-sta302-assignment-7",
+    "title": "STA 302: Assignment 7",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/assignments/302f20Assignment8.pdf",
+    "id": "toronto-sta302-assignment-8",
+    "title": "STA 302: Assignment 8",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/assignments/302f20Assignment9.pdf",
+    "id": "toronto-sta302-assignment-9",
+    "title": "STA 302: Assignment 9",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/assignments/302f20Assignment10.pdf",
+    "id": "toronto-sta302-assignment-10",
+    "title": "STA 302: Assignment 10",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/assignments/302f20Assignment11.pdf",
+    "id": "toronto-sta302-assignment-11",
+    "title": "STA 302: Assignment 11",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/assignments/302f20Assignment12.pdf",
+    "id": "toronto-sta302-assignment-12",
+    "title": "STA 302: Assignment 12",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/quizzes/302f20Quiz2.pdf",
+    "id": "toronto-sta302-quiz-2",
+    "title": "STA 302: Quiz 2",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://utstat.utoronto.ca/~brunner/oldclass/302f20/quizzes/302f20Quiz5.pdf",
+    "id": "toronto-sta302-quiz-5",
+    "title": "STA 302: Quiz 5",
+    "authors": [
+      "Jerry Brunner"
+    ],
+    "course_code": "STA 302",
+    "course_title": "Methods of Data Analysis I",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics"
+    ],
+    "year": 2020,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~aditya/Site/Statistics_153;_Spring_2012_files/Spring2012Statistics153LectureTwo.pdf",
+    "id": "berkeley-stat-153-lecture-2",
+    "title": "Stat 153 Time Series: Lecture 2",
+    "authors": [
+      "Aditya Guntuboyina"
+    ],
+    "course_code": "STAT 153",
+    "course_title": "Introduction to Time Series",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics",
+      "probability"
+    ],
+    "year": 2012,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~aditya/Site/Statistics_153;_Spring_2012_files/Spring2012Statistics153LectureThree.pdf",
+    "id": "berkeley-stat-153-lecture-3",
+    "title": "Stat 153 Time Series: Lecture 3",
+    "authors": [
+      "Aditya Guntuboyina"
+    ],
+    "course_code": "STAT 153",
+    "course_title": "Introduction to Time Series",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics",
+      "probability"
+    ],
+    "year": 2012,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~aditya/Site/Statistics_153;_Spring_2012_files/Spring2012Statistics153LectureFour.pdf",
+    "id": "berkeley-stat-153-lecture-4",
+    "title": "Stat 153 Time Series: Lecture 4",
+    "authors": [
+      "Aditya Guntuboyina"
+    ],
+    "course_code": "STAT 153",
+    "course_title": "Introduction to Time Series",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics",
+      "probability"
+    ],
+    "year": 2012,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~aditya/Site/Statistics_153;_Spring_2012_files/Spring2012Statistics153LectureFive.pdf",
+    "id": "berkeley-stat-153-lecture-5",
+    "title": "Stat 153 Time Series: Lecture 5",
+    "authors": [
+      "Aditya Guntuboyina"
+    ],
+    "course_code": "STAT 153",
+    "course_title": "Introduction to Time Series",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics",
+      "probability"
+    ],
+    "year": 2012,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~aditya/Site/Statistics_153;_Spring_2012_files/Spring2012Statistics153LectureSix.pdf",
+    "id": "berkeley-stat-153-lecture-6",
+    "title": "Stat 153 Time Series: Lecture 6",
+    "authors": [
+      "Aditya Guntuboyina"
+    ],
+    "course_code": "STAT 153",
+    "course_title": "Introduction to Time Series",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics",
+      "probability"
+    ],
+    "year": 2012,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~aditya/Site/Statistics_153;_Spring_2012_files/Spring2012Statistics153LectureSeven.pdf",
+    "id": "berkeley-stat-153-lecture-7",
+    "title": "Stat 153 Time Series: Lecture 7",
+    "authors": [
+      "Aditya Guntuboyina"
+    ],
+    "course_code": "STAT 153",
+    "course_title": "Introduction to Time Series",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics",
+      "probability"
+    ],
+    "year": 2012,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~aditya/Site/Statistics_153;_Spring_2012_files/Spring2012Statistics153LectureEight.pdf",
+    "id": "berkeley-stat-153-lecture-8",
+    "title": "Stat 153 Time Series: Lecture 8",
+    "authors": [
+      "Aditya Guntuboyina"
+    ],
+    "course_code": "STAT 153",
+    "course_title": "Introduction to Time Series",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "statistics",
+      "probability"
+    ],
+    "year": 2012,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~aditya/Site/Statistics_153;_Spring_2012_files/Spring2012Statistics153Homework1.pdf",
+    "id": "berkeley-stat-153-homework-1",
+    "title": "Stat 153 Time Series: Homework 1",
+    "authors": [
+      "Aditya Guntuboyina"
+    ],
+    "course_code": "STAT 153",
+    "course_title": "Introduction to Time Series",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics",
+      "probability"
+    ],
+    "year": 2012,
+    "priority": 80,
+    "force_link": true
+  },
+  {
+    "url": "https://www.stat.berkeley.edu/~aditya/Site/Statistics_153;_Spring_2012_files/Spring2012Statistics153Homework2.pdf",
+    "id": "berkeley-stat-153-homework-2",
+    "title": "Stat 153 Time Series: Homework 2",
+    "authors": [
+      "Aditya Guntuboyina"
+    ],
+    "course_code": "STAT 153",
+    "course_title": "Introduction to Time Series",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "statistics",
+      "probability"
+    ],
+    "year": 2012,
+    "priority": 80,
+    "force_link": true
   }
 ]

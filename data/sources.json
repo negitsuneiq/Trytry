@@ -565,7 +565,8 @@
       "https://people.math.harvard.edu/archive/21a_fall_15/homework.html",
       "https://people.math.harvard.edu/archive/21a_fall_16/homework.html",
       "https://people.math.harvard.edu/archive/21a_fall_17/homework.html",
-      "https://people.math.harvard.edu/~wboney/fall16/"
+      "https://people.math.harvard.edu/~wboney/fall16/",
+      "https://www.utsc.utoronto.ca/people/kupers/teaching/"
     ],
     "scope": [
       "https://people.math.harvard.edu/~ctm/home/text/class/harvard/",
@@ -591,7 +592,10 @@
       "https://web.math.princeton.edu/math_alive/notes.shtml",
       "https://web.math.princeton.edu/~js129/teaching.html",
       "https://web.math.princeton.edu/~gunning/",
-      "https://web.math.princeton.edu/math_alive/syllabus.shtml"
+      "https://web.math.princeton.edu/math_alive/syllabus.shtml",
+      "https://web.math.princeton.edu/~rvan/",
+      "https://yuxinchen2020.github.io/ele522_optimization/lectures.html",
+      "https://yuxinchen2020.github.io/ele520_math_data/lectures.html"
     ],
     "scope": [],
     "maxDepth": 0,
@@ -719,7 +723,10 @@
       "http://www.its.caltech.edu/~zuev/teaching/2026Fall/ACM116.html",
       "http://www.its.caltech.edu/~zuev/teaching/2026Winter/ACM95a100a.htm",
       "http://www.its.caltech.edu/~zuev/teaching/2026Spring/IDS157.htm",
-      "http://www.its.caltech.edu/~esp/acm95b/ACM95b.html"
+      "http://www.its.caltech.edu/~esp/acm95b/ACM95b.html",
+      "https://web.math.princeton.edu/~rvan/acm217/acm217.html",
+      "https://kcborder.caltech.edu/Courses/Ec121a/Ec121a-Home.shtml",
+      "https://kcborder.caltech.edu/Notes.shtml"
     ],
     "scope": [],
     "maxDepth": 0,
@@ -735,7 +742,19 @@
       "https://math.berkeley.edu/~ogus/",
       "https://math.berkeley.edu/~pglutz/114snotes.html",
       "https://math.berkeley.edu/~antonio/math125A/",
-      "https://math.berkeley.edu/~scanlon/"
+      "https://math.berkeley.edu/~scanlon/",
+      "https://math.berkeley.edu/~mchrist/Math202B/202Bcoursepage.html",
+      "https://www.stat.berkeley.edu/~wfithian/courses/stat210a/",
+      "https://math.berkeley.edu/~serganov/math252/",
+      "https://www.stat.berkeley.edu/~aldous/205A/",
+      "https://math.berkeley.edu/~apaulin/Teaching.html",
+      "https://math.berkeley.edu/~gbergman/ug.hndts/",
+      "https://math.berkeley.edu/~nikhil/courses/121a/",
+      "https://math.berkeley.edu/~rezakhan/",
+      "https://math.berkeley.edu/~vaintrob/141/math141.html",
+      "https://math.berkeley.edu/~ribet/115/",
+      "https://math.berkeley.edu/~zworski/",
+      "https://www.stat.berkeley.edu/~aditya/Site/Statistics_153%3B_Spring_2012.html"
     ],
     "scope": [
       "https://math.berkeley.edu/~ogus/"
@@ -827,7 +846,13 @@
       "http://www.math.ucla.edu/~ynm/books.htm",
       "http://www.math.ucla.edu/~ynm/114l.1.21s",
       "http://www.math.ucla.edu/~ynm/114c.1.19w",
-      "https://www.math.ucla.edu/~ineeman/220a.1.11f/"
+      "https://www.math.ucla.edu/~ineeman/220a.1.11f/",
+      "https://www.math.ucla.edu/~petersen/",
+      "https://www.math.ucla.edu/~honda/",
+      "https://www.math.ucla.edu/~mikehill/Teaching/Math121.html",
+      "https://www.math.ucla.edu/~lvese/164.1.15w/",
+      "https://www.math.ucla.edu/~radko/115ah.1.03f/index.html",
+      "https://www.math.ucla.edu/~mbonk/33a.3.13f/"
     ],
     "scope": [
       "https://www.math.ucla.edu/~tao/resource/general/"
@@ -878,7 +903,15 @@
       "https://www.math.utoronto.ca/~weiss/set_theory.html",
       "https://www.math.utoronto.ca/~weiss/model_theory.html",
       "https://www.cs.toronto.edu/~shaharry/csc438/",
-      "https://www.math.toronto.edu/campesat/mat246.html"
+      "https://www.math.toronto.edu/campesat/mat246.html",
+      "https://www.math.toronto.edu/selick/",
+      "https://www.math.utoronto.ca/~jeffrey/mat1301/",
+      "https://www.math.utoronto.ca/ivrii/PDE-textbook/Chapter0/S0.html",
+      "https://www.math.toronto.edu/nhoell/MAT224/",
+      "https://www.math.toronto.edu/balazse/2019_Fall_MAT344/index.html",
+      "https://utstat.utoronto.ca/~brunner/oldclass/2101f19/",
+      "https://utstat.utoronto.ca/~brunner/oldclass/302f20/",
+      "https://utstat.utoronto.ca/~brunner/oldclass/260s20/"
     ],
     "scope": [],
     "maxDepth": 0,
