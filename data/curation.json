@@ -1470,7 +1470,9 @@
       "numerical-analysis"
     ],
     "year": 2019,
-    "priority": 20
+    "priority": 20,
+    "force_link": true,
+    "note": "Holds third-party items that the file excludes from the OCW licence: link only."
   },
   {
     "url": "https://ocw.mit.edu/courses/18-335j-introduction-to-numerical-methods-spring-2019/35b30d8c4896f95264ee1b135fe031f2_MIT18_335JS19_lec26.pdf",
@@ -1658,7 +1660,9 @@
       "algebraic-geometry"
     ],
     "year": 2021,
-    "priority": 20
+    "priority": 20,
+    "force_link": true,
+    "note": "Holds third-party items that the file excludes from the OCW licence: link only."
   },
   {
     "url": "https://ocw.mit.edu/courses/18-783-elliptic-curves-spring-2021/597144daafd05ed68ba5145a505148cc_MIT18_783S21_notes2.pdf",
@@ -1730,7 +1734,9 @@
       "algebraic-geometry"
     ],
     "year": 2021,
-    "priority": 20
+    "priority": 20,
+    "force_link": true,
+    "note": "Holds third-party items that the file excludes from the OCW licence: link only."
   },
   {
     "url": "https://ocw.mit.edu/courses/18-783-elliptic-curves-spring-2021/0299e2fef94d866b78e3c3fcd036fb40_MIT18_783S21_notes6.pdf",
@@ -24299,7 +24305,9 @@
       "statistics"
     ],
     "year": 2022,
-    "priority": 60
+    "priority": 60,
+    "force_link": true,
+    "note": "Holds third-party items that the file excludes from the OCW licence: link only."
   },
   {
     "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_studio1_slides.pdf",
@@ -24356,7 +24364,9 @@
       "statistics"
     ],
     "year": 2022,
-    "priority": 60
+    "priority": 60,
+    "force_link": true,
+    "note": "Holds third-party items that the file excludes from the OCW licence: link only."
   },
   {
     "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_lec04.pdf",
@@ -24622,7 +24632,9 @@
       "statistics"
     ],
     "year": 2022,
-    "priority": 60
+    "priority": 60,
+    "force_link": true,
+    "note": "Holds third-party items that the file excludes from the OCW licence: link only."
   },
   {
     "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_lec18.pdf",
@@ -24869,7 +24881,9 @@
       "statistics"
     ],
     "year": 2022,
-    "priority": 60
+    "priority": 60,
+    "force_link": true,
+    "note": "Holds third-party items that the file excludes from the OCW licence: link only."
   },
   {
     "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_class03_pset.pdf",
@@ -24888,7 +24902,9 @@
       "statistics"
     ],
     "year": 2022,
-    "priority": 60
+    "priority": 60,
+    "force_link": true,
+    "note": "Holds third-party items that the file excludes from the OCW licence: link only."
   },
   {
     "url": "https://ocw.mit.edu/courses/18-05-introduction-to-probability-and-statistics-spring-2022/mit18_05_s22_pset03_sol.pdf",
@@ -28831,7 +28847,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/28b906907cba5b677e70eafe5e7da274_MIT18_156S16_Lec1-2.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_Lec1-2.pdf",
     "id": "mit-18-156-ocw-s16-lec1-2",
     "title": "18.156 Differential Analysis II: Lecture 1-2: Review of Harmonic Functions and the Perspective We Take on Elliptic PDE",
     "authors": [
@@ -28849,7 +28865,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/f16b37140a54c4464285aa5fd1c2ce0f_MIT18_156S16_Lec3.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_Lec3.pdf",
     "id": "mit-18-156-ocw-s16-lec3",
     "title": "18.156 Differential Analysis II: Lecture 3: Finding Other Second Derivatives from the Laplacian",
     "authors": [
@@ -28867,7 +28883,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/e0e89b2b447ab07a4cfe29a349925932_MIT18_156S16_lec4.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec4.pdf",
     "id": "mit-18-156-ocw-s16-lec4",
     "title": "18.156 Differential Analysis II: Lecture 4: Korn's Inequality I",
     "authors": [
@@ -28885,7 +28901,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/2a167573b1412e48588f173774f6e158_MIT18_156S16_lec5.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec5.pdf",
     "id": "mit-18-156-ocw-s16-lec5",
     "title": "18.156 Differential Analysis II: Lecture 5: Korn's Inequality II",
     "authors": [
@@ -28903,7 +28919,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/a79d6108062c3822f708f040e967b2ef_MIT18_156S16_lec6.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec6.pdf",
     "id": "mit-18-156-ocw-s16-lec6",
     "title": "18.156 Differential Analysis II: Lecture 6: Schauder's Inequality",
     "authors": [
@@ -28921,7 +28937,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/091bf989a474217c56f80bbb84cead6e_MIT18_156S16_lec7.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec7.pdf",
     "id": "mit-18-156-ocw-s16-lec7",
     "title": "18.156 Differential Analysis II: Lecture 7: Using Functional Analysis to Solve Elliptic PDE",
     "authors": [
@@ -28939,7 +28955,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/0f7233291fe1c944d7170aeb6f822e42_MIT18_156S16_lec8.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec8.pdf",
     "id": "mit-18-156-ocw-s16-lec8",
     "title": "18.156 Differential Analysis II: Lecture 8: Sobolev Inequality I",
     "authors": [
@@ -28957,7 +28973,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/76b27cd9cf7c7df0b06f35b41a91de39_MIT18_156S16_lec9.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec9.pdf",
     "id": "mit-18-156-ocw-s16-lec9",
     "title": "18.156 Differential Analysis II: Lecture 9: Sobolev Inequality II",
     "authors": [
@@ -28975,7 +28991,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/045cf240688351f14d53c0b03b5a7b8a_MIT18_156S16_lec10-12.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec10-12.pdf",
     "id": "mit-18-156-ocw-s16-lec10-12",
     "title": "18.156 Differential Analysis II: Lecture 10-12: De Giorgi-Nash-Moser Inequality",
     "authors": [
@@ -28993,7 +29009,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/96a5e39a84559c56b6886b54d649a1ce_MIT18_156S16_lec13.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec13.pdf",
     "id": "mit-18-156-ocw-s16-lec13",
     "title": "18.156 Differential Analysis II: Lecture 13: Non-Linear Elliptic PDE I",
     "authors": [
@@ -29011,7 +29027,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/39f42812c6df9f5c2efa08f14576b1db_MIT18_156S16_lec14.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec14.pdf",
     "id": "mit-18-156-ocw-s16-lec14",
     "title": "18.156 Differential Analysis II: Lecture 14: Non-Linear Elliptic PDE II",
     "authors": [
@@ -29029,7 +29045,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/55aecc1fcdb0dd7604d14b4b6f8af092_MIT18_156S16_lec15.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec15.pdf",
     "id": "mit-18-156-ocw-s16-lec15",
     "title": "18.156 Differential Analysis II: Lecture 15: Barriers",
     "authors": [
@@ -29047,7 +29063,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/9c99a3dac10758d6f895e76a4e5415e3_MIT18_156S16_lec16-17.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec16-17.pdf",
     "id": "mit-18-156-ocw-s16-lec16-17",
     "title": "18.156 Differential Analysis II: Lecture 16-17: Minimal Graphs",
     "authors": [
@@ -29065,7 +29081,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/11ff671d15a581a49df12872e2e2f096_MIT18_156S16_lec20.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec20.pdf",
     "id": "mit-18-156-ocw-s16-lec20",
     "title": "18.156 Differential Analysis II: Lecture 20: Gauss Circle Problem I",
     "authors": [
@@ -29083,7 +29099,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/81f82cd58fadb3710be46202cf978d72_MIT18_156S16_lec21.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec21.pdf",
     "id": "mit-18-156-ocw-s16-lec21",
     "title": "18.156 Differential Analysis II: Lecture 21: Gauss Circle Problem II",
     "authors": [
@@ -29101,7 +29117,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/2d177c180ec185768a5d9c817077b341_MIT18_156S16_lec22-24.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec22-24.pdf",
     "id": "mit-18-156-ocw-s16-lec22-24",
     "title": "18.156 Differential Analysis II: Lecture 22-24: Fourier Analysis in PDE and Interpolation",
     "authors": [
@@ -29119,7 +29135,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/2ca358a3c4052009c0d74c23cacc87c1_MIT18_156S16_lec25.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec25.pdf",
     "id": "mit-18-156-ocw-s16-lec25",
     "title": "18.156 Differential Analysis II: Lecture 25: Applications of Interpolation",
     "authors": [
@@ -29137,7 +29153,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/9298e2e46787978653f8d4c9689cf3a5_MIT18_156S16_lec26.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec26.pdf",
     "id": "mit-18-156-ocw-s16-lec26",
     "title": "18.156 Differential Analysis II: Lecture 26: Calderon-Zygmund Inequality I",
     "authors": [
@@ -29155,7 +29171,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/c956b03645a1d98c3e8ceb7b86fe996d_MIT18_156S16_lec27.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec27.pdf",
     "id": "mit-18-156-ocw-s16-lec27",
     "title": "18.156 Differential Analysis II: Lecture 27: Calderon-Zygmund Inequality II",
     "authors": [
@@ -29173,7 +29189,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/770671b5e8c06ea0875ca5e06b354d13_MIT18_156S16_lec28.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec28.pdf",
     "id": "mit-18-156-ocw-s16-lec28",
     "title": "18.156 Differential Analysis II: Lecture 28: Littlewood-Paley Theory",
     "authors": [
@@ -29191,7 +29207,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/ed87a807e372f43ce0843aff3b15d224_MIT18_156S16_lec29.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec29.pdf",
     "id": "mit-18-156-ocw-s16-lec29",
     "title": "18.156 Differential Analysis II: Lecture 29: Strichartz Inequality I",
     "authors": [
@@ -29209,7 +29225,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/750d02eb30d0ddad96c0b696fb815846_MIT18_156S16_lec30.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec30.pdf",
     "id": "mit-18-156-ocw-s16-lec30",
     "title": "18.156 Differential Analysis II: Lecture 30: Strichartz Inequality II",
     "authors": [
@@ -29227,7 +29243,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/b315aabcc4dc129ddca4efb122d86f0e_MIT18_156S16_lec31-34.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_lec31-34.pdf",
     "id": "mit-18-156-ocw-s16-lec31-34",
     "title": "18.156 Differential Analysis II: Lecture 31-34: The Nonlinear Schrödinger Equation",
     "authors": [
@@ -29245,7 +29261,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/e96bfd70fcffcf193aaa6b7e43b8da4f_MIT18_156S16_reviewprobs.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_reviewprobs.pdf",
     "id": "mit-18-156-ocw-s16-review-problems",
     "title": "18.156 Differential Analysis II: Optional Problems for Study and Review",
     "authors": [
@@ -29263,7 +29279,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/4f859229b899435952f0dc9b7884ab8e_MIT18_156S16_pset1.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_pset1.pdf",
     "id": "mit-18-156-ocw-s16-ps1",
     "title": "18.156 Differential Analysis II: Problem Set 1",
     "authors": [
@@ -29281,7 +29297,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/a6eed14c4c43c555fdc45e28105c0344_MIT18_156S16_pset2.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_pset2.pdf",
     "id": "mit-18-156-ocw-s16-ps2",
     "title": "18.156 Differential Analysis II: Problem Set 2",
     "authors": [
@@ -29299,7 +29315,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/bf1cda905b640c316daa1bdab7fd674e_MIT18_156S16_pset3.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_pset3.pdf",
     "id": "mit-18-156-ocw-s16-ps3",
     "title": "18.156 Differential Analysis II: Problem Set 3",
     "authors": [
@@ -29317,7 +29333,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/8a233e7f0c6b2dabcf93c7e22ad99bc3_MIT18_156S16_pset4.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_pset4.pdf",
     "id": "mit-18-156-ocw-s16-ps4",
     "title": "18.156 Differential Analysis II: Problem Set 4",
     "authors": [
@@ -29335,7 +29351,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/8378691f6ed347722c3320809c91793b_MIT18_156S16_pset5.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_pset5.pdf",
     "id": "mit-18-156-ocw-s16-ps5",
     "title": "18.156 Differential Analysis II: Problem Set 5",
     "authors": [
@@ -29353,7 +29369,7 @@
     "priority": 60
   },
   {
-    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/b78f916ae8acfe2404325a005563cf44_MIT18_156S16_pset6.pdf",
+    "url": "https://ocw.mit.edu/courses/18-156-differential-analysis-ii-partial-differential-equations-and-fourier-analysis-spring-2016/MIT18_156S16_pset6.pdf",
     "id": "mit-18-156-ocw-s16-ps6",
     "title": "18.156 Differential Analysis II: Problem Set 6",
     "authors": [
@@ -31655,7 +31671,9 @@
       "probability"
     ],
     "year": 2022,
-    "priority": 60
+    "priority": 60,
+    "force_link": true,
+    "note": "Holds third-party items that the file excludes from the OCW licence: link only."
   },
   {
     "url": "https://ocw.mit.edu/courses/18-226-probabilistic-methods-in-combinatorics-fall-2022/mit18_226_f22_lec24-26.pdf",
@@ -39751,7 +39769,9 @@
       "geometry"
     ],
     "year": 2022,
-    "priority": 60
+    "priority": 60,
+    "force_link": true,
+    "note": "The open licence in the file belongs to a picture (or is the function space C_c^0), not to the document: link only."
   },
   {
     "url": "https://people.math.harvard.edu/~knill/teaching/math154/handouts/probability-theory-2025.pdf",
@@ -39785,7 +39805,9 @@
       "logic"
     ],
     "year": 2022,
-    "priority": 60
+    "priority": 60,
+    "force_link": true,
+    "note": "The open licence in the file belongs to a picture (or is the function space C_c^0), not to the document: link only."
   },
   {
     "url": "https://people.math.harvard.edu/~knill/teaching/mathe320_2022/handouts/00-worksheet.pdf",
@@ -54086,7 +54108,9 @@
       "information-computation"
     ],
     "year": 2015,
-    "priority": 60
+    "priority": 60,
+    "force_link": true,
+    "note": "Holds third-party items that the file excludes from the OCW licence: link only."
   },
   {
     "url": "https://ocw.mit.edu/courses/18-657-mathematics-of-machine-learning-fall-2015/d61d6c8e64ed20efff3e6ca4fc88742b_MIT18_657F15_PS1_Sol.pdf",
@@ -58215,7 +58239,9 @@
       "analysis"
     ],
     "year": 2006,
-    "priority": 60
+    "priority": 60,
+    "force_link": true,
+    "note": "The open licence in the file belongs to a picture (or is the function space C_c^0), not to the document: link only."
   },
   {
     "url": "https://www.math.ucla.edu/~tao/247a.1.06f/notes2.pdf",

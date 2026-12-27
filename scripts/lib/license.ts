@@ -16,7 +16,8 @@ export interface LicenseFinding {
 const CC_URL = /creativecommons\.org\/(licenses|publicdomain)\/(by(?:-nc)?(?:-sa|-nd)?|zero|mark)\/(\d\.\d)/i;
 
 const CC_TEXT: [RegExp, License][] = [
-  [/(?:CC[\s-]?0|CC\s?Zero|Creative Commons Zero)\b/i, 'CC0-1.0'],
+  // Not a bare "CC0": extracted text also has the function space C_c^0(R^n) as "Cc0 (Rn)".
+  [/\bCC[\s-]?(?:0|Zero)\s*(?:v?1\.0|licen[cs]e|universal|public domain)|Creative Commons (?:Zero|CC0)\b/i, 'CC0-1.0'],
   [/Attribution[\s-]+Non[\s-]?Commercial[\s-]+Share[\s-]?Alike\s*(\d\.\d)?/i, 'CC-BY-NC-SA-4.0'],
   [/Attribution[\s-]+Non[\s-]?Commercial[\s-]+No[\s-]?Deriv(?:atives|s)\s*(\d\.\d)?/i, 'CC-BY-NC-ND-4.0'],
   [/Attribution[\s-]+Non[\s-]?Commercial\s*(\d\.\d)?(?![\s-]+(?:Share|No))/i, 'CC-BY-NC-4.0'],
@@ -53,6 +54,18 @@ function fromUrl(m: RegExpMatchArray): License | null {
   return known(`CC-${code.toUpperCase()}-${ver}`);
 }
 
+/** A credit such as "Image courtesy of xkcd. License: CC BY-NC" licenses that picture, not the document. */
+const PICTURE = /\b(?:images?|pictures?|photos?|photographs?|figures?|graphics?|illustrations?|cartoons?|comics?|paintings?|frescos?|maps?|wikimedia|wikipedia|xkcd|©)(?![a-z])/i;
+
+/** First match of `re` that is not part of a picture credit (looks back over the same credit line). */
+function ownMatch(text: string, re: RegExp): RegExpExecArray | null {
+  for (const m of text.matchAll(new RegExp(re.source, re.flags.includes('g') ? re.flags : re.flags + 'g'))) {
+    const before = text.slice(Math.max(0, m.index - 110), m.index);
+    if (!PICTURE.test(before) || /\b(?:this|these|the) (?:document|text|book|notes?|work|lecture notes|course)\b[^.]*$/i.test(before)) return m as RegExpExecArray;
+  }
+  return null;
+}
+
 function snippetAround(text: string, idx: number) {
   return text.slice(Math.max(0, idx - 80), idx + 160).replace(/\s+/g, ' ').trim();
 }
@@ -67,21 +80,22 @@ function withoutTemplateNotes(text: string): string {
 }
 
 export function detectLicense(raw: string): LicenseFinding {
-  const text = withoutTemplateNotes(raw);
+  // PDF text breaks lines inside sentences; the patterns below expect single spaces.
+  const text = withoutTemplateNotes(raw).replace(/\s+/g, ' ');
   const excluded = EXCLUSION.test(text);
-  const url = text.match(CC_URL);
+  const url = ownMatch(text, CC_URL);
   if (url) {
     const lic = fromUrl(url);
     if (lic) return { license: excluded ? 'all-rights-reserved' : lic, excluded, snippet: snippetAround(text, url.index ?? 0) };
   }
   for (const [re, lic] of CC_TEXT) {
-    const m = text.match(re);
+    const m = ownMatch(text, re);
     if (m) {
       const id = versioned(lic, m[1]);
       return { license: excluded ? 'all-rights-reserved' : id, excluded, snippet: snippetAround(text, m.index ?? 0) };
     }
   }
-  const pd = text.match(PUBLIC_DOMAIN);
+  const pd = ownMatch(text, PUBLIC_DOMAIN);
   if (pd) return { license: 'Public-Domain', excluded, snippet: snippetAround(text, pd.index ?? 0) };
   const arr = text.match(ARR);
   if (arr || excluded) return { license: 'all-rights-reserved', excluded, snippet: arr ? snippetAround(text, arr.index ?? 0) : null };

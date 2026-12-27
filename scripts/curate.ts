@@ -113,7 +113,16 @@ for (const e of ordered) {
 
   const size = c?.bytes ?? base.file_size ?? 0;
   const mayHost = !!c && c.verdict === 'host' && isRedistributable(lic) && !e.force_link && size <= MAX_HOSTED_FILE_BYTES;
-  if (mayHost && budget + size <= MAX_HOSTED_TOTAL_BYTES) {
+  // Not crawled this time (no cache, or another part of the list was crawled): a copy that is
+  // already here and unchanged stays.
+  const here = !c && !e.force_link && base.hosted && base.file_path && isRedistributable(lic) ? join(PUBLIC_DIR, base.file_path) : null;
+  if (here && existsSync(here) && sha(readFileSync(here)) === base.sha256) {
+    rec.hosted = true;
+    rec.file_path = base.file_path;
+    rec.file_size = base.file_size;
+    budget += rec.file_size ?? 0;
+    keepFiles.add(here);
+  } else if (mayHost && budget + size <= MAX_HOSTED_TOTAL_BYTES) {
     const dir = join(DOCS_DIR, rec.university);
     mkdirSync(dir, { recursive: true });
     const dest = join(dir, `${rec.id}.pdf`);
