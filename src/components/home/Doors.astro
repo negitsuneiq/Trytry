@@ -1,0 +1,24 @@
+---
+// The ways out of the film into the rest of the site. On the last frame, and under
+// the title where the film does not play (styles/bina.css).
+interface Props {
+  items: { href: string; name: string; note: string }[];
+  label: string;
+}
+const { items, label } = Astro.props;
+---
+
+<nav class="b-doors" aria-label={label}>
+  <ul>
+    {
+      items.map((d) => (
+        <li>
+          <a href={d.href}>
+            <span class="display">{d.name}</span>
+            <small class="mono">{d.note}</small>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</nav>

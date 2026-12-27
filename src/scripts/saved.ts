@@ -285,12 +285,11 @@ export function syncDom(): void {
   });
 }
 
-/** The home page's one-line "where you left off" strip; hidden unless there is history. */
+/** The library page's one-line "where you left off" strip; hidden unless there is history. */
 function syncResume(): void {
   const strip = document.querySelector<HTMLElement>('[data-resume]');
   if (!strip) return;
   const l = read().l;
-  const was = !strip.hidden;
   if (!l) {
     strip.hidden = true;
   } else {
@@ -299,9 +298,6 @@ function syncResume(): void {
     strip.querySelector('[data-resume-t]')!.textContent = l.t;
     strip.querySelector('[data-resume-c]')!.textContent = l.c ? ` — ${l.c}` : '';
     strip.hidden = false;
-  }
-  if (was !== !strip.hidden && document.querySelector('[data-home]') && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    import('./home').then((m) => m.refreshScroll());
   }
 }
 

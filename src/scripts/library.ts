@@ -37,37 +37,19 @@ export function initLibrary() {
   const cfg = readCfg();
   const grid = root.querySelector<HTMLElement>('[data-grid]')!;
   const ccfg = readCourseCfg();
-  const start = () =>
-    Promise.all([loadIndex(cfg), ccfg ? loadCourses(ccfg).catch(() => [] as CourseRec[]) : Promise.resolve([] as CourseRec[])]).then(
-      ([recs, crecs]) => setup(root, grid, cfg, recs, ccfg, crecs),
-      () => {
-        grid.setAttribute('aria-busy', 'false');
-        grid.innerHTML = '';
-        const box = root.querySelector<HTMLElement>('[data-none]')!;
-        const p = box.querySelector<HTMLElement>('[data-none-msg]')!;
-        p.textContent = cfg.ui.error;
-        box.querySelectorAll('[data-none-extra]').forEach((e) => ((e as HTMLElement).hidden = true));
-        box.setAttribute('role', 'alert');
-        box.hidden = false;
-      },
-    );
-  // The /library/ page needs the index at once. Embedded in the home page, the library sits several
-  // screens down: fetch the ~770 KB index only when it is within 1.5 viewports, or when the search field is used.
-  if (!root.closest('[data-home]')) return void start();
-  let started = false;
-  const go = () => {
-    if (started) return;
-    started = true;
-    io?.disconnect();
-    root.removeEventListener('focusin', go);
-    root.removeEventListener('pointerdown', go);
-    start();
-  };
-  const io = 'IntersectionObserver' in window ? new IntersectionObserver((e) => e.some((x) => x.isIntersecting) && go(), { rootMargin: '150% 0px' }) : null;
-  if (io) io.observe(root);
-  else go();
-  root.addEventListener('focusin', go);
-  root.addEventListener('pointerdown', go);
+  void Promise.all([loadIndex(cfg), ccfg ? loadCourses(ccfg).catch(() => [] as CourseRec[]) : Promise.resolve([] as CourseRec[])]).then(
+    ([recs, crecs]) => setup(root, grid, cfg, recs, ccfg, crecs),
+    () => {
+      grid.setAttribute('aria-busy', 'false');
+      grid.innerHTML = '';
+      const box = root.querySelector<HTMLElement>('[data-none]')!;
+      const p = box.querySelector<HTMLElement>('[data-none-msg]')!;
+      p.textContent = cfg.ui.error;
+      box.querySelectorAll('[data-none-extra]').forEach((e) => ((e as HTMLElement).hidden = true));
+      box.setAttribute('role', 'alert');
+      box.hidden = false;
+    },
+  );
 }
 
 function setup(root: HTMLElement, grid: HTMLElement, cfg: ReturnType<typeof readCfg>, recs: CardRec[], ccfg: ReturnType<typeof readCourseCfg>, crecs: CourseRec[]) {

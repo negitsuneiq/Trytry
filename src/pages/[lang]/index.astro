@@ -1,124 +1,15 @@
 ---
+// The home page is the film: the building, its floors and its books. Everything
+// else has its own page; the doors on the last frame and the menu lead there.
 import Base from '../../layouts/Base.astro';
 import BinaScene from '../../components/home/BinaScene.astro';
-import DefinitionScene from '../../components/home/DefinitionScene.astro';
-import DepartmentsRail from '../../components/home/DepartmentsRail.astro';
-import LibraryScene from '../../components/home/LibraryScene.astro';
-import PathGrid from '../../components/PathGrid.astro';
-import { studyPaths } from '../../lib/study';
-import QedScene from '../../components/home/QedScene.astro';
-import { t, type Lang } from '../../i18n/strings';
+import type { Lang } from '../../i18n/strings';
 import { langPaths } from '../../lib/routes';
 
 export const getStaticPaths = langPaths;
 const lang = Astro.params.lang as Lang;
-const s = t(lang);
 ---
 
 <Base lang={lang}>
-  <div class="home" data-home>
-    <BinaScene lang={lang} />
-    <DefinitionScene lang={lang} />
-    <DepartmentsRail lang={lang} />
-    <LibraryScene lang={lang} />
-    <section class="start" aria-labelledby="start-h">
-      <div class="wrap">
-        <h2 id="start-h" class="display h-lg">{s.paths.homeTitle}</h2>
-        <p class="lede">{s.paths.homeBody}</p>
-        <PathGrid paths={studyPaths} lang={lang} heading="h3" compact />
-      </div>
-    </section>
-    <QedScene lang={lang} />
-
-    <aside class="margin" aria-hidden="true">
-      <span class="mono m-label" data-margin-label>§ 0 · {s.home.margin.title}</span>
-      <span class="m-rule"><span class="m-fill" data-margin-fill></span></span>
-      <span class="mono m-page" data-margin-page>0 / 3</span>
-    </aside>
-  </div>
+  <BinaScene lang={lang} />
 </Base>
-
-<script>
-  import { initHome } from '../../scripts/home';
-  let stop: (() => void) | null = null;
-  document.addEventListener('astro:page-load', () => {
-    stop?.();
-    stop = initHome();
-  });
-  document.addEventListener('astro:before-swap', () => {
-    stop?.();
-    stop = null;
-  });
-</script>
-
-<style>
-  /* With motion, each pinned scene ends under the next one, which slides
-     over it like the next sheet of a manuscript. */
-  .home:global(.is-staged) :global(.def-scene),
-  .home:global(.is-staged) :global(.rail-scene) {
-    position: relative;
-    margin-top: -100svh;
-    background: var(--bg);
-    box-shadow: 0 -28px 50px -30px rgb(23 20 15 / 0.45);
-  }
-  .home:global(.is-staged) :global(.def-scene) {
-    z-index: 2;
-  }
-  .home:global(.is-staged) :global(.rail-scene) {
-    z-index: 3;
-  }
-  .start {
-    padding-block: clamp(48px, 7vw, 96px) clamp(24px, 4vw, 48px);
-  }
-  .start .lede {
-    max-width: 56ch;
-    margin: 16px 0 clamp(28px, 4vw, 44px);
-  }
-  .home > .start,
-  .home > :global(.library-scene),
-  .home > :global(.qed-scene) {
-    position: relative;
-    z-index: 4;
-    background: var(--bg);
-  }
-
-  /* Running margin, like the running head of a printed paper. */
-  .margin {
-    display: none;
-  }
-  @media (min-width: 1200px) {
-    .margin {
-      position: fixed;
-      left: 14px;
-      top: 50%;
-      z-index: 20;
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      transform: translateY(-50%) rotate(180deg);
-      writing-mode: vertical-rl;
-      color: var(--fg-muted);
-      pointer-events: none;
-      transition:
-        color 0.4s,
-        opacity 0.4s;
-    }
-    .margin.is-off {
-      opacity: 0;
-    }
-  }
-  .m-rule {
-    position: relative;
-    width: 1px;
-    height: 120px;
-    background: currentColor;
-    opacity: 0.4;
-  }
-  .m-fill {
-    position: absolute;
-    inset: 0;
-    background: currentColor;
-    transform-origin: 50% 100%;
-    transform: scaleY(var(--p, 0));
-  }
-</style>

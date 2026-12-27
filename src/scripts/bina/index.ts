@@ -82,15 +82,16 @@ function wire(stage: HTMLElement, cfg: BinaCfg) {
   });
 }
 
-/** The header is glass over the building and paper once the next sheet has covered it. */
+/** The header is glass over the building and paper once the building has scrolled away. */
 function watchHeader(section: HTMLElement, signal: AbortSignal) {
   const meta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
   const paper = meta?.content ?? '';
-  let next = section.nextElementSibling as HTMLElement | null;
-  while (next && !next.offsetHeight) next = next.nextElementSibling as HTMLElement | null; // scripts and styles
   let past: boolean | null = null;
   const update = () => {
-    const now = (next?.getBoundingClientRect().top ?? 1) < 40;
+    const bottom = section.getBoundingClientRect().bottom;
+    // The last frame is scrolling away under the header: give the header a ground of its own.
+    section.classList.toggle('is-leaving', bottom < innerHeight - 24);
+    const now = bottom < 40;
     if (now === past) return;
     past = now;
     section.classList.toggle('is-past', now);

@@ -1,8 +1,8 @@
 /* The library building on the home page. Everything is under .bina: parts of
    the markup are built in the browser and cannot carry scoped-style attributes. */
 
-/* With motion the film runs over eleven screens; its stage stays put while the
-   page scrolls. The last screen belongs to the next sheet, which slides over. */
+/* With motion the film runs over ten and a half screens; its stage stays put
+   while the page scrolls and leaves with the last frame. */
 .bina {
   position: relative;
   height: 100vh;
@@ -12,12 +12,12 @@
 }
 @media (prefers-reduced-motion: no-preference) {
   .bina {
-    height: 1150vh;
-    height: 1150lvh;
+    height: 1050vh;
+    height: 1050lvh;
   }
   .bina.is-flat {
-    height: 200vh;
-    height: 200lvh;
+    height: 100vh;
+    height: 100lvh;
   }
 }
 .b-stage {
@@ -275,6 +275,54 @@
 }
 .b-load.is-done {
   opacity: 0;
+}
+
+/* ── Doors to the rest of the site ── */
+.b-doors {
+  max-width: 620px;
+  margin-top: clamp(22px, 3.4vh, 34px);
+}
+.b-doors ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0 18px;
+  padding: 0;
+  list-style: none;
+}
+.b-doors a {
+  display: block;
+  min-height: 64px;
+  padding: 12px 0 10px;
+  border-top: 1px solid rgb(255 246 228 / 0.5);
+  line-height: 1.15;
+  pointer-events: auto;
+  transition:
+    border-color 0.3s,
+    color 0.3s;
+}
+.b-doors a:hover {
+  border-color: #ffd76a;
+  color: #ffd76a;
+}
+.b-doors span {
+  display: block;
+  font-size: 1.1875rem;
+  font-weight: 500;
+}
+.b-doors small {
+  display: block;
+  margin-top: 5px;
+  font-size: 0.8125rem;
+}
+.b-end:not(.is-on) .b-doors a {
+  pointer-events: none;
+}
+/* Under the title only where there is no last frame to scroll to. */
+.b-hero .b-doors {
+  display: none;
+}
+.is-flat .b-hero .b-doors {
+  display: block;
 }
 
 /* ── Floor card ── */
@@ -750,6 +798,12 @@
   .b-hero .b-load {
     margin-top: 10px;
   }
+  .b-doors ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .b-doors a {
+    min-height: 58px;
+  }
   .b-floor {
     gap: 12px;
     bottom: 88px;
@@ -796,6 +850,9 @@
   .bina {
     transition-duration: 0.01s;
   }
+  .b-hero .b-doors {
+    display: block;
+  }
   .b-bar {
     display: none;
   }
@@ -806,7 +863,6 @@
 html:has(.bina:not(.is-past)) {
   background: #10192a; /* overscroll and scrollbar gutter */
 }
-html:has(.bina:not(.is-past)) .margin,
 html:has(.bina:not(.is-past)) .progress {
   opacity: 0;
 }
@@ -823,6 +879,9 @@ html:has(.bina:not(.is-past)):not(.menu-open) .site-header .bar::before {
   background: none;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
+}
+html:has(.bina.is-leaving:not(.is-past)):not(.menu-open) .site-header .bar::before {
+  background: #101624;
 }
 .site-header {
   transition:

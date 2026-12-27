@@ -257,13 +257,12 @@ export async function createFilm(stage, cfg, courses, host) {
   };
 
   // ── Scroll ───────────────────────────────────────────────────────────────
-  // The last screen of the section is covered by the next sheet of the page.
-  const range = () => (still || !section ? 0 : section.offsetHeight - 2 * H);
+  const range = () => (still || !section ? 0 : section.offsetHeight - H);
   const progressNow = () => (range() > 0 ? clamp((scrollY - section.offsetTop) / range(), 0, 1) : 0);
   const scrollToProgress = (p) => {
     if (range() > 0) window.scrollTo({ top: section.offsetTop + p * range(), behavior: 'instant' });
   };
-  const inView = () => !!section && scrollY < section.offsetTop + section.offsetHeight - H * 1.02;
+  const inView = () => !!section && scrollY < section.offsetTop + section.offsetHeight - H * 0.02;
 
   // ── Tweens ───────────────────────────────────────────────────────────────
   const running = new Set();

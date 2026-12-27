@@ -15,11 +15,10 @@ const locked = () => document.documentElement.classList.contains('bina-lock');
 
 let lenis: Lenis | null = null;
 let lenisLoading = false;
-let ownRaf = 0;
 let cleanups: (() => void)[] = [];
 
-/** Lenis smooth scrolling. Own rAF loop, until the home page hands it to GSAP's ticker. */
-async function initLenis(withGsap: boolean) {
+/** Lenis smooth scrolling. */
+async function initLenis() {
   if (reduced.matches) return;
   if (!lenis && !lenisLoading) {
     lenisLoading = true;
@@ -29,15 +28,9 @@ async function initLenis(withGsap: boolean) {
     if (locked()) lenis.stop();
     const loop = (t: number) => {
       lenis?.raf(t);
-      ownRaf = requestAnimationFrame(loop);
+      requestAnimationFrame(loop);
     };
-    ownRaf = requestAnimationFrame(loop);
-  }
-  if (withGsap && lenis && ownRaf) {
-    const home = await import('./home');
-    cancelAnimationFrame(ownRaf);
-    ownRaf = 0;
-    home.driveLenis(lenis);
+    requestAnimationFrame(loop);
   }
 }
 
@@ -257,11 +250,8 @@ document.addEventListener('astro:page-load', () => {
   watchMath();
   // Smooth scrolling is set up when the browser is idle.
   const gen = ++generation;
-  const home = !!document.querySelector('[data-home]');
-  idle(async () => {
-    if (gen !== generation) return; // navigated away meanwhile
-    await initLenis(home);
-    if (home && gen === generation && !reduced.matches) (await import('./home')).refreshScroll();
+  idle(() => {
+    if (gen === generation) initLenis(); // unless the visitor navigated away meanwhile
   });
 });
 

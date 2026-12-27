@@ -8,6 +8,10 @@ import '../../styles/bina.css';
 import { t, type Lang } from '../../i18n/strings';
 import { asset, href } from '../../lib/paths';
 import { binaFloors, binaTopicNames } from '../../lib/bina';
+import { books, documents } from '../../lib/data';
+import { courses } from '../../lib/courses';
+import { studyPaths } from '../../lib/study';
+import Doors from './Doors.astro';
 
 interface Props {
   lang: Lang;
@@ -18,6 +22,12 @@ const b = s.home.bina;
 const locale = lang === 'tr' ? 'tr-TR' : 'en-GB';
 const count = (forms: string[], n: number) => forms[n === 1 ? 0 : 1].replace('{n}', n.toLocaleString(locale));
 const floors = binaFloors.map((f, i) => ({ ...f, no: i + 1, url: href(lang, `universities/${f.s}`) }));
+const doors = [
+  { href: href(lang, 'library'), name: s.nav.library, note: count(b.docs, documents.length) },
+  { href: href(lang, 'paths'), name: s.nav.paths, note: count(b.pathsCount, studyPaths.length) },
+  { href: href(lang, 'courses'), name: s.nav.courses, note: count(b.courses, courses.length) },
+  { href: href(lang, 'books'), name: s.nav.books, note: count(b.booksCount, books.length) },
+];
 const cfg = {
   lang,
   locale,
@@ -31,8 +41,8 @@ const cfg = {
 };
 ---
 
-<section class="scene bina" data-scene="title" data-bina data-label={s.home.margin.title} aria-labelledby="hero-title">
-  <noscript><style>.bina{height:100svh}.bina .b-load{display:none}.bina .b-lift{opacity:1;visibility:visible}@media(max-width:1000px){.bina .b-hero{padding-bottom:300px}.bina [data-lift-toggle]{display:none}}</style></noscript>
+<section class="scene bina" data-bina aria-labelledby="hero-title">
+  <noscript><style>.bina{height:100svh}.bina .b-load{display:none}.bina .b-hero .b-doors{display:block}.bina .b-lift{opacity:1;visibility:visible}@media(max-width:1000px){.bina .b-hero{padding-bottom:300px}.bina [data-lift-toggle]{display:none}}</style></noscript>
   <div class="b-stage is-far" data-bina-stage>
     <picture class="b-poster">
       <source media="(max-aspect-ratio: 4/5)" srcset={`${asset('bina/ilk-dik-s.webp')} 800w, ${asset('bina/ilk-dik.webp')} 1600w`} sizes="max(100vw, 80vh)" />
@@ -52,7 +62,7 @@ const cfg = {
     <div class="b-top"></div>
 
     <div class="b-frame">
-      <a class="b-skip" href="#def-h">{b.skip}</a>
+      <a class="b-skip" href="#site-footer">{b.skip}</a>
 
       <div class="b-search b-ui" role="search">
         <label class="sr-only" for="b-q">{b.search}</label>
@@ -64,6 +74,7 @@ const cfg = {
         <h1 id="hero-title" class="display">{s.hero.titleA} {s.hero.titleB} <em>{s.hero.titleC}</em></h1>
         <p><span class="b-live">{b.sub}</span><span class="b-flat">{b.subFlat}</span></p>
         <p class="b-load mono" data-load aria-hidden="true"><span data-load-text>{b.loading}</span><i></i></p>
+        <Doors items={doors} label={b.doorsLabel} />
       </div>
 
       <div class="b-floor b-ui" data-floor>
@@ -77,13 +88,8 @@ const cfg = {
 
       <div class="b-end b-ui" data-end>
         <h2 class="display">{b.endTitle}</h2>
-        <p>
-          {
-            b.endText
-              .replace('{courses}', count(b.courses, floors.reduce((n, f) => n + f.courses, 0)))
-              .replace('{docs}', count(b.docs, floors.reduce((n, f) => n + f.docs, 0)))
-          }
-        </p>
+        <p>{b.endText}</p>
+        <Doors items={doors} label={b.doorsLabel} />
       </div>
 
       <nav class="b-lift b-ui" id="b-lift" aria-label={b.liftLabel} data-lift>

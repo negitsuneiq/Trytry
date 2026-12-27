@@ -219,29 +219,6 @@ body::after {
   color: var(--accent);
 }
 
-/* Theorem-style labels: "Lemma 2." with the number in red pencil. */
-.thm {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 0.35em;
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: clamp(1.2rem, 1.7vw, 1.5rem);
-  letter-spacing: -0.02em;
-  line-height: 1;
-}
-.thm b {
-  font-weight: 800;
-  color: var(--accent);
-}
-.thm::after {
-  content: '';
-  width: clamp(40px, 6vw, 96px);
-  height: 1px;
-  align-self: center;
-  background: var(--line-strong);
-  margin-left: 0.4em;
-}
 
 /* ── Layout ─────────────────────────────────────────────────────────────── */
 .wrap {
