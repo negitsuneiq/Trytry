@@ -202,7 +202,9 @@ export async function createFilm(stage, cfg, courses, host) {
     const wide = (half + 0.16) / (D * seenAsp());
     const legible = (H * seen) / (2 * D * 620); // 620 px per metre of shelf
     const tall = (high - low) / 2 / D / 0.62;
-    const t = clamp(Math.max(tall, Math.min(wide, legible)), T35 * 0.52, T35);
+    // On a wide screen it stops where the pots and old volumes beside the row are still in the picture.
+    const closest = T35 * lerp(0.52, 0.68, clamp((seenAsp() - 0.8) / 0.5, 0, 1));
+    const t = clamp(Math.max(tall, Math.min(wide, legible)), closest, T35);
     const over = Math.min(1.95, half + 0.16) - D * t * seenAsp();
     const drag = half > D * t * seenAsp();
     panMax = drag ? Math.max(0.1, over / AX.rf) : 0.03;

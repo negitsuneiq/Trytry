@@ -73,7 +73,7 @@ function staticState(home: HTMLElement): Off {
 function definitionScene(home: HTMLElement): Off {
   const stage = $('[data-def-stage]', home)!;
   const def = $('[data-def]', stage)!;
-  const split = SplitText.create(def, { type: 'words', wordsClass: 'w', tag: 'span' });
+  const split = SplitText.create(def, { type: 'words', wordsClass: 'w', tag: 'span', aria: 'none' });
   const words = split.words as HTMLElement[];
   const terms = $$('[data-term]', def);
   const rows = $$('[data-tally]', stage);
