@@ -241,6 +241,8 @@ const en = {
     count: (n: number) => (n === 1 ? '1 course' : `${n} courses`),
     noResults: 'No course matches this filter.',
     all: 'All courses',
+    newHead: 'Recently added',
+    newMore: (n: number) => (n === 1 ? '1 more course' : `${n} more courses`),
   },
   course: {
     word: 'Course',
@@ -658,6 +660,8 @@ const tr: Dict = {
     count: (n: number) => `${n} ders`,
     noResults: 'Bu filtreye uyan ders yok.',
     all: 'Tüm dersler',
+    newHead: 'Yeni eklenenler',
+    newMore: (n: number) => `${n} ders daha`,
   },
   course: {
     word: 'Ders',
