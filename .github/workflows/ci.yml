@@ -28,7 +28,7 @@ jobs:
       - name: Type check
         run: npx astro check
 
-      - name: Test the licence detector
+      - name: Test the licence detector and the search
         run: npm test
 
       - name: Validate data

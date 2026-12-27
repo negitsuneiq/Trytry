@@ -17,7 +17,7 @@
     "validate": "tsx scripts/validate.ts",
     "build": "npm run validate && npm run thumbnails && astro build",
     "preview": "astro preview",
-    "test": "tsx --test scripts/lib/*.test.ts",
+    "test": "tsx --test scripts/lib/*.test.ts src/scripts/*.test.ts",
     "check": "astro check && tsc --noEmit -p scripts/tsconfig.json"
   },
   "dependencies": {

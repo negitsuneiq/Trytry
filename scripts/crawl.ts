@@ -131,7 +131,11 @@ function extractLinks(html: string, base: string): { href: URL; text: string }[]
   return out;
 }
 
+/** Lecture recordings and their subtitles sit behind /download/ links too, at 100 MB and more each. */
+const MEDIA_EXT = /\.(mp4|m4v|mov|avi|webm|mp3|m4a|wav|srt|vtt|zip|jpe?g|png|gif)$/i;
+
 function looksLikePdf(u: URL, text: string) {
+  if (MEDIA_EXT.test(u.pathname)) return false;
   return /\.pdf$/i.test(u.pathname) || /\[?\bpdf\b\]?/i.test(text) || /\/download\b|\/pdf\//i.test(u.pathname);
 }
 
@@ -198,6 +202,10 @@ async function inspectPdf(
   if (r.contentType.includes('text/html')) {
     await r.res?.body?.cancel();
     return skip(HTML_NOT_PDF);
+  }
+  if (/^(video|audio|image)\//.test(r.contentType)) {
+    await r.res?.body?.cancel();
+    return skip(`not a PDF (${r.contentType.split(';')[0]})`);
   }
   const buf = await readCapped(r.res!, PDF_DOWNLOAD_LIMIT).catch(() => undefined);
   if (buf === undefined) return skip('download failed or stalled');

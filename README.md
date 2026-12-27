@@ -30,7 +30,7 @@ npm run preview
 | `npm run curate` | `data/curation.json`'da onaylanan adaylardan `data/documents.json`'ı üretir, barındırılabilir PDF'leri `public/docs/` altına kopyalar |
 | `npm run verify-links` | Tüm kaynak linklerini kontrol eder, `link_status` ve `last_checked` alanlarını günceller |
 | `npm run thumbnails` | Barındırılan PDF'lerin ilk sayfasından `public/thumbs/<id>.webp` ve ana sayfa için küçük `public/thumbs/sm/<id>.webp` üretir |
-| `npm test` | Lisans tanıyıcının daha önce yanıldığı ifadeleri sınar (`scripts/lib/license.test.ts`) |
+| `npm test` | Lisans tanıyıcının daha önce yanıldığı ifadeleri sınar (`scripts/lib/license.test.ts`) ve arama kutusunu (`src/scripts/search.test.ts`) |
 | `npm run validate` | Lisans politikası, dosya boyutu, SHA-256 ve şema kurallarını denetler; hata varsa build durur |
 | `npm run build` | Yukarıdaki doğrulama + önizleme + Astro build |
 | `npx astro check` | Tip denetimi (CI'da `.github/workflows/ci.yml` çalıştırır) |

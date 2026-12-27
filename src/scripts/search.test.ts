@@ -1,7 +1,7 @@
 // npm test — the search box: Turkish terms, course codes, typing mistakes.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { distance, makeDoc, parseQuery, resolveQuery, scoreDoc } from '../../src/scripts/search.ts';
+import { distance, makeDoc, parseQuery, resolveQuery, scoreDoc } from './search.ts';
 
 const docs = [
   makeDoc({ code: '18.100A', title: 'Real Analysis', people: 'Casey Rodriguez', rest: 'MIT Analysis' }),
