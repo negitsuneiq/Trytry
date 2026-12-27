@@ -164,6 +164,8 @@ const en = {
     other: 'Other',
   },
   doc: {
+    metaDescription: (course: string | null, uni: string, type: string, by: string | null, year: number | null, pages: number | null) =>
+      `${type}${by ? ` by ${by}` : ''}${course ? `, from ${course}` : ''}, ${uni}${year ? `, ${year}` : ''}${pages ? `. ${pages === 1 ? '1 page' : `${pages} pages`}` : ''}. Free to read, no login.`,
     hosted: 'Hosted',
     external: 'External link',
     openPdf: 'Open PDF',
@@ -570,6 +572,8 @@ const tr: Dict = {
     other: 'Diğer',
   },
   doc: {
+    metaDescription: (course: string | null, uni: string, type: string, by: string | null, year: number | null, pages: number | null) =>
+      `${type}${by ? `, ${by}` : ''}${course ? `, ${course}` : ''}, ${uni}${year ? `, ${year}` : ''}${pages ? `. ${pages} sayfa` : ''}. Ücretsiz, giriş gerekmez.`,
     hosted: 'Barındırılıyor',
     external: 'Dış bağlantı',
     openPdf: 'PDF’i aç',

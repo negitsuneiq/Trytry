@@ -16,6 +16,8 @@ import { topicName } from '../../../lib/topics';
 import { bytes, date, authorsLine, realYear } from '../../../lib/format';
 import { saveText } from '../../../lib/saveBtn';
 import { breadcrumbJsonLd } from '../../../lib/jsonld';
+import { uniShort } from '../../../lib/cover';
+import { cut, cutMiddle, TITLE_ROOM } from '../../../lib/cut';
 
 export function getStaticPaths() {
   return langCross(documents.map((doc) => ({ params: { id: doc.id }, props: { doc } })));
@@ -45,6 +47,15 @@ const trail: [string, string][] = [
   course ? [[course.code, course.title].filter(Boolean).join(' '), abs(href(lang, `courses/${course.slug}`))] : [uni?.name ?? doc.university, abs(href(lang, `universities/${doc.university}`))],
   [plainTex(short ?? doc.title), abs(href(lang, `doc/${doc.id}`))],
 ];
+// The page title leads with what tells this document from its neighbours, and keeps the course at the end:
+// "Lecture 7: Generating Functions · MIT 18.310". A code without a number ("Part II") names a year, not a course.
+const name = plainTex(short ?? doc.title);
+const from = ` · ${[uniShort(doc.university, uni?.name), doc.course_code && /\d/.test(doc.course_code) ? doc.course_code : doc.course_title && name.length < 24 ? cut(doc.course_title, 26) : null].filter(Boolean).join(' ')}`;
+const pageTitle = cutMiddle(name, Math.max(24, TITLE_ROOM - from.length)) + from;
+const description = [
+  name,
+  s.doc.metaDescription(courseLine(doc), uni?.name ?? '', s.types[doc.type], doc.authors.length ? authorsLine(doc.authors) : null, year, doc.pages ?? null),
+].join('. ');
 const saveBtn = saveText('doc', doc.id, false, { add: s.saved.save, remove: s.saved.unsave });
 
 const rows: [string, string | null, string?][] = [
@@ -58,7 +69,7 @@ const rows: [string, string | null, string?][] = [
 ];
 ---
 
-<Base lang={lang} title={plainTex(doc.title)} description={`${doc.authors.join(', ')} — ${uni?.name ?? ''}. ${s.types[doc.type]}, ${s.levels[doc.level]}.`} jsonLd={breadcrumbJsonLd(trail)}>
+<Base lang={lang} title={pageTitle} longTitle={plainTex(doc.title)} description={description} jsonLd={breadcrumbJsonLd(trail)}>
   <article class="doc" data-doc-view={doc.id} data-doc-title={plainTex(short ?? doc.title)} data-doc-course={courseLine(doc) ?? undefined} data-course-slug={course?.slug}>
     <div class="wrap">
       <nav class="crumbs mono" aria-label={s.a11y.breadcrumb}>
