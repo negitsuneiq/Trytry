@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import { at as asset } from './assets.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { photo, shot, frame, depthOf, GL } from './photo.js';
+import { city } from './city.js';
 /** The site's display face, for the names lettered on the building. */
 export const SANS = '"Bricolage Grotesque Variable", Arial, sans-serif';
 export const Y0 = 8,
@@ -26,22 +27,57 @@ export const A = { pos: [-54, 27, 122], look: [3, 27, -8], fr: [-0.2564, 0.2564,
   MP = [-22.9, 50.8],
   ML = [1.5, -4];
 export const WIDE = [-0.8104, 0.8106, 0.6394, -0.2724];
+// the streets from close by and from above the roofs
+const VIEW = { fr: [-0.9, 0.9, 0.36, -0.6446], low: near(19.3), high: near(62) };
+function near(y) {
+  const a = 0.41776;
+  return [
+    [-29.1, y, 65],
+    [-29.1 + Math.sin(a), y, 65 - Math.cos(a)],
+  ];
+}
+/** The top rails of the terraces: without their glass they are wires hanging in the sky. */
+function dropRails(g) {
+  const y = g.attributes.position;
+  const rail = (i) => {
+    const h = (y.getY(i) - Y0 + FH) % FH;
+    return h > 1.09 && h < 1.13;
+  };
+  const a = g.index.array;
+  const keep = [];
+  for (let i = 0; i < a.length; i += 3) if (!(rail(a[i]) && rail(a[i + 1]) && rail(a[i + 2]))) keep.push(a[i], a[i + 1], a[i + 2]);
+  g.setIndex(keep);
+}
 export async function makeKule(ren, unis, { small } = {}) {
-  const [glb, plan, fon, far, ...mid] = await Promise.all([
+  const [glb, plan, fon, far, street, above, ...mid] = await Promise.all([
     new GLTFLoader().loadAsync(asset('film/kule.glb')),
     fetch(asset('film/kule.json')).then((r) => r.json()),
     photo('fon.webp'),
     photo('uzak.webp'),
+    photo('sokak.webp'),
+    photo('cati.webp'),
     ...MY.map((_, j) => photo(`m${j}.webp`)),
   ]);
   fon.wrapS = THREE.MirroredRepeatWrapping;
   const root = new THREE.Group(),
     cW = shot(A.pos, A.look, WIDE, 8, 700),
+    cY = shot(...VIEW.low, VIEW.fr, 8, 700),
+    cZ = shot(...VIEW.high, VIEW.fr, 8, 700),
     cM = MY.map((y) => shot([MP[0], y, MP[1]], [ML[0], y, ML[1]], frame(38, 0.75), 6, 260));
   const u = {
     tF: { value: fon },
     tA: { value: far },
     dW: { value: null },
+    dF: { value: null },
+    tY: { value: street },
+    dY: { value: null },
+    pY: { value: cY.vp },
+    nY: { value: cY.nf },
+    kY: { value: 0 },
+    tZ: { value: above },
+    dZ: { value: null },
+    pZ: { value: cZ.vp },
+    kZ: { value: 0 },
     pW: { value: cW.vp },
     nW: { value: cW.nf },
     tMa: { value: mid[0] },
@@ -81,17 +117,6 @@ export async function makeKule(ren, unis, { small } = {}) {
       #include <colorspace_fragment>
     }`,
     });
-  const fonM = (sky) =>
-    new THREE.ShaderMaterial({
-      side: THREE.DoubleSide,
-      depthWrite: !sky,
-      toneMapped: false,
-      uniforms: u,
-      vertexShader: vs,
-      fragmentShader: `uniform sampler2D tF;uniform mat4 pW;varying vec3 P;void main(){vec4 q=pW*vec4(P,1.);vec2 v=q.xy/q.w*.5+.5;gl_FragColor=vec4(texture2D(tF,v).rgb,1.);
-      #include <colorspace_fragment>
-    }`,
-    });
   const acik = mk([0.3, 0.2, 0.12], 'cam');
   acik.defines = { ACIK: 1 };
   const camlar = [];
@@ -101,23 +126,70 @@ export async function makeKule(ren, unis, { small } = {}) {
     cam: mk([0.3, 0.2, 0.12], 'cam'),
     zemin: mk([0.05, 0.042, 0.036], 'x'),
     dam: mk([0.03, 0.035, 0.042], 'x'),
-    bina: mk([0, 0, 0], 'fon'),
-    zeminsokak: mk([0, 0, 0], 'fon'),
   };
   glb.scene.traverse((o) => {
     if (!o.isMesh) return;
     const k = o.name.replace(/^kule_/, '').split('.')[0];
-    if (k === 'kork') {
+    if (k === 'kork' || k === 'bina' || k === 'zeminsokak') {
       o.visible = false;
       return;
     }
+    if (k === 'siyah') dropRails(o.geometry);
     o.material = mats[k] ?? mats.siyah;
     o.userData.k = k;
     if (o.material === mats.cam) camlar.push(o);
   });
+  const cityMat = (sky) =>
+    new THREE.ShaderMaterial({
+      side: THREE.DoubleSide,
+      depthWrite: !sky,
+      toneMapped: false,
+      uniforms: u,
+      vertexShader: vs,
+      defines: sky ? { SKY: 1 } : {},
+      fragmentShader: `uniform sampler2D tF,dF,tY,dY,tZ,dZ;uniform mat4 pW,pY,pZ;uniform vec2 nW,nY;uniform float kY,kZ;varying vec3 P;varying vec3 Nn;${GL}
+      // On the horizon, what a photo saw right above the far edge of the ground also covers the strip hidden behind that edge.
+      vec4 from(vec3 C){
+      ${
+        sky
+          ? `vec2 d=P.xz-C.xz,s=mix(vec2(-150.,-120.),vec2(150.,95.),step(0.,d))-C.xz;s/=d+step(abs(d),vec2(1e-4))*1e-4;
+        return vec4(P.x,max(P.y,C.y*(1.-1./clamp(min(s.x,s.y),.05,1.))+.4),P.z,1.);`
+          : 'return vec4(P,1.);'
+      }}
+    void main(){
+      vec4 q=pW*from(vec3(${A.pos.map((v) => v.toFixed(1))}));
+      ${
+        sky
+          ? 'vec3 c=texture2D(tF,q.xy/q.w*.5+.5).rgb;'
+          : `// what no photo has seen: brick with windows, dark ground
+      float a=P.x*Nn.z-P.z*Nn.x;vec2 g=fract(vec2(a/3.1,P.y/3.4));float w=step(.3,g.x)*step(g.x,.68)*step(.28,g.y)*step(g.y,.8);
+      vec3 c=Nn.y>.5?(P.y<1.?vec3(.016,.017,.02):vec3(.03,.033,.04)):mix(vec3(.05,.026,.022),vec3(.012,.015,.02),w);`
+      }
+      // three photos of the streets: from afar, from close by, from above
+      // (the ground runs away from the camera, so the depth test is looser far off)
+      vec4 r=pY*from(vec3(${VIEW.low[0].map((v) => v.toFixed(1))})),t=pZ*from(vec3(${VIEW.high[0].map((v) => v.toFixed(1))}));
+      vec3 f=fSee(dF,q,nW,1.2+q.w*q.w/9000.,vec2(.004)).xyz,z=fSee(dZ,t,nY,.8+t.w*t.w/9000.,vec2(.05)).xyz;vec4 y=fSee(dY,r,nY,.8+r.w*r.w/9000.,vec2(.05));
+      // roofs come from above as soon as the camera has left the far photo; seen from the street they are only streaks. What the close photo could not see stays in shadow
+      float a1=${sky ? '1.' : 'step(.5,Nn.y)'},up=a1*step(1.,P.y)*${sky ? '0.' : '1.'},kz=max(kZ,kY*up),dark=1.-.6*kY*(a1-up)*(y.w-y.z)*(1.-kz*z.z);
+      c=mix(c,texture2D(tZ,z.xy).rgb,z.z);
+      c=mix(c,texture2D(tY,y.xy).rgb,y.z*(1.-kz*z.z)*(1.-up));
+      c=mix(c,texture2D(tF,f.xy).rgb*dark,f.z*(1.-max(kY*max(y.z,up),kz*z.z)));
+      gl_FragColor=vec4(c,1.);
+      #include <colorspace_fragment>
+    }`,
+    });
+  const streets = new THREE.Mesh(city(), cityMat(false));
+  streets.userData.k = 'sehir';
+  // the background photo was taken without the tower: its depth is the streets alone
+  const bare = new THREE.Scene();
+  bare.add(streets);
+  u.dF.value = depthOf(ren, bare, cW, small ? 1536 : 2048, small ? 864 : 1152);
+  u.dY.value = depthOf(ren, bare, cY, small ? 1024 : 1536, small ? 576 : 864);
+  u.dZ.value = depthOf(ren, bare, cZ, small ? 1024 : 1536, small ? 576 : 864);
+  glb.scene.add(streets);
   root.add(glb.scene);
   // horizon: a wide cylinder around the far camera
-  const back = new THREE.Mesh(new THREE.CylinderGeometry(330, 330, 700, 96, 1, true), fonM(true));
+  const back = new THREE.Mesh(new THREE.CylinderGeometry(330, 330, 700, 96, 1, true), cityMat(true));
   back.position.set(A.pos[0], 200, A.pos[2]);
   back.renderOrder = 0.5;
   back.frustumCulled = false;
@@ -267,7 +339,7 @@ export async function makeKule(ren, unis, { small } = {}) {
   mask.visible = glass.visible = false;
   root.add(mask, clr, glass);
   const K = {
-    photos: [fon, far, ...mid],
+    photos: [fon, far, street, above, ...mid],
     root,
     hits,
     floors,
@@ -280,9 +352,11 @@ export async function makeKule(ren, unis, { small } = {}) {
     back,
     cW,
     cM,
-    /** k: 0 far … 1 middle distance; y: camera height */
-    blend(k, y) {
+    /** k: 0 far … 1 middle distance; y, z: height and distance of the camera */
+    blend(k, y, z) {
       u.kM.value = k;
+      u.kY.value = THREE.MathUtils.smoothstep((A.pos[2] - z) / (A.pos[2] - 65), 0.2, 0.65);
+      u.kZ.value = u.kY.value * THREE.MathUtils.smoothstep(y, 27, 48);
       const x = THREE.MathUtils.clamp((y - MY[0]) / 19, 0, 2.9999),
         j = Math.floor(x);
       u.tMa.value = mid[j];

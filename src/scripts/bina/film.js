@@ -772,7 +772,7 @@ export async function createFilm(stage, cfg, courses, host) {
     scene.background.setHex(inside ? 0xb9c2cc : 0x0f1a2e);
     K.root.visible = !inside;
     if (!inside) {
-      K.blend(blend, cam.position.y);
+      K.blend(blend, cam.position.y, cam.position.z);
       if (roomOn) K.clear(1 - smoothstep(dz, 7, 34));
       K.un.uAll.value = roomOn ? smoothstep(dz, 5, 16) : 1;
     }

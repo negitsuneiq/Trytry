@@ -98,6 +98,9 @@ float fClear(sampler2D D,vec2 u,vec2 nf,float tol,float w){
   vec2 s=vec2(textureSize(D,0)),p=u*s-.5,f=fract(p),d=1./s,o=(floor(p)+.5)*d;
   vec4 z=vec4(texture2D(D,o).r,texture2D(D,o+vec2(d.x,0.)).r,texture2D(D,o+vec2(0.,d.y)).r,texture2D(D,o+d).r)*2.-1.;
   vec4 v=1.-smoothstep(tol,tol*2.,w-2.*nf.x*nf.y/(nf.y+nf.x-z*(nf.y-nf.x)));
+  #ifdef SKY
+  return max(max(v.x,v.y),max(v.z,v.w)); // the horizon shows no seam along the edges in front of it
+  #endif
   return mix(mix(v.x,v.y,f.x),mix(v.z,v.w,f.x),f.y);}
 vec4 fSee(sampler2D D,vec4 q,vec2 nf,float tol,vec2 fe){ // xy: place in the photo, z: visibility, w: inside the frame
   vec2 u=q.xy/q.w*.5+.5;vec2 e=min(u,1.-u)/fe;float k=q.w>0.?clamp(min(e.x,e.y),0.,1.):0.;
