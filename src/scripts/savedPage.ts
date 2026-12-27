@@ -7,7 +7,8 @@ import { BOOKMARK_SVG } from '../lib/saveBtn';
 import { uniShort } from '../lib/cover';
 import { readCfg, loadIndex } from './cards';
 import { readCourseCfg, loadCourses, courseCounts } from './courseCards';
-import { read, courseProgress, setSaved, clearList, onChange, isPersistent, syncDom, RECENT, type Kind } from './saved';
+import { pack, unpack } from './carry';
+import { mergeList, type Carried, read, courseProgress, setSaved, clearList, onChange, isPersistent, syncDom, RECENT, type Kind } from './saved';
 
 interface Cfg {
   remove: string;
@@ -16,6 +17,11 @@ interface Cfg {
   recentCourse: string;
   gone: string;
   doneCount: string;
+  carryAsk: string;
+  carryBad: string;
+  carryDone: string;
+  carryCopied: string;
+  carryCopy: string;
   error: string;
 }
 
@@ -35,6 +41,14 @@ export function initSavedPage(): (() => void) | null {
   const clearBox = $('[data-sp-clear]');
   const clearBtn = $<HTMLButtonElement>('[data-sp-clear-btn]');
   const confirm = $('[data-sp-confirm]');
+
+  const carryBox = $('[data-sp-carry]');
+  const carryBtn = $<HTMLButtonElement>('[data-sp-carry-btn]');
+  const carryLink = $<HTMLInputElement>('[data-sp-carry-link]');
+  const bring = $('[data-sp-bring]');
+  const bringMsg = $('[data-sp-bring-msg]');
+  const bringActs = $('[data-sp-bring-acts]');
+  let brought: Carried | null = null;
 
   let recs: Map<string, CardRec> | null = null;
   let courses: Map<string, CourseRec> | null = null;
@@ -110,6 +124,12 @@ export function initSavedPage(): (() => void) | null {
     const nothing = fresh.d.length + fresh.c.length === 0;
     emptyEl.hidden = !nothing || fresh.f.length > 0;
     clearBox.hidden = nothing;
+    // Made now, not on the click: Safari allows the clipboard only right after a tap.
+    const packed = await pack();
+    if (!alive || my !== token) return;
+    carryBox.hidden = !packed;
+    carryLink.value = packed ? `${location.origin}${location.pathname}#l=${packed}` : '';
+    carryBtn.textContent = cfg.carryCopy;
     fillGroup('progress', [...courseProgress(fresh)].map(([slug, p]) => progressRow(slug, p.n)).filter(Boolean));
     fillGroup('courses', fresh.c.map((e) => courseRow(e[0], true)), fresh.c.length);
     fillGroup('docs', fresh.d.map((e) => docRow(e[0], true)), fresh.d.length);
@@ -140,6 +160,23 @@ export function initSavedPage(): (() => void) | null {
       }, 0);
       return;
     }
+    if (t.closest('[data-sp-carry-btn]')) {
+      carryBox.classList.add('open');
+      const copied = () => (carryBtn.textContent = cfg.carryCopied);
+      navigator.clipboard?.writeText(carryLink.value).then(copied, () => carryLink.select()) ?? carryLink.select();
+      return;
+    }
+    if (t.closest('[data-sp-bring-yes]') || t.closest('[data-sp-bring-no]')) {
+      const yes = brought && t.closest('[data-sp-bring-yes]');
+      history.replaceState(history.state, '', location.pathname + location.search);
+      bringActs.hidden = true;
+      if (yes) {
+        mergeList(brought!);
+        bringMsg.textContent = cfg.carryDone;
+      } else bring.hidden = true;
+      (document.querySelector<HTMLElement>('main h1') ?? document.getElementById('main'))?.focus();
+      return;
+    }
     if (t.closest('[data-sp-clear-btn]')) {
       clearBtn.hidden = true;
       confirm.hidden = false;
@@ -154,6 +191,21 @@ export function initSavedPage(): (() => void) | null {
     }
   };
   root.addEventListener('click', onClick);
+  carryLink.addEventListener('focus', () => carryLink.select());
+
+  // Opened through a link that carries a list: ask before adding anything.
+  const look = async () => {
+    const l = location.hash.match(/^#l=(.+)$/)?.[1];
+    if (!l) return;
+    brought = await unpack(l);
+    if (!alive) return;
+    bring.hidden = false;
+    bringActs.hidden = !brought;
+    bringMsg.textContent = brought ? cfg.carryAsk.replace('{c}', String(brought.c.length)).replace('{d}', String(brought.d.length)).replace('{f}', String(brought.f.length)) : cfg.carryBad;
+    if (!brought) history.replaceState(history.state, '', location.pathname + location.search);
+  };
+  void look();
+  window.addEventListener('hashchange', look);
   // Toggles in "recently viewed" change the list too; the stored list is the single source of truth.
   const off = onChange(() => void render());
   void render();
@@ -162,5 +214,6 @@ export function initSavedPage(): (() => void) | null {
     token++;
     off();
     root.removeEventListener('click', onClick);
+    window.removeEventListener('hashchange', look);
   };
 }

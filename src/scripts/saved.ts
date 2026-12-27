@@ -142,6 +142,29 @@ export function courseProgress(d = read()): Map<string, { n: number; at: number 
   return out;
 }
 
+/** A list brought over from another browser (carry.ts); times in seconds. */
+export interface Carried {
+  v: 1;
+  d: [id: string, sec: number, x?: string][];
+  c: [id: string, sec: number, x?: string][];
+  f: [id: string, sec: number, course?: string][];
+}
+/** Adds what is missing here and keeps everything that is already in the list. */
+export function mergeList(x: Carried): void {
+  const d = read();
+  const join = <T extends [string, number, string?]>(mine: T[], theirs: [string, number, string?][], max: number): T[] => {
+    const have = new Set(mine.map((e) => e[0]));
+    const now = Date.now();
+    const add = theirs.filter((e) => !have.has(e[0]) && have.add(e[0])).map((e) => [e[0], Math.min(e[1] * 1000, now), ...e.slice(2)] as unknown as T);
+    return [...mine, ...add].sort((a, b) => b[1] - a[1]).slice(0, max);
+  };
+  d.d = join(d.d as [string, number, string?][], x.d, LIST_MAX) as Entry[];
+  d.c = join(d.c as [string, number, string?][], x.c, LIST_MAX) as Entry[];
+  d.f = join(d.f, x.f, DONE_MAX);
+  write(d);
+  emit();
+}
+
 export function clearList(): void {
   const d = read();
   d.d = [];
