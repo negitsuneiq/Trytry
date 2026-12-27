@@ -4,8 +4,10 @@ import SectionHead from '../../../components/SectionHead.astro';
 import EmptyState from '../../../components/EmptyState.astro';
 import { t, type Lang } from '../../../i18n/strings';
 import { langPaths } from '../../../lib/routes';
-import { courses } from '../../../lib/courses';
-import { universities } from '../../../lib/data';
+import { courses, newCourses } from '../../../lib/courses';
+import { universities, universityBySlug } from '../../../lib/data';
+import { uniShort } from '../../../lib/cover';
+import { date } from '../../../lib/format';
 import { href } from '../../../lib/paths';
 
 export const getStaticPaths = langPaths;
@@ -14,12 +16,16 @@ const s = t(lang);
 const byUni = universities
   .map((u) => ({ u, list: courses.filter((c) => c.university === u.slug).sort((a, b) => b.docs.length - a.docs.length || a.slug.localeCompare(b.slug)) }))
   .filter((g) => g.list.length > 0);
+const FIRST = 10;
+const fresh = [newCourses.list.slice(0, FIRST), newCourses.list.slice(FIRST)];
 ---
 
 <Base lang={lang} title={s.coursesPage.title} description={s.coursesPage.lede}>
   <section class="page-top">
     <div class="wrap">
-      <SectionHead index={String(courses.length)} title={s.coursesPage.title} lede={s.coursesPage.lede} level="h1" />
+      <SectionHead index={String(courses.length)} title={s.coursesPage.title} lede={s.coursesPage.lede} level="h1">
+        <p data-reveal>{s.paths.homeTitle} <a class="link-u" href={href(lang, 'paths')}>{s.nav.paths} →</a></p>
+      </SectionHead>
 
       {
         courses.length === 0 ? (
@@ -37,6 +43,39 @@ const byUni = universities
             </div>
             <p class="none" hidden data-cf-none role="status">{s.coursesPage.noResults}</p>
 
+            <p class="fixed" aria-live="polite" hidden data-cf-fixed data-tpl={s.library.fixed}></p>
+
+            {fresh[0].length > 0 && (
+              <section class="uni" aria-labelledby="new-courses" data-cf-new>
+                <h2 id="new-courses" class="uni-h">
+                  <span class="display h-md">{s.coursesPage.newHead}</span>
+                  <span class="mono muted">{newCourses.list.length} · {date(newCourses.at, lang)}</span>
+                </h2>
+                {fresh.map((part, i) => {
+                  const rows = (
+                    <ul class="list">
+                      {part.map((c) => (
+                        <li>
+                          <a class="c" href={href(lang, `courses/${c.slug}`)}>
+                            <span class:list={['code', 'mono', !c.code && 'no']}>{c.code ?? '—'}</span>
+                            <span class="ttl" lang="en">{c.title}</span>
+                            <span class="n mono muted"><span lang="en">{uniShort(c.university, universityBySlug.get(c.university)?.name)}</span> · {s.course.docsCount(c.docs.length)}</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  );
+                  if (i === 0) return rows;
+                  return part.length > 0 && (
+                    <details class="rest">
+                      <summary class="mono">{s.coursesPage.newMore(part.length)}</summary>
+                      {rows}
+                    </details>
+                  );
+                })}
+              </section>
+            )}
+
             {byUni.map(({ u, list }) => (
               <section class="uni" aria-labelledby={`u-${u.slug}`} data-cf-group>
                 <h2 id={`u-${u.slug}`} class="uni-h">
@@ -45,9 +84,9 @@ const byUni = universities
                 </h2>
                 <ul class="list">
                   {list.map((c) => (
-                    <li data-cf-item data-q={`${c.code ?? ''} ${c.title} ${u.name} ${c.instructors.join(' ')}`.toLowerCase()}>
+                    <li data-cf-item data-code={c.code} data-by={c.instructors.join(' ')} data-topics={c.topics.map((tp) => tp.replace(/-/g, ' ')).join(' ')}>
                       <a class="c" href={href(lang, `courses/${c.slug}`)}>
-                        <span class="code mono">{c.code ?? '—'}</span>
+                        <span class:list={['code', 'mono', !c.code && 'no']}>{c.code ?? '—'}</span>
                         <span class="ttl" lang="en">{c.title}</span>
                         <span class="n mono muted">{s.course.docsCount(c.docs.length)}</span>
                       </a>
@@ -64,6 +103,8 @@ const byUni = universities
 </Base>
 
 <script>
+  import { fixedNote, makeDoc, resolveQuery, scoreDoc } from '../../../scripts/search';
+
   function init() {
     const root = document.querySelector<HTMLElement>('[data-course-filter]');
     if (!root || root.dataset.ready) return;
@@ -73,12 +114,27 @@ const byUni = universities
     const groups = [...root.querySelectorAll<HTMLElement>('[data-cf-group]')];
     const count = root.querySelector<HTMLElement>('[data-cf-count]')!;
     const none = root.querySelector<HTMLElement>('[data-cf-none]')!;
+    const fixedEl = root.querySelector<HTMLElement>('[data-cf-fixed]')!;
+    const fresh = root.querySelector<HTMLElement>('[data-cf-new]');
     const tpl = count.dataset.template!;
+    // The library's search: Turkish terms, codes without separators, typing mistakes.
+    const docs = items.map((li) =>
+      makeDoc({
+        code: li.dataset.code,
+        title: li.querySelector('.ttl')!.textContent!,
+        people: li.dataset.by,
+        rest: `${li.closest('[data-cf-group]')!.querySelector('h2 a')!.textContent} ${li.dataset.topics}`,
+      }),
+    );
     const apply = () => {
-      const words = input.value.toLowerCase().split(/\s+/).filter(Boolean);
+      const typed = input.value.trim();
+      const { query, fixed } = resolveQuery(typed, docs);
+      fixedEl.hidden = !fixed;
+      fixedEl.textContent = fixed ? fixedNote(fixedEl.dataset.tpl!, typed, fixed) : '';
+      if (fresh) fresh.hidden = !!query;
       let n = 0;
-      for (const li of items) {
-        const hit = words.every((w) => li.dataset.q!.includes(w));
+      for (const [i, li] of items.entries()) {
+        const hit = !query || scoreDoc(docs[i], query) >= 0;
         li.hidden = !hit;
         if (hit) n++;
       }
@@ -120,6 +176,21 @@ const byUni = universities
   .none {
     margin-top: 32px;
     color: var(--fg-muted);
+  }
+  .fixed {
+    margin-top: 16px;
+    color: var(--fg-muted);
+  }
+  .rest summary {
+    width: fit-content;
+    padding: 14px 0;
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-color: var(--line-strong);
+    text-underline-offset: 3px;
+  }
+  .rest summary:hover {
+    text-decoration-color: var(--accent);
   }
   .uni {
     margin-top: clamp(32px, 5vw, 56px);
@@ -179,6 +250,9 @@ const byUni = universities
     }
     .code {
       grid-column: 1 / -1;
+    }
+    .code.no {
+      display: none;
     }
   }
 </style>

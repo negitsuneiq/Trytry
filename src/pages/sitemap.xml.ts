@@ -4,11 +4,12 @@
 import type { APIRoute } from 'astro';
 import { documents, universities } from '../lib/data';
 import { courses } from '../lib/courses';
+import { studyPaths } from '../lib/study';
 import { TOPICS } from '../lib/topics';
 import { LANGS } from '../i18n/strings';
 import { href } from '../lib/paths';
 
-const sections = ['', 'library', 'books', 'courses', 'topics', 'universities', 'about', 'license'];
+const sections = ['', 'library', 'books', 'courses', 'paths', 'topics', 'universities', 'about', 'license'];
 
 export const GET: APIRoute = ({ site }) => {
   const abs = (p: string) => new URL(p, site).href;
@@ -17,6 +18,7 @@ export const GET: APIRoute = ({ site }) => {
     ...sections,
     ...documents.map((d) => `doc/${d.id}`),
     ...courses.map((c) => `courses/${c.slug}`),
+    ...studyPaths.map((p) => `paths/${p.slug}`),
     ...TOPICS.map((t) => `topics/${t.slug}`),
     ...universities.map((u) => `universities/${u.slug}`),
   ];

@@ -19,6 +19,14 @@ const cfg = s.saved;
     <div class="wrap">
       <SectionHead index="§" title={s.saved.title} lede={s.saved.lede} level="h1" />
 
+      <div class="bring" role="region" aria-label={s.saved.carryTitle} hidden data-sp-bring>
+        <p role="status" data-sp-bring-msg></p>
+        <div class="acts" data-sp-bring-acts>
+          <button class="btn btn-sm btn-primary" type="button" data-sp-bring-yes>{s.saved.carryYes}</button>
+          <button class="btn btn-sm" type="button" data-sp-bring-no>{s.saved.confirmNo}</button>
+        </div>
+      </div>
+
       <p class="mono muted status" role="status" data-sp-status>{s.saved.loading}</p>
       <noscript><p class="none">{s.pager.noscript}</p></noscript>
 
@@ -27,6 +35,11 @@ const cfg = s.saved;
         <p class="muted">{s.saved.emptyBody}</p>
         <p><a class="btn btn-primary" href={href(lang, 'library')}>{s.saved.emptyCta} <span class="arrow" aria-hidden="true">→</span></a></p>
       </div>
+
+      <section class="grp" hidden data-sp-group="progress" aria-labelledby="sp-p">
+        <h2 id="sp-p" class="grp-h"><span class="display h-md">{s.saved.progressHead}</span></h2>
+        <ul class="srows" data-sp-list></ul>
+      </section>
 
       <section class="grp" hidden data-sp-group="courses" aria-labelledby="sp-c">
         <h2 id="sp-c" class="grp-h"><span class="display h-md">{s.saved.coursesHead}</span> <span class="mono muted" data-sp-n></span></h2>
@@ -46,6 +59,14 @@ const cfg = s.saved;
       <footer class="sp-foot">
         <p class="mono muted" data-sp-local>{s.saved.local}</p>
         <p class="mono accent" data-sp-nostore hidden>{s.saved.noStorage}</p>
+        <div class="carry" hidden data-sp-carry>
+          <h2 class="carry-h">{s.saved.carryTitle}</h2>
+          <p class="muted">{s.saved.carryBody}</p>
+          <div class="acts">
+            <button class="btn btn-sm" type="button" aria-live="polite" data-sp-carry-btn>{s.saved.carryCopy}</button>
+            <input class="carry-link mono" type="text" readonly aria-label={s.saved.carryLink} data-sp-carry-link />
+          </div>
+        </div>
         <div class="sp-clear" hidden data-sp-clear>
           <button class="btn btn-sm" type="button" data-sp-clear-btn>{s.saved.clear}</button>
           <div class="confirm" role="group" aria-label={s.saved.clear} hidden data-sp-confirm>
@@ -104,6 +125,18 @@ const cfg = s.saved;
     align-items: baseline;
     gap: 14px;
     margin-bottom: 14px;
+  }
+  .sp-done {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .sp-done::before {
+    content: '';
+    width: 90px;
+    height: 7px;
+    border: 1px solid var(--line-strong);
+    background: linear-gradient(var(--accent), var(--accent)) 0 0 / calc(var(--done) * 100%) 100% no-repeat;
   }
   .srows {
     list-style: none;
@@ -208,6 +241,55 @@ const cfg = s.saved;
     margin-top: clamp(40px, 6vw, 72px);
     padding-top: 20px;
     border-top: 1px solid var(--line);
+  }
+  .bring,
+  .carry {
+    display: grid;
+    gap: 10px;
+  }
+  .bring[hidden],
+  .carry[hidden],
+  .acts[hidden] {
+    display: none;
+  }
+  .bring {
+    max-width: 1000px;
+    margin-top: 28px;
+    padding: 18px 20px;
+    border: 1px solid var(--accent);
+    background: var(--bg-raised);
+  }
+  .carry {
+    margin-block: 14px 10px;
+    max-width: 62ch;
+  }
+  .carry-h {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.25rem;
+    letter-spacing: -0.01em;
+  }
+  .bring .acts,
+  .carry .acts {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+  }
+  .carry-link {
+    display: none;
+    flex: 1 1 220px;
+    min-width: 0;
+    height: 38px;
+    padding: 0 12px;
+    border: 1px solid var(--line-strong);
+    background: transparent;
+    color: var(--fg-muted);
+    font-size: 0.8125rem;
+    text-transform: none;
+  }
+  .carry.open .carry-link {
+    display: block;
   }
   .sp-foot .confirm {
     display: grid;

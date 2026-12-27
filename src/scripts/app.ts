@@ -6,33 +6,31 @@
 
 import type Lenis from 'lenis';
 import { initSaved } from './saved';
+import { initHotkeys } from './hotkeys';
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 
+/** Inside a floor of the library building on the home page the page does not scroll. */
+const locked = () => document.documentElement.classList.contains('bina-lock');
+
 let lenis: Lenis | null = null;
 let lenisLoading = false;
-let ownRaf = 0;
 let cleanups: (() => void)[] = [];
 
-/** Lenis smooth scrolling. Own rAF loop, until the home page hands it to GSAP's ticker. */
-async function initLenis(withGsap: boolean) {
+/** Lenis smooth scrolling. */
+async function initLenis() {
   if (reduced.matches) return;
   if (!lenis && !lenisLoading) {
     lenisLoading = true;
     const { default: LenisCtor } = await import('lenis');
     // Touch scrolling stays native (syncTouch off): it already feels right on tablets.
     lenis = new LenisCtor({ lerp: 0.11, wheelMultiplier: 0.95 });
+    if (locked()) lenis.stop();
     const loop = (t: number) => {
       lenis?.raf(t);
-      ownRaf = requestAnimationFrame(loop);
+      requestAnimationFrame(loop);
     };
-    ownRaf = requestAnimationFrame(loop);
-  }
-  if (withGsap && lenis && ownRaf) {
-    const home = await import('./home');
-    cancelAnimationFrame(ownRaf);
-    ownRaf = 0;
-    home.driveLenis(lenis);
+    requestAnimationFrame(loop);
   }
 }
 
@@ -223,7 +221,7 @@ function initMenu() {
     btn.setAttribute('aria-expanded', String(open));
     panel.dataset.open = String(open);
     document.documentElement.classList.toggle('menu-open', open);
-    open ? lenis?.stop() : lenis?.start();
+    open || locked() ? lenis?.stop() : lenis?.start();
   };
   const toggle = () => set(btn.getAttribute('aria-expanded') !== 'true');
   const esc = (e: KeyboardEvent) => e.key === 'Escape' && set(false);
@@ -244,6 +242,7 @@ document.addEventListener('astro:page-load', () => {
   initLangMemory();
   initMenu();
   initSaved();
+  initHotkeys();
   initReveals();
   initCounters();
   initSplits();
@@ -251,11 +250,8 @@ document.addEventListener('astro:page-load', () => {
   watchMath();
   // Smooth scrolling is set up when the browser is idle.
   const gen = ++generation;
-  const home = !!document.querySelector('[data-home]');
-  idle(async () => {
-    if (gen !== generation) return; // navigated away meanwhile
-    await initLenis(home);
-    if (home && gen === generation && !reduced.matches) (await import('./home')).refreshScroll();
+  idle(() => {
+    if (gen === generation) initLenis(); // unless the visitor navigated away meanwhile
   });
 });
 
@@ -267,4 +263,8 @@ document.addEventListener('astro:before-swap', () => {
 
 document.addEventListener('astro:after-swap', () => {
   lenis?.scrollTo(0, { immediate: true });
+});
+
+document.addEventListener('bina:lock', (e) => {
+  (e as CustomEvent<boolean>).detail ? lenis?.stop() : lenis?.start();
 });

@@ -5,6 +5,7 @@ import type { Course } from '../lib/courses';
 import { universityBySlug } from '../lib/data';
 import { t, type Lang } from '../i18n/strings';
 import { href } from '../lib/paths';
+import { uniShort } from '../lib/cover';
 
 interface Props {
   courses: Course[];
@@ -32,10 +33,10 @@ const FIRST = 12;
         {courses.map((c, i) => (
           <li class:list={[i >= FIRST && 'extra']}>
             <a class="c" href={href(lang, `courses/${c.slug}`)}>
-              <span class="code mono">{c.code ?? '—'}</span>
+              <span class:list={['code', 'mono', !c.code && 'no']}>{c.code ?? '—'}</span>
               <span class="ttl" lang="en">{c.title}</span>
               <span class:list={['cnt', 'mono', 'muted', showUni && 'wide']}>
-                {showUni && <span lang="en">{universityBySlug.get(c.university)?.name ?? c.university} · </span>}
+                {showUni && <span lang="en">{uniShort(c.university, universityBySlug.get(c.university)?.name)} · </span>}
                 {s.course.docsCount(c.docs.length)}
               </span>
             </a>
@@ -144,6 +145,9 @@ const FIRST = 12;
     }
     .code {
       grid-column: 1 / -1;
+    }
+    .code.no {
+      display: none;
     }
   }
 </style>

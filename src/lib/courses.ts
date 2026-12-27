@@ -274,3 +274,13 @@ export function relatedDocuments(doc: DocumentRecord, n = 6): DocumentRecord[] {
   }
   return out;
 }
+
+/** Courses that came in with the latest additions (first document added within two weeks of the newest one), largest first. */
+export const newCourses: { list: Course[]; at: string } = (() => {
+  const since = courses.map((c) => ({ c, at: c.docs.reduce((m, d) => (d.accessed_at < m ? d.accessed_at : m), '9999') }));
+  const at = since.reduce((m, x) => (x.at > m ? x.at : m), '');
+  const from = at ? new Date(Date.parse(at) - 14 * 864e5).toISOString().slice(0, 10) : '';
+  const list = since.filter((x) => x.at >= from).map((x) => x.c);
+  // Right after the library is first filled everything would be "new".
+  return { list: list.length < courses.length / 2 ? list.sort((a, b) => b.docs.length - a.docs.length || a.slug.localeCompare(b.slug)) : [], at };
+})();

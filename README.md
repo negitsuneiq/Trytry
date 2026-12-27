@@ -4,10 +4,12 @@ QS World University Rankings by Subject: Mathematics sıralamasının ilk 20'sin
 
 - Astro 7 (statik çıktı) + TypeScript, GitHub Pages'te yayınlanır.
 - Arama: bağımlılıksız, istemci tarafı (`src/scripts/search.ts`). Her sorgu sözcüğü bir sözcük öneki olarak eşleşir; büyük/küçük harf ve aksanlar (Türkçe i/İ/ı dahil) yok sayılır, ders kodları ayraçlı ya da ayraçsız bulunur. Belge başlıkları İngilizce olduğundan Türkçe sorgular `src/lib/glossary.ts` sözlüğüyle İngilizce karşılıklarıyla da denenir. Filtreler `/library/` adresinde URL'ye yazılır.
-- Yapı: kütüphane (`/library/`), dersler (`/courses/`, her ders bir üniversite + ders kodu; derlemede `documents.json`'dan türetilir), üniversiteler, konular (MSC2020), açık lisanslı kitaplar (`/books/`, `data/books.json`; belgelerden ayrı bir koleksiyondur, hiçbir şey barındırılmaz), belge sayfaları, hakkında ve lisans.
+- Yapı: kütüphane (`/library/`), dersler (`/courses/`, her ders bir üniversite + ders kodu; derlemede `documents.json`'dan türetilir), çalışma yolları (`/paths/`, `src/lib/study.ts`: derslerin önkoşul sırasıyla dizildiği dokuz yol), üniversiteler, konular (MSC2020), açık lisanslı kitaplar (`/books/`, `data/books.json`; belgelerden ayrı bir koleksiyondur, hiçbir şey barındırılmaz), belge sayfaları, hakkında ve lisans.
 - Tasarım: kâğıt ve mürekkep, tek vurgu rengi olarak kırmızı kalem. Ana sayfa bir makale gibi ilerler: başlık sahnesi (gerçek ilk sayfalardan oluşan bir masa), kelime kelime mürekkeplenen tanım, yatay kayan bölümler (departmanlar), kütüphane ve Q.E.D. Sahneler kaydırmayla sabitlenir ve sürülür (`src/scripts/home.ts`). Hareket azaltma tercihinde her şey statik ve eksiksiz görünür.
 - Animasyon: yalnızca ana sayfa GSAP + ScrollTrigger + SplitText yükler (`src/scripts/home.ts`, dinamik içe aktarma). Diğer sayfalarda (`src/scripts/app.ts`) yalnızca küçük bir IntersectionObserver ile belirme, başlık satırı animasyonu ve Lenis vardır. Ana sayfadaki sayfa görselleri `data/documents.json`'dan derleme sırasında üretilir (`src/lib/home.ts`). Ana sayfada belge dizini (`docs-index.json`) kütüphane bölümüne yaklaşılınca ya da arama kutusu kullanılınca indirilir.
 - SEO: `sitemap.xml` ve `robots.txt` uç noktaları (`src/pages/`), hreflang, canonical, Open Graph/Twitter kartı (`public/og.png`) ve JSON-LD (ana sayfada `WebSite`, belge sayfalarında `LearningResource`) `src/layouts/Base.astro` içinde üretilir. GitHub Pages proje sitelerinde alan adı kökünde `robots.txt` sunulamaz; site haritası `<link rel="sitemap">` ile de bildirilir.
+- Okuma listesi ve ilerleme: kaydedilenler, son bakılanlar ve "Bitirdim" işaretleri yalnızca tarayıcının `localStorage` alanında durur (`src/scripts/saved.ts`). Ders sayfaları, yollar ve okuma listesi ilerlemeyi buradan çizer. Liste başka cihaza bir bağlantıyla taşınır (`src/scripts/carry.ts`): veri bağlantının `#` sonrasında durur, sunucuya gitmez.
+- Atıf: belge sayfasındaki "Atıf yap", BibTeX ve düz metni sayfanın JSON-LD verisinden tarayıcıda üretir (`src/scripts/cite.ts`). `/` tuşu arama kutusuna gider.
 - Matematik: KaTeX (build sırasında render edilir); KaTeX stilleri yalnızca matematik içeren sayfalara eklenir.
 - Arayüz TR/EN; tüm metinler `src/i18n/strings.ts` içinde.
 
@@ -28,6 +30,7 @@ npm run preview
 | `npm run curate` | `data/curation.json`'da onaylanan adaylardan `data/documents.json`'ı üretir, barındırılabilir PDF'leri `public/docs/` altına kopyalar |
 | `npm run verify-links` | Tüm kaynak linklerini kontrol eder, `link_status` ve `last_checked` alanlarını günceller |
 | `npm run thumbnails` | Barındırılan PDF'lerin ilk sayfasından `public/thumbs/<id>.webp` ve ana sayfa için küçük `public/thumbs/sm/<id>.webp` üretir |
+| `npm test` | Lisans tanıyıcının daha önce yanıldığı ifadeleri sınar (`scripts/lib/license.test.ts`) ve arama kutusunu (`src/scripts/search.test.ts`) |
 | `npm run validate` | Lisans politikası, dosya boyutu, SHA-256 ve şema kurallarını denetler; hata varsa build durur |
 | `npm run build` | Yukarıdaki doğrulama + önizleme + Astro build |
 | `npx astro check` | Tip denetimi (CI'da `.github/workflows/ci.yml` çalıştırır) |
@@ -65,6 +68,7 @@ Crawler hiçbir şeyi kendiliğinden yayımlamaz. Konu, seviye ve tür tahminler
 
 - Lisans **dosya** düzeyinde (PDF metni) veya **ders** düzeyinde (dersin sayfasının ana içeriği ya da `rel="license"`) aranır. `<footer>`, `<nav>` ve `<header>` içerikleri taramadan çıkarılır, çünkü site geneli bir not yeterli değildir.
 - Yalnızca CC0/kamu malı, CC BY, BY-SA, BY-NC, BY-NC-SA, BY-ND, BY-NC-ND ve GFDL **barındırılır**. Diğer her şey link olarak eklenir.
+- Bir resmin altındaki lisans ("Image courtesy of …, CC BY-NC") ya da `C_c^0` gibi bir simge belgenin lisansı sayılmaz. İçinde "excluded from our Creative Commons license" ifadesi geçen dosyalar yalnızca bağlantı olarak eklenir.
 - MIT OCW: dosyanın kendisi `ocw.mit.edu/terms`'e atıf yapıyorsa CC BY-NC-SA 4.0 kabul edilir. "excluded from our Creative Commons license" ifadesini taşıyan üçüncü taraf içerik asla barındırılmaz.
 - `npm run validate` şunları doğrular: barındırılan her dosya izinli bir lisansa ve `license_evidence` alanına sahip, ≤ 50 MB, toplam ≤ 700 MB ve SHA-256'sı kayıtla aynı (dosya değiştirilmemiş).
 - Site ticari değildir: reklam, ücretli üyelik ve izleme yoktur.

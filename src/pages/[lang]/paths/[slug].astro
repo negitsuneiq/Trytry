@@ -1,0 +1,244 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PathGrid from '../../../components/PathGrid.astro';
+import ProgressLine from '../../../components/ProgressLine.astro';
+import { t, type Lang } from '../../../i18n/strings';
+import { langCross } from '../../../lib/routes';
+import { studyPaths, studyPathBySlug, type StudyPath } from '../../../lib/study';
+import { universityBySlug } from '../../../lib/data';
+import { TOPICS } from '../../../lib/topics';
+import { coverSvg, COVER_VIEWBOX } from '../../../lib/cover';
+import { authorsLine } from '../../../lib/format';
+import { href } from '../../../lib/paths';
+import { breadcrumbJsonLd, courseListJsonLd } from '../../../lib/jsonld';
+import type { Course } from '../../../lib/courses';
+
+export function getStaticPaths() {
+  return langCross(studyPaths.map((path) => ({ params: { slug: path.slug }, props: { path } })));
+}
+
+const lang = Astro.params.lang as Lang;
+const { path } = Astro.props as { path: StudyPath };
+const s = t(lang);
+const after = path.after ? studyPathBySlug.get(path.after) : undefined;
+const motif = TOPICS.find((tp) => tp.slug === path.topic)!.motif;
+const uniName = (c: Course) => universityBySlug.get(c.university)?.name ?? c.university;
+const abs = (p: string) => new URL(p, Astro.site).href;
+const suggested = path.steps.flatMap((x) => (x.main ? [x.main] : []));
+const ld = [
+  breadcrumbJsonLd([[s.nav.paths, abs(href(lang, 'paths'))], [path.title[lang], abs(href(lang, `paths/${path.slug}`))]]),
+  courseListJsonLd(suggested, (c) => abs(href(lang, `courses/${c.slug}`))),
+];
+---
+
+<Base lang={lang} title={path.title[lang]} description={s.paths.metaDescription(path.title[lang], path.steps.length, path.steps.map((x) => x.title[lang]).join(', '))} jsonLd={ld}>
+  <section class="page-top">
+    <div class="wrap">
+      <nav class="crumbs mono muted" aria-label={s.a11y.breadcrumb}>
+        <a href={href(lang, 'paths')}>{s.nav.paths}</a>
+      </nav>
+      <div class="head">
+        <div>
+          <h1 class="display h-xl" data-rise>{path.title[lang]}</h1>
+          <p class="lede">{path.lede[lang]}</p>
+          <p class="need">
+            {after ? <>{s.paths.after}: <a class="link-u" href={href(lang, `paths/${after.slug}`)}>{after.title[lang]}</a></> : s.paths.noNeeds}
+          </p>
+          <ProgressLine path={{ steps: suggested.map((c) => [c.slug, c.docs.length]), text: s.paths.progress }} />
+        </div>
+        <svg class="art" viewBox={COVER_VIEWBOX} aria-hidden="true" set:html={coverSvg(`path-${path.slug}`, motif)} />
+      </div>
+
+      <ol class="steps">
+        {
+          path.steps.map((x) => (
+            <li>
+              <span class="num mono" aria-hidden="true">{x.n}</span>
+              <div class="what">
+                <h2 class="display h-md">{x.title[lang]}</h2>
+                <p class="muted">{x.why[lang]}</p>
+              </div>
+              <div class="with">
+                {x.main && (
+                  <a class="main" href={href(lang, `courses/${x.main.slug}`)}>
+                    <span class="mono muted uni" lang="en">{uniName(x.main)}</span>
+                    <span class="ttl" lang="en">{x.main.code && <span class="accent">{x.main.code} </span>}{x.main.title}</span>
+                    {x.main.instructors.length > 0 && <span class="by" lang="en">{authorsLine(x.main.instructors.slice(0, 2))}</span>}
+                    <span class="mono muted cnt">{s.course.docsCount(x.main.docs.length)}</span>
+                    <ProgressLine course={{ slug: x.main.slug, total: x.main.docs.length }} />
+                  </a>
+                )}
+                {x.others.length > 0 && (
+                  <div class="also">
+                    <h3 class="mono muted">{s.paths.others}</h3>
+                    <ul>
+                      {x.others.map((c) => (
+                        <li><a class="link-u" href={href(lang, `courses/${c.slug}`)} lang="en">{[c.code, c.title].filter(Boolean).join(' ')}</a> <span class="muted" lang="en">{uniName(c)}</span></li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+                {x.book && (
+                  <div class="also">
+                    <h3 class="mono muted">{s.paths.book}</h3>
+                    <p><a class="link-u" href={x.book.home_url} target="_blank" rel="noopener" lang="en">{x.book.title}</a> <span class="muted" lang="en">{authorsLine(x.book.authors)}</span></p>
+                  </div>
+                )}
+              </div>
+            </li>
+          ))
+        }
+      </ol>
+      <p class="how muted">{s.paths.how}</p>
+
+      <section class="other" aria-labelledby="other-h">
+        <h2 id="other-h" class="display h-lg">{s.paths.otherPaths}</h2>
+        <PathGrid paths={studyPaths.filter((p) => p.slug !== path.slug)} lang={lang} heading="h3" compact />
+      </section>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .crumbs {
+    margin-bottom: clamp(24px, 4vw, 40px);
+  }
+  .crumbs a:hover {
+    color: var(--fg);
+  }
+  .head {
+    display: grid;
+    gap: 24px clamp(24px, 5vw, 72px);
+    align-items: center;
+  }
+  .head .lede {
+    max-width: 56ch;
+    margin-top: 20px;
+  }
+  .need {
+    margin: 14px 0 20px;
+    color: var(--fg-muted);
+  }
+  .art {
+    display: none;
+  }
+  @media (min-width: 760px) {
+    .head {
+      grid-template-columns: minmax(0, 1fr) clamp(160px, 24vw, 300px);
+    }
+    .art {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+  }
+  .steps {
+    list-style: none;
+    padding: 0;
+    margin-top: clamp(40px, 6vw, 72px);
+  }
+  /* A red pencil line runs through the step numbers. */
+  .steps > li {
+    position: relative;
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr);
+    gap: 16px clamp(16px, 3vw, 40px);
+    padding-bottom: clamp(40px, 6vw, 72px);
+  }
+  .steps > li::before {
+    content: '';
+    position: absolute;
+    left: 21.5px;
+    top: 22px;
+    bottom: -22px;
+    border-left: 1px solid var(--accent);
+  }
+  .steps > li:last-child::before {
+    display: none;
+  }
+  .num {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border: 1px solid var(--accent);
+    border-radius: 50%;
+    background: var(--bg);
+    color: var(--accent);
+    font-size: 0.9375rem;
+  }
+  .what {
+    padding-top: 6px;
+    max-width: 46ch;
+  }
+  .what p {
+    margin-top: 10px;
+  }
+  .with {
+    grid-column: 2;
+    display: grid;
+    gap: 20px;
+    align-content: start;
+  }
+  @media (min-width: 900px) {
+    .steps > li {
+      grid-template-columns: 44px minmax(0, 5fr) minmax(0, 6fr);
+    }
+    .with {
+      grid-column: 3;
+    }
+  }
+  .main {
+    display: grid;
+    gap: 6px;
+    padding: 18px 20px 16px;
+    background: var(--bg-raised);
+    box-shadow: var(--shadow-sheet);
+    transition: transform 0.4s var(--ease-out);
+  }
+  .main:hover {
+    transform: translateY(-3px);
+  }
+  .ttl {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.25rem;
+    line-height: 1.2;
+    letter-spacing: -0.015em;
+    overflow-wrap: anywhere;
+  }
+  .by {
+    color: var(--fg-muted);
+  }
+  .cnt {
+    margin-top: 6px;
+  }
+  .also h3 {
+    margin-bottom: 6px;
+    font-weight: 400;
+  }
+  .also ul {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    gap: 4px;
+  }
+  .also a {
+    overflow-wrap: anywhere;
+  }
+  .how {
+    max-width: 68ch;
+  }
+  .other {
+    margin-top: clamp(64px, 9vw, 120px);
+  }
+  .other h2 {
+    margin-bottom: 28px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .main {
+      transition: none;
+    }
+  }
+</style>

@@ -20,7 +20,8 @@ function run(cmd: string, args: string[]): string {
 
 export function pdfInfo(file: string): PdfInfo {
   const out = run('pdfinfo', [file]);
-  const get = (k: string) => out.match(new RegExp(`^${k}:\\s*(.+)$`, 'm'))?.[1]?.trim() || null;
+  // Not \s*: an empty field would take the next line ("Subject:") for its value.
+  const get = (k: string) => out.match(new RegExp(`^${k}:[ \\t]*(\\S.*)$`, 'm'))?.[1]?.trim() || null;
   const date = get('CreationDate') ?? get('ModDate');
   const year = date?.match(/\b(19[89]\d|20[0-4]\d)\b/)?.[1];
   return {

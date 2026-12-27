@@ -13,6 +13,8 @@ export default defineConfig({
   trailingSlash: 'ignore',
   // 'auto': small sheets inline, the rest are external hashed files, so thousands of pages do not each carry the full CSS.
   build: { format: 'directory', inlineStylesheets: 'auto' },
+  // Anything above 1 KB repeated in every document page adds up to tens of MB against the 1 GB limit of GitHub Pages.
+  vite: { build: { assetsInlineLimit: 1024 } },
   prefetch: { prefetchAll: false, defaultStrategy: 'hover' },
   devToolbar: { enabled: false },
 });

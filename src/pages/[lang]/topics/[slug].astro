@@ -29,7 +29,7 @@ const topicCourses = courses.filter((c) => c.topics.includes(topic.slug)).sort((
 const other = lang === 'tr' ? 'en' : 'tr';
 ---
 
-<Base lang={lang} title={topic[lang]} description={`${topic[lang]} — ${s.home.docsCount(docs.length)}.`}>
+<Base lang={lang} title={topic[lang]} description={s.topicsPage.metaDescription(topic[lang], docs.length, topicCourses.length, topicBooks.length)}>
   <section class="page-top">
     <div class="wrap">
       <div class="head">

@@ -17,6 +17,11 @@ const s = t(lang);
       <SectionHead index="∑" title={s.library.title} lede={s.library.lede} level="h1">
         <p class="mono"><a class="link-u" href={href(lang, 'courses')}>{s.course.seeAll} →</a></p>
       </SectionHead>
+      <p class="resume mono" hidden data-resume data-doc={href(lang, 'doc')}>
+        <span class="r-l">{s.saved.resume}:</span>
+        <a class="r-main" href={href(lang, 'saved')} data-resume-link><span data-resume-t></span><span class="r-c" data-resume-c></span> →</a>
+        <a class="r-list" href={href(lang, 'saved')}>{s.nav.saved}</a>
+      </p>
       <LibraryBrowser lang={lang} urlState />
     </div>
   </section>

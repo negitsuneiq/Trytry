@@ -1,4 +1,5 @@
 ---
+import { cut } from '../lib/cut';
 import { ClientRouter } from 'astro:transitions';
 import katexCss from 'katex/dist/katex.min.css?url';
 import '../styles/global.css';
@@ -14,22 +15,16 @@ import bodyLatin from '@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-n
 interface Props {
   lang: Lang;
   title?: string;
+  /** Title for shared links, when `title` is a shortened one. */
+  longTitle?: string;
   description?: string;
   /** Extra schema.org objects; the layout already adds WebSite (home) and the document record (document pages). */
   jsonLd?: object | object[];
 }
 
-const { lang, title, description, jsonLd } = Astro.props;
+const { lang, title, longTitle, description, jsonLd } = Astro.props;
 const s = t(lang);
 const fullTitle = title ? `${title} — ${s.meta.title}` : `${s.meta.title} — ${s.hero.eyebrow}`;
-// Search results cut titles at about 600px (~65 characters) and descriptions at ~160.
-const cut = (text: string, max: number) => {
-  const flat = text.replace(/\s+/g, ' ').trim();
-  if (flat.length <= max) return flat;
-  const head = flat.slice(0, max - 1);
-  const sp = head.lastIndexOf(' ');
-  return (sp > max * 0.6 ? head.slice(0, sp) : head).replace(/[\s,;:.—-]+$/, '') + '…';
-};
 const suffix = ` — ${s.meta.title}`;
 const shortTitle = title && fullTitle.length > 65 ? cut(title, 65 - suffix.length) + suffix : cut(fullTitle, 65);
 const desc = cut(description ?? s.meta.description, 160);
@@ -52,7 +47,7 @@ const body = await Astro.slots.render('default');
 const hasMath = body.includes('class="katex');
 // The display face draws the LCP headline; Turkish text also needs latin-ext.
 // Labels of the reading-list controls, read by scripts/saved.ts.
-const saveCfg = { add: s.saved.save, remove: s.saved.unsave, addCourse: s.saved.saveCourse, list: s.saved.listWithCount, seenCount: s.saved.seenCount };
+const saveCfg = { add: s.saved.save, remove: s.saved.unsave, addCourse: s.saved.saveCourse, list: s.saved.listWithCount, seenCount: s.saved.seenCount, done: s.saved.finished, undone: s.saved.finish, doneCount: s.saved.doneCount };
 const preloadFonts = lang === 'tr' ? [displayLatin, displayLatinExt, bodyLatin] : [displayLatin, bodyLatin];
 ---
 
@@ -71,9 +66,12 @@ const preloadFonts = lang === 'tr' ? [displayLatin, displayLatinExt, bodyLatin] 
     <meta name="theme-color" content="#f2eee5" />
     <meta name="color-scheme" content="light" />
     <link rel="icon" href={asset('favicon.svg')} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={asset('apple-touch-icon.png')} />
+    <link rel="manifest" href={asset('manifest.webmanifest')} />
+    <meta name="apple-mobile-web-app-title" content={s.meta.title} />
     {preloadFonts.map((f) => <link rel="preload" href={f} as="font" type="font/woff2" crossorigin />)}
     <meta property="og:type" content="website" />
-    <meta property="og:title" content={fullTitle} />
+    <meta property="og:title" content={longTitle ? `${longTitle} — ${s.meta.title}` : fullTitle} />
     <meta property="og:description" content={desc} />
     <meta property="og:url" content={canonical.href} />
     <meta property="og:locale" content={lang === 'tr' ? 'tr_TR' : 'en_GB'} />

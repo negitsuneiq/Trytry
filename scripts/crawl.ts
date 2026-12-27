@@ -131,7 +131,11 @@ function extractLinks(html: string, base: string): { href: URL; text: string }[]
   return out;
 }
 
+/** Lecture recordings and their subtitles sit behind /download/ links too, at 100 MB and more each. */
+const MEDIA_EXT = /\.(mp4|m4v|mov|avi|webm|mp3|m4a|wav|srt|vtt|zip|jpe?g|png|gif)$/i;
+
 function looksLikePdf(u: URL, text: string) {
+  if (MEDIA_EXT.test(u.pathname)) return false;
   return /\.pdf$/i.test(u.pathname) || /\[?\bpdf\b\]?/i.test(text) || /\/download\b|\/pdf\//i.test(u.pathname);
 }
 
@@ -140,7 +144,7 @@ function bump(m: Map<string, number>, k: string) {
 }
 
 function pickTitle(info: ReturnType<typeof pdfInfo>, firstPage: string, anchor: string, url: string): string {
-  const bad = /^(untitled|microsoft word|document\d*|slide ?\d*|main|notes?|lecture ?\d*|hw ?\d*|\s*)$/i;
+  const bad = /^(untitled|mit opencourseware.*|microsoft word|document\d*|slide ?\d*|main|notes?|lecture ?\d*|hw ?\d*|\s*)$/i;
   const fromInfo = info.title?.replace(/^Microsoft Word - /, '').replace(/\.(tex|dvi|docx?)$/i, '').trim();
   if (fromInfo && fromInfo.length > 4 && !bad.test(fromInfo) && !fromInfo.includes('/')) return fromInfo;
   const lines = firstPage
@@ -198,6 +202,10 @@ async function inspectPdf(
   if (r.contentType.includes('text/html')) {
     await r.res?.body?.cancel();
     return skip(HTML_NOT_PDF);
+  }
+  if (/^(video|audio|image)\//.test(r.contentType)) {
+    await r.res?.body?.cancel();
+    return skip(`not a PDF (${r.contentType.split(';')[0]})`);
   }
   const buf = await readCapped(r.res!, PDF_DOWNLOAD_LIMIT).catch(() => undefined);
   if (buf === undefined) return skip('download failed or stalled');
@@ -366,6 +374,7 @@ async function crawlUniversity(src: Source): Promise<{ candidates: Candidate[]; 
   return { candidates, stats };
 }
 
+/** The same document under two addresses. Files listed side by side on one page are never that, however alike their titles (letterheads, "Problem Set"). */
 function dedupeByTitle(all: Candidate[]) {
   const kept = all.filter((c) => c.verdict !== 'skip' && c.title);
   const rank = (c: Candidate) => (c.verdict === 'host' ? 2 : 1) * 1e6 + (c.pages ?? 0);
@@ -375,6 +384,7 @@ function dedupeByTitle(all: Candidate[]) {
       const b = kept[j];
       if (a.verdict === 'skip' || b.verdict === 'skip' || a.university !== b.university) continue;
       if ((a.course_code ?? '') !== (b.course_code ?? '')) continue;
+      if (a.parent === b.parent || a.pages !== b.pages) continue;
       if (titleSimilarity(a.title!, b.title!) < 0.85) continue;
       const [win, lose] = rank(a) >= rank(b) ? [a, b] : [b, a];
       lose.verdict = 'skip';

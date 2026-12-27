@@ -1,0 +1,29 @@
+---
+import Base from '../../../layouts/Base.astro';
+import SectionHead from '../../../components/SectionHead.astro';
+import PathGrid from '../../../components/PathGrid.astro';
+import { t, type Lang } from '../../../i18n/strings';
+import { langPaths } from '../../../lib/routes';
+import { studyPaths } from '../../../lib/study';
+
+export const getStaticPaths = langPaths;
+const lang = Astro.params.lang as Lang;
+const s = t(lang);
+---
+
+<Base lang={lang} title={s.nav.paths} description={s.paths.lede}>
+  <section class="page-top">
+    <div class="wrap">
+      <SectionHead index={String(studyPaths.length)} title={s.nav.paths} lede={s.paths.lede} level="h1" />
+      <PathGrid paths={studyPaths} lang={lang} />
+      <p class="how muted">{s.paths.how}</p>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .how {
+    max-width: 68ch;
+    margin-top: 28px;
+  }
+</style>
