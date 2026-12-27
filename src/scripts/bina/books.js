@@ -313,10 +313,11 @@ export function paintSpine(g, o, x, y, w, h, k, st, ppm) {
   put(o, orm(fr, fm));
   // course code at the tail
   if (k.k) {
-    const parts = k.k.length > 7 && k.k.includes(' ') ? [k.k.slice(0, k.k.indexOf(' ')), k.k.slice(k.k.indexOf(' ') + 1)] : [k.k];
+    const cutAt = k.k.length > 7 ? k.k.search(/[ -]/) : -1;
+    const parts = cutAt > 0 ? [k.k.slice(0, cutAt), k.k.slice(cutAt + 1)] : [k.k];
     let cs = Math.round((parts.length > 1 ? 24 : 28) * m);
     g.font = font(cs);
-    while (cs > 12 * m && parts.some((p) => g.measureText(p).width > w * 0.72)) g.font = font(--cs);
+    while (cs > 9 * m && parts.some((p) => g.measureText(p).width > w * 0.66)) g.font = font(--cs);
     const fy = y + h - 38 * m,
       col = st.binding === 'label' || st.label ? FOIL[inkOn(st.base, 0)] : FOIL[st.ink];
     for (const [ctx, c] of [
@@ -328,7 +329,7 @@ export function paintSpine(g, o, x, y, w, h, k, st, ppm) {
       ctx.textAlign = 'center';
       ctx.textBaseline = 'middle';
       ctx.fillStyle = c;
-      parts.forEach((p, i) => ctx.fillText(p, x + w / 2, fy + (i - (parts.length - 1) / 2) * cs, w * 0.74));
+      parts.forEach((p, i) => ctx.fillText(p, x + w / 2, fy + (i - (parts.length - 1) / 2) * cs, w * 0.68));
       ctx.restore();
     }
   }

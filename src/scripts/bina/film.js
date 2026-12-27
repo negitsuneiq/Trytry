@@ -183,10 +183,35 @@ export async function createFilm(stage, cfg, courses, host) {
   /** Lens that fits `half` into the visible part of the canvas, centred there. */
   const roomLens = (half) => ({ h: half / seen, s: -(half / seen) * (1 - seen) });
 
+  const shelfDist = () => Math.min(small ? 4 : 5, Math.max(3.95, 4.3 / (TF * seenAsp())));
+  /**
+   * How the course books sit in the view: the lens closes in on a short row until
+   * its spines are easy to read, and a long one can be dragged.
+   */
+  let fit = { t: T35, up: 0, drag: true };
+  function fitShelf() {
+    const D = shelfDist();
+    let half = 0;
+    let low = 9;
+    let high = 0;
+    for (const { userData: u } of R.books) {
+      half = Math.max(half, Math.abs(u.a) * AX.rf + u.t);
+      low = Math.min(low, u.y - u.h / 2);
+      high = Math.max(high, u.y + u.h / 2);
+    }
+    const wide = (half + 0.16) / (D * seenAsp());
+    const legible = (H * seen) / (2 * D * 620); // 620 px per metre of shelf
+    const tall = (high - low) / 2 / D / 0.62;
+    const t = clamp(Math.max(tall, Math.min(wide, legible)), T35 * 0.52, T35);
+    const over = Math.min(1.95, half + 0.16) - D * t * seenAsp();
+    const drag = half > D * t * seenAsp();
+    panMax = drag ? Math.max(0.1, over / AX.rf) : 0.03;
+    fit = { t, drag, up: (((low + high) / 2 - AX.eye) / D) * (1 - smoothstep(t, T35 * 0.8, T35)) };
+  }
+
   /** Inside, the camera turns around the axis of the curved shelf; a = the angle looked at. */
-  function roomPose(i, a = 0) {
-    const D = Math.min(small ? 4 : 5, Math.max(3.95, 4.3 / (TF * seenAsp())));
-    panMax = Math.max(0.3, (3.9 - D * TF * seenAsp()) / 2 / AX.rf);
+  function roomPose(i, a = 0, forBook = false) {
+    const D = shelfDist();
     const th = a + sway.x * 0.035;
     const b = D - AX.rf;
     const p = inRoom(
@@ -195,7 +220,8 @@ export async function createFilm(stage, cfg, courses, host) {
       AX.eye - sway.y * 0.07,
       AX.z + Math.cos(th) * b + Math.sin(th) * sway.x * 0.1,
     );
-    return { p, q: yaw(th), ...roomLens(T35) };
+    const l = roomLens(forBook ? T35 : fit.t);
+    return { p, q: yaw(th), h: l.h, s: l.s + (forBook ? 0 : fit.up) };
   }
 
   /** Where the photo of the room was taken: the first frame after the window. */
@@ -290,6 +316,7 @@ export async function createFilm(stage, cfg, courses, host) {
     R.books = s.books;
     R.adopt(s.group);
     R.castShadow();
+    fitShelf();
     for (const b of s.books) for (const m of [b.material].flat()) for (const t of ['map', 'roughnessMap']) if (m[t]) ren.initTexture(m[t]);
   }
 
@@ -320,7 +347,6 @@ export async function createFilm(stage, cfg, courses, host) {
     stage.classList.add('is-in');
     lock(true);
     pan = panWant = 0;
-    roomPose(i); // how far the shelf can be dragged, for the caption
     fillShelf(i);
     R.g.position.copy(origin(i));
     R.g.visible = roomOn = true;
@@ -431,8 +457,7 @@ export async function createFilm(stage, cfg, courses, host) {
     fillPages(c);
     panWant = pan = clamp(d.a, -panMax, panMax);
     const a = snapshot();
-    const pose = roomPose(cur, pan);
-    await tween(a.p.distanceTo(pose.p) > 0.02 ? 700 : 1, (x) => setCam(mix(a, pose, x)));
+    const pose = roomPose(cur, pan, true);
     const fwd = new V3(0, 0, -1).applyQuaternion(pose.q);
     open = {
       ...G,
@@ -454,6 +479,7 @@ export async function createFilm(stage, cfg, courses, host) {
       3300,
       (x) => {
         dim = smoothstep(x, 0.1, 0.6);
+        setCam(mix(a, pose, smoothstep(x, 0, 0.55)));
         bk.pose(open, x);
         R.key.shadow.needsUpdate = true;
       },
@@ -472,9 +498,12 @@ export async function createFilm(stage, cfg, courses, host) {
     flying = true;
     $('book').classList.remove('is-on');
     $('shut').classList.remove('is-on');
+    const a = snapshot();
+    const pose = roomPose(cur, pan);
     await tween(
       1700,
       (x) => {
+        setCam(mix(a, pose, smoothstep(x, 0.3, 1)));
         dim = 1 - smoothstep(x, 0.4, 0.95);
         bk.pose(open, 1 - x);
         R.key.shadow.needsUpdate = true;
@@ -572,7 +601,7 @@ export async function createFilm(stage, cfg, courses, host) {
     name.lang = c ? 'en' : '';
     $('room-info').textContent = c
       ? [c.k, count(S.docs, c.d.length), c.g ? count(S.pages, c.g) : ''].filter(Boolean).join(', ')
-      : `${count(S.courses, f.courses)}. ${panMax > 0.05 ? S.hintDrag : S.hintTap}`;
+      : `${count(S.courses, f.courses)}. ${fit.drag ? S.hintDrag : S.hintTap}`;
   }
 
   const list = $('list');
@@ -703,7 +732,7 @@ export async function createFilm(stage, cfg, courses, host) {
     mouse.y = touch ? 0 : (e.clientY / H) * 2 - 1;
     if (press) {
       press.moved = Math.max(press.moved, Math.hypot(e.clientX - press.x, e.clientY - press.y));
-      if (mode === 'room') panWant = clamp(press.pan - ((e.clientX - press.x) * TF * 4.4) / (H * seen) / AX.rf, -panMax, panMax);
+      if (mode === 'room') panWant = clamp(press.pan - ((e.clientX - press.x) * 2 * fit.t * 4.4) / (H * seen) / AX.rf, -panMax, panMax);
     } else if (!flying && !touch) setHover(e.target === hit ? pick(e) : null);
     dirty = 3;
   }
@@ -812,10 +841,11 @@ export async function createFilm(stage, cfg, courses, host) {
       ren.setPixelRatio(dpr);
       ren.setSize(W, H, false);
     }
+    if (R.uni >= 0) fitShelf();
     if (mode === 'tower' && !flying) pWant = pNow = progressNow();
     if (mode === 'book' && open) {
       const G = bookGeometry();
-      const pose = roomPose(cur, pan);
+      const pose = roomPose(cur, pan, true);
       setCam(pose);
       Object.assign(open, G, { p1: pose.p.clone().addScaledVector(new V3(0, 0, -1).applyQuaternion(pose.q), G.D) });
       bk.cover(book);

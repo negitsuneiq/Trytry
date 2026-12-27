@@ -128,8 +128,9 @@ export async function makeRoom(ren) {
           `{gl_FragColor.rgb*=uGain;gl_FragColor.rgb/=1.+gl_FragColor.rgb;gl_FragColor.rgb=mix(gl_FragColor.rgb,dot(gl_FragColor.rgb,vec3(.2126,.7152,.0722))*uTon.rgb,uTon.a);
 ${kd === 1 ? 'float yc=step(3.6,length(vLP.xz-vec2(.35,-5.35)))*step(vLP.y,3.12)*step(vLP.z,-4.6);gl_FragColor.rgb=mix(gl_FragColor.rgb,dot(gl_FragColor.rgb,vec3(.2126,.7152,.0722))*vec3(1.3,.76,.34),yc);' : ''}
 vec3 gN=normalize(cross(dFdx(vLP),dFdy(vLP)));vec4 a=fSee(dS0,pS0*vec4(vLP,1.),nS,.08,vec2(.03));float f0=smoothstep(.04,.2,abs(dot(gN,normalize(vec3(-1.5,1.85,-.3)-vLP)))),w=a.z*f0*kS.x;vec3 p=texture2D(tS0,a.xy).rgb;
-vec4 b=fSee(dS1,pS1*vec4(vLP,1.),nS,.05,vec2(.06));float ks=texture2D(tK,b.xy).a*b.w,f1=smoothstep(.04,.2,abs(dot(gN,normalize(vec3(.35,1.62,-5.6)-vLP))));
+vec4 b=fSee(dS1,pS1*vec4(vLP,1.),nS,.05,vec2(.06));vec2 kd=vec2(1.7,1.3)/vec2(1024.,768.);float ks=(texture2D(tK,b.xy+kd,1.3).a+texture2D(tK,b.xy-kd,1.3).a+texture2D(tK,b.xy+vec2(kd.x,-kd.y),1.3).a+texture2D(tK,b.xy+vec2(-kd.x,kd.y),1.3).a)*.25*b.w,f1=smoothstep(.04,.2,abs(dot(gN,normalize(vec3(.35,1.62,-5.6)-vLP))));
 ${kd > 0 ? 'vec3 te=texture2D(tT0,a.xy).rgb;gl_FragColor.rgb=mix(gl_FragColor.rgb,te,a.w*f0' + (kd === 1 ? '*mix(1.,smoothstep(.1,.22,te.r),yc)' : '') + ');if(kS.y>.001)gl_FragColor.rgb=mix(gl_FragColor.rgb,texture2D(tT1,b.xy).rgb,b.w*f1*kS.y);' : ''}
+${kd > 0 ? 'w*=1.-b.w*f1*kS.y;' : ''}
 if(kS.y>.001){float k=b.z*f1*kS.y;p=mix(p,texture2D(tS1,b.xy).rgb,k/(k+w*(1.-k)+1e-4));w=max(w,k);}
 ${kd === -1 ? 'w*=1.-.85*kS.y;ks*=.0;' : ''}
 gl_FragColor.rgb=mix(gl_FragColor.rgb,p,w)*(1.-uKis)*(1.-.58*ks);}\n#include <colorspace_fragment>`,
