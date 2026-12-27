@@ -9,6 +9,9 @@ import { initSaved } from './saved';
 
 const reduced = matchMedia('(prefers-reduced-motion: reduce)');
 
+/** Inside a floor of the library building on the home page the page does not scroll. */
+const locked = () => document.documentElement.classList.contains('bina-lock');
+
 let lenis: Lenis | null = null;
 let lenisLoading = false;
 let ownRaf = 0;
@@ -22,6 +25,7 @@ async function initLenis(withGsap: boolean) {
     const { default: LenisCtor } = await import('lenis');
     // Touch scrolling stays native (syncTouch off): it already feels right on tablets.
     lenis = new LenisCtor({ lerp: 0.11, wheelMultiplier: 0.95 });
+    if (locked()) lenis.stop();
     const loop = (t: number) => {
       lenis?.raf(t);
       ownRaf = requestAnimationFrame(loop);
@@ -223,7 +227,7 @@ function initMenu() {
     btn.setAttribute('aria-expanded', String(open));
     panel.dataset.open = String(open);
     document.documentElement.classList.toggle('menu-open', open);
-    open ? lenis?.stop() : lenis?.start();
+    open || locked() ? lenis?.stop() : lenis?.start();
   };
   const toggle = () => set(btn.getAttribute('aria-expanded') !== 'true');
   const esc = (e: KeyboardEvent) => e.key === 'Escape' && set(false);
@@ -267,4 +271,8 @@ document.addEventListener('astro:before-swap', () => {
 
 document.addEventListener('astro:after-swap', () => {
   lenis?.scrollTo(0, { immediate: true });
+});
+
+document.addEventListener('bina:lock', (e) => {
+  (e as CustomEvent<boolean>).detail ? lenis?.stop() : lenis?.start();
 });

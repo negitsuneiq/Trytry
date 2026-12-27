@@ -1,8 +1,8 @@
 // Home page choreography. The page reads like a paper (title, definition,
-// lemma, theorem, Q.E.D.) and the scroll turns its pages: the title scene
-// dollies through a desk of real first pages, the definition inks in word
-// by word, the departments run sideways, the library follows as plain
-// document flow and the tombstone fills. Built inside gsap.matchMedia, so
+// lemma, theorem, Q.E.D.) and the scroll turns its pages: the title is a
+// building filmed in real time (scripts/bina, on its own), the definition
+// inks in word by word, the departments run sideways, the library follows as
+// plain document flow and the tombstone fills. Built inside gsap.matchMedia, so
 // reduced motion gets the static layout and every resize rebuilds cleanly.
 
 import { gsap } from 'gsap';
@@ -28,7 +28,6 @@ const $ = <T extends Element = HTMLElement>(sel: string, root: ParentNode = docu
 const $$ = <T extends Element = HTMLElement>(sel: string, root: ParentNode = document) => [...root.querySelectorAll<T>(sel)];
 /** Scroll distance of the rail pin per pixel of sideways travel (was 0.8). */
 const RAIL_SCROLL = 0.42;
-const fine = () => matchMedia('(hover: hover) and (pointer: fine)').matches;
 
 export function initHome(): Off | null {
   const home = $('[data-home]');
@@ -43,8 +42,13 @@ export function initHome(): Off | null {
     (ctx) => {
       const { reduce } = ctx.conditions as Record<string, boolean>;
       if (reduce) return staticState(home);
-      const offs = [titleScene(home), definitionScene(home), departments(home), qed(home), margin(home)];
-      return () => offs.forEach((o) => o());
+      // Each pinned scene slides over the one before it (see index.astro).
+      home.classList.add('is-staged');
+      const offs = [definitionScene(home), departments(home), qed(home), margin(home)];
+      return () => {
+        home.classList.remove('is-staged');
+        offs.forEach((o) => o());
+      };
     },
   );
 
@@ -63,93 +67,6 @@ function staticState(home: HTMLElement): Off {
   const def = $('.def-scene', home);
   def?.classList.add('is-static');
   return () => def?.classList.remove('is-static');
-}
-
-// ── Title: a dolly through the desk ─────────────────────────────────────────
-function titleScene(home: HTMLElement): Off {
-  const stage = $('[data-title-stage]', home)!;
-  const storm = $('[data-storm]', stage)!;
-  const titlepage = $('[data-titlepage]', stage)!;
-  const fades = $$('[data-fade]', stage);
-  const P = 1000; // matches the CSS perspective
-  const DOLLY = 1700;
-  const pages = $$('.pg', storm).map((el, i) => ({
-    el,
-    x: parseFloat(el.style.getPropertyValue('--x')),
-    y: parseFloat(el.style.getPropertyValue('--y')),
-    z: Number(el.dataset.z),
-    r: parseFloat(el.style.getPropertyValue('--r')),
-    phase: i * 1.7,
-  }));
-  const state = { p: 0 };
-  let time = 0;
-  // The next scene slides over this one at the end of the pin (see index.astro).
-  home.classList.add('is-staged');
-
-  const render = () => {
-    const vw = innerWidth / 100;
-    const vh = innerHeight / 100;
-    for (const pg of pages) {
-      const k = (P - pg.z) / P; // keeps the resting layout in screen space
-      const z = pg.z + state.p * DOLLY;
-      const bob = Math.sin(time * 0.7 + pg.phase) * 7;
-      pg.el.style.transform = `translate3d(${(pg.x * vw * k).toFixed(1)}px, ${(pg.y * vh * k + bob).toFixed(1)}px, ${z.toFixed(1)}px) rotate(${(pg.r * (1 + state.p * 2)).toFixed(2)}deg)`;
-      const o = z > 640 ? Math.max(0, 1 - (z - 640) / 260) : 1;
-      pg.el.style.opacity = o.toFixed(3);
-      pg.el.style.visibility = o === 0 ? 'hidden' : '';
-    }
-  };
-  const tick = (_: number, dt: number) => {
-    time += dt / 1000;
-    render();
-  };
-  let ticking = false;
-  const run = (on: boolean) => {
-    if (on === ticking) return;
-    ticking = on;
-    on ? gsap.ticker.add(tick) : gsap.ticker.remove(tick);
-  };
-
-  const tl = gsap.timeline({
-    scrollTrigger: {
-      trigger: stage,
-      start: 'top top',
-      end: '+=165%',
-      pin: true,
-      scrub: 0.5,
-      onToggle: (self) => run(self.isActive),
-    },
-  });
-  tl.to(state, { p: 1, ease: 'power1.in', duration: 1 }, 0)
-    // The definition slides over the last ~60% of this pin. The title only
-    // dims (never to nothing) so no empty band shows above the sheet's edge.
-    .to(titlepage, { opacity: 0.22, y: () => -innerHeight * 0.16, scale: 0.96, ease: 'power2.in', duration: 0.5 }, 0.3)
-    .to(fades, { opacity: 0.22, duration: 0.2 }, 0.3);
-  run(true);
-
-  // The desk leans a little toward the pointer.
-  let offPointer: Off = () => {};
-  if (fine()) {
-    const ry = gsap.quickTo(storm, 'rotationY', { duration: 1.4, ease: 'power3.out' });
-    const rx = gsap.quickTo(storm, 'rotationX', { duration: 1.4, ease: 'power3.out' });
-    const move = (e: PointerEvent) => {
-      ry((e.clientX / innerWidth - 0.5) * 7);
-      rx(-(e.clientY / innerHeight - 0.5) * 5);
-    };
-    addEventListener('pointermove', move, { passive: true });
-    offPointer = () => removeEventListener('pointermove', move);
-  }
-
-  return () => {
-    home.classList.remove('is-staged');
-    run(false);
-    offPointer();
-    pages.forEach((pg) => {
-      pg.el.style.transform = '';
-      pg.el.style.opacity = '';
-      pg.el.style.visibility = '';
-    });
-  };
 }
 
 // ── Definition: the sentence inks in, the terms get underlined ─────────────

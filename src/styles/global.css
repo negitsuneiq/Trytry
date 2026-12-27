@@ -112,6 +112,7 @@ body {
   font-synthesis: none;
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  overflow-x: clip; /* "hidden" makes body a scroll container, and sticky scenes would stick to it */
 }
 img,
 svg,

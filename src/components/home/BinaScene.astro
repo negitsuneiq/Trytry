@@ -1,0 +1,141 @@
+---
+// The opening scene: a library building filmed in real time (src/scripts/bina).
+// The markup works without it: a photo of the same first frame, and a lift whose
+// buttons are plain links to the universities.
+import '@fontsource-variable/stix-two-text/wght.css';
+import '@fontsource-variable/stix-two-text/wght-italic.css';
+import '../../styles/bina.css';
+import { t, type Lang } from '../../i18n/strings';
+import { asset, href } from '../../lib/paths';
+import { binaFloors, binaTopicNames } from '../../lib/bina';
+
+interface Props {
+  lang: Lang;
+}
+const { lang } = Astro.props;
+const s = t(lang);
+const b = s.home.bina;
+const locale = lang === 'tr' ? 'tr-TR' : 'en-GB';
+const count = (forms: string[], n: number) => forms[n === 1 ? 0 : 1].replace('{n}', n.toLocaleString(locale));
+const floors = binaFloors.map((f, i) => ({ ...f, no: i + 1, url: href(lang, `universities/${f.s}`) }));
+const cfg = {
+  lang,
+  locale,
+  assets: asset('bina/'),
+  data: asset('bina/courses.json'),
+  course: href(lang, 'courses'),
+  doc: href(lang, 'doc'),
+  topics: binaTopicNames(lang),
+  floors: binaFloors,
+  s: b,
+};
+---
+
+<section class="scene bina" data-scene="title" data-bina data-label={s.home.margin.title} aria-labelledby="hero-title">
+  <noscript><style>.bina{height:100svh}.bina .b-load{display:none}.bina .b-lift{opacity:1;visibility:visible}@media(max-width:1000px){.bina .b-hero{padding-bottom:300px}.bina [data-lift-toggle]{display:none}}</style></noscript>
+  <div class="b-stage is-far" data-bina-stage>
+    <picture class="b-poster">
+      <source media="(max-aspect-ratio: 4/5)" srcset={`${asset('bina/ilk-dik-s.webp')} 800w, ${asset('bina/ilk-dik.webp')} 1600w`} sizes="max(100vw, 80vh)" />
+      <img
+        src={asset('bina/ilk-yatay.webp')}
+        srcset={`${asset('bina/ilk-yatay-s.webp')} 1280w, ${asset('bina/ilk-yatay.webp')} 2400w`}
+        sizes="max(100vw, 179vh)"
+        alt=""
+        width="2400"
+        height="1342"
+        fetchpriority="high"
+        decoding="async"
+      />
+    </picture>
+    <div class="b-hit" data-hit></div>
+    <div class="b-vig"></div>
+    <div class="b-top"></div>
+
+    <div class="b-frame">
+      <a class="b-skip" href="#def-h">{b.skip}</a>
+
+      <div class="b-search b-ui" role="search">
+        <label class="sr-only" for="b-q">{b.search}</label>
+        <input id="b-q" type="search" placeholder={b.searchPlaceholder} autocomplete="off" enterkeyhint="search" data-q />
+        <div class="b-res" hidden data-res></div>
+      </div>
+
+      <div class="b-hero b-ui" data-hero>
+        <h1 id="hero-title" class="display">{s.hero.titleA} {s.hero.titleB} <em>{s.hero.titleC}</em></h1>
+        <p><span class="b-live">{b.sub}</span><span class="b-flat">{b.subFlat}</span></p>
+        <p class="b-load mono" data-load aria-hidden="true"><span data-load-text>{b.loading}</span><i></i></p>
+      </div>
+
+      <div class="b-floor b-ui" data-floor>
+        <b class="display" data-floor-no></b>
+        <div>
+          <h2 class="display" data-floor-name></h2>
+          <p data-floor-info></p>
+          <button class="b-go" type="button" data-enter>{b.enter}</button>
+        </div>
+      </div>
+
+      <div class="b-end b-ui" data-end>
+        <h2 class="display">{b.endTitle}</h2>
+        <p>
+          {
+            b.endText
+              .replace('{courses}', count(b.courses, floors.reduce((n, f) => n + f.courses, 0)))
+              .replace('{docs}', count(b.docs, floors.reduce((n, f) => n + f.docs, 0)))
+          }
+        </p>
+      </div>
+
+      <nav class="b-lift b-ui" id="b-lift" aria-label={b.liftLabel} data-lift>
+        <p aria-hidden="true" data-lift-text>{b.lift}</p>
+        <ol reversed>
+          {
+            floors
+              .slice()
+              .reverse()
+              .map((f) => (
+                <li>
+                  <a href={f.url} data-f={f.no - 1} aria-label={`${b.floor.replace('{n}', String(f.no))}, ${f.n}, ${count(b.courses, f.courses)}`}>
+                    {f.no}
+                  </a>
+                </li>
+              ))
+          }
+        </ol>
+      </nav>
+      <button class="b-liftbtn b-ui" type="button" aria-expanded="false" aria-controls="b-lift" data-lift-toggle>{b.lift}</button>
+
+      <div class="b-room b-ui" data-room>
+        <button class="b-pill" type="button" data-out>{b.out}</button>
+        <button class="b-pill" type="button" data-list-open>{b.list}</button>
+        <div>
+          <h2 class="display" data-room-name></h2>
+          <p data-room-info></p>
+        </div>
+      </div>
+
+      <div class="b-book" data-book aria-live="polite">
+        <article class="b-pg b-pg-l" data-page-l></article>
+        <article class="b-pg b-pg-r" data-page-r></article>
+      </div>
+      <button class="b-pill b-shut" type="button" data-shut>{b.shut}</button>
+
+      <aside class="b-list" aria-label={b.listLabel} data-list>
+        <header>
+          <h2 class="display" data-list-name></h2>
+          <button class="b-pill" type="button" data-list-close>{b.close}</button>
+        </header>
+        <ul data-list-items></ul>
+      </aside>
+    </div>
+
+    <div class="b-bar b-bar-t"></div>
+    <div class="b-bar b-bar-b"></div>
+    <div class="b-fade" data-fade></div>
+  </div>
+  <script type="application/json" data-bina-cfg set:html={JSON.stringify(cfg).replace(/</g, '\\u003c')} />
+</section>
+
+<script>
+  import '../../scripts/bina/index';
+</script>
