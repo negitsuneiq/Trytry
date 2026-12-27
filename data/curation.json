@@ -59217,5 +59217,1566 @@
     ],
     "year": 2016,
     "priority": 60
+  },
+  {
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/ergodic-2015.pdf",
+    "id": "oxford-ergodic-theory-lecture-notes-green",
+    "title": "Ergodic Theory: Lecture Notes",
+    "authors": [
+      "Ben Green"
+    ],
+    "course_code": "C4.5",
+    "course_title": "Ergodic Theory",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "dynamical-systems",
+      "analysis"
+    ],
+    "year": 2015,
+    "priority": 80
+  },
+  {
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/AnalysisIII-2019-notes.pdf",
+    "id": "oxford-analysis-iii-integration-notes-green",
+    "title": "Analysis III (Riemann Integration): Lecture Notes",
+    "authors": [
+      "Ben Green"
+    ],
+    "course_code": null,
+    "course_title": "Analysis III",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "analysis"
+    ],
+    "year": 2019,
+    "priority": 80
+  },
+  {
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/numbertheory-2019.pdf",
+    "id": "oxford-part-a-number-theory-notes-green",
+    "title": "Part A Number Theory: Lecture Notes",
+    "authors": [
+      "Ben Green"
+    ],
+    "course_code": null,
+    "course_title": "Number Theory",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "number-theory"
+    ],
+    "year": 2019,
+    "priority": 80
+  },
+  {
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/ANT-sheet-1.pdf",
+    "id": "oxford-b3-4-algebraic-number-theory-exercises-1",
+    "title": "B3.4 Algebraic Number Theory: Exercises 1",
+    "authors": [],
+    "course_code": "B3.4",
+    "course_title": "Algebraic Number Theory",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "number-theory",
+      "algebra"
+    ],
+    "year": 2020,
+    "priority": 80
+  },
+  {
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/primenumbers.pdf",
+    "id": "oxford-prime-number-theorem-notes-green",
+    "title": "The Prime Number Theorem",
+    "authors": [
+      "Ben Green"
+    ],
+    "course_code": null,
+    "course_title": "The Prime Number Theorem",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "number-theory",
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/addcomb2009-1.pdf",
+    "id": "oxford-additive-combinatorics-notes-1-green",
+    "title": "Additive Combinatorics: Roth's theorem on progressions of length 3",
+    "authors": [
+      "Ben Green"
+    ],
+    "course_code": null,
+    "course_title": "Additive Combinatorics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "combinatorics",
+      "number-theory"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/addcomb2009-2.pdf",
+    "id": "oxford-additive-combinatorics-notes-2-green",
+    "title": "Additive Combinatorics: Sumsets",
+    "authors": [
+      "Ben Green"
+    ],
+    "course_code": null,
+    "course_title": "Additive Combinatorics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "combinatorics",
+      "number-theory"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/addcomb2009-5.pdf",
+    "id": "oxford-additive-combinatorics-notes-5-green",
+    "title": "Additive Combinatorics: Longer Progressions and Higher Gowers Norms",
+    "authors": [
+      "Ben Green"
+    ],
+    "course_code": null,
+    "course_title": "Additive Combinatorics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "combinatorics",
+      "number-theory"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/addcomb2009-7.pdf",
+    "id": "oxford-additive-combinatorics-notes-7-green",
+    "title": "Additive Combinatorics: The sum-product phenomenon",
+    "authors": [
+      "Ben Green"
+    ],
+    "course_code": null,
+    "course_title": "Additive Combinatorics",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "combinatorics",
+      "number-theory"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/addcomb-sheet1.pdf",
+    "id": "oxford-additive-combinatorics-exercises-1",
+    "title": "Additive Combinatorics: Exercises 1",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Additive Combinatorics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics",
+      "number-theory"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/addcomb-sheet2.pdf",
+    "id": "oxford-additive-combinatorics-exercises-2",
+    "title": "Additive Combinatorics: Exercises 2",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Additive Combinatorics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics",
+      "number-theory"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://people.maths.ox.ac.uk/greenbj/papers/addcomb-sheet3.pdf",
+    "id": "oxford-additive-combinatorics-exercises-3",
+    "title": "Additive Combinatorics: Exercises 3",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Additive Combinatorics",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "combinatorics",
+      "number-theory"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://people.maths.ox.ac.uk/mcgerty/LieNotes.pdf",
+    "id": "oxford-lie-algebras-notes-mcgerty",
+    "title": "Lie Algebras: Lecture Notes",
+    "authors": [
+      "Kevin McGerty"
+    ],
+    "course_code": null,
+    "course_title": "Lie Algebras",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "algebra"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://people.maths.ox.ac.uk/mcgerty/Algebra%20II.pdf",
+    "id": "oxford-algebra-ii-rings-and-modules-notes-mcgerty",
+    "title": "Algebra II: Rings and Modules (Lecture Notes)",
+    "authors": [
+      "Kevin McGerty"
+    ],
+    "course_code": null,
+    "course_title": "Algebra II: Rings and Modules",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "algebra"
+    ],
+    "year": 2016,
+    "priority": 80
+  },
+  {
+    "url": "http://people.maths.ox.ac.uk/suli/nsodes.pdf",
+    "id": "oxford-numerical-solution-odes-suli",
+    "title": "Numerical Solution of Ordinary Differential Equations",
+    "authors": [
+      "Endre Süli"
+    ],
+    "course_code": null,
+    "course_title": "Numerical Solution of Differential Equations",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "numerical-analysis",
+      "differential-equations"
+    ],
+    "year": 2022,
+    "priority": 80
+  },
+  {
+    "url": "http://people.maths.ox.ac.uk/suli/nsdesheet1.pdf",
+    "id": "oxford-numerical-solution-de-problem-sheet-1",
+    "title": "Numerical Solution of Differential Equations: Problem Sheet 1",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Numerical Solution of Differential Equations",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "numerical-analysis",
+      "differential-equations"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "http://people.maths.ox.ac.uk/suli/nsdesheet2.pdf",
+    "id": "oxford-numerical-solution-de-problem-sheet-2",
+    "title": "Numerical Solution of Differential Equations: Problem Sheet 2",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Numerical Solution of Differential Equations",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "numerical-analysis",
+      "differential-equations"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "http://people.maths.ox.ac.uk/suli/nsdesheet3.pdf",
+    "id": "oxford-numerical-solution-de-problem-sheet-3",
+    "title": "Numerical Solution of Differential Equations: Problem Sheet 3",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Numerical Solution of Differential Equations",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "numerical-analysis",
+      "differential-equations"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "http://people.maths.ox.ac.uk/suli/nsdesheet4.pdf",
+    "id": "oxford-numerical-solution-de-problem-sheet-4",
+    "title": "Numerical Solution of Differential Equations: Problem Sheet 4",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Numerical Solution of Differential Equations",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "numerical-analysis",
+      "differential-equations"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "http://people.maths.ox.ac.uk/suli/nspde.pdf",
+    "id": "oxford-numerical-analysis-pdes-suli",
+    "title": "An Introduction to the Numerical Analysis of Partial Differential Equations",
+    "authors": [
+      "Endre Süli"
+    ],
+    "course_code": null,
+    "course_title": "Numerical Solution of Partial Differential Equations",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "numerical-analysis",
+      "differential-equations"
+    ],
+    "year": 2005,
+    "priority": 80
+  },
+  {
+    "url": "http://people.maths.ox.ac.uk/suli/fem.pdf",
+    "id": "oxford-finite-element-methods-pdes-suli",
+    "title": "Lecture Notes on Finite Element Methods for Partial Differential Equations",
+    "authors": [
+      "Endre Süli"
+    ],
+    "course_code": null,
+    "course_title": "Finite Element Methods for PDEs",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "numerical-analysis",
+      "differential-equations"
+    ],
+    "year": 2025,
+    "priority": 80
+  },
+  {
+    "url": "http://people.maths.ox.ac.uk/suli/mixed_FEM_lectures.pdf",
+    "id": "oxford-mixed-finite-element-methods-suli",
+    "title": "A Brief Excursion into the Mathematical Theory of Mixed Finite Element Methods",
+    "authors": [
+      "Endre Süli"
+    ],
+    "course_code": null,
+    "course_title": "Mixed Finite Element Methods",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "numerical-analysis",
+      "functional-analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "http://people.maths.ox.ac.uk/suli/lecture_notes.pdf",
+    "id": "oxford-brief-introduction-numerical-analysis-pdes-suli",
+    "title": "A Brief Introduction to the Numerical Analysis of PDEs",
+    "authors": [
+      "Endre Süli"
+    ],
+    "course_code": null,
+    "course_title": "Numerical Analysis of PDEs",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "numerical-analysis",
+      "differential-equations"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://people.maths.ox.ac.uk/zilber/est.pdf",
+    "id": "oxford-elements-geometric-stability-theory-zilber",
+    "title": "Elements of Geometric Stability Theory",
+    "authors": [
+      "Boris Zilber"
+    ],
+    "course_code": null,
+    "course_title": "Geometric Stability Theory",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "logic"
+    ],
+    "year": 2003,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~skdona/LIEGROUPSCONSOL.PDF",
+    "id": "imperial-lectures-lie-groups-geometry-donaldson",
+    "title": "Lectures on Lie Groups and Geometry",
+    "authors": [
+      "Simon Donaldson"
+    ],
+    "course_code": null,
+    "course_title": "Lie Groups and Geometry",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "geometry",
+      "algebra"
+    ],
+    "year": 2011,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~skdona/GEOMETRICANALYSIS.PDF",
+    "id": "imperial-geometric-analysis-notes-donaldson",
+    "title": "Lecture Notes for TCC Course \"Geometric Analysis\"",
+    "authors": [
+      "Simon Donaldson"
+    ],
+    "course_code": null,
+    "course_title": "Geometric Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "geometry",
+      "differential-equations"
+    ],
+    "year": 2008,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~skdona/GEOMETRICANALYSIS2010.PDF",
+    "id": "imperial-geometric-analysis-supplement-donaldson",
+    "title": "Geometric Analysis: Supplementary Notes and Exercises (2010)",
+    "authors": [
+      "Simon Donaldson"
+    ],
+    "course_code": null,
+    "course_title": "Geometric Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "geometry",
+      "differential-equations"
+    ],
+    "year": 2010,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~skdona/MANIFOLDS.PDF",
+    "id": "imperial-topology-of-manifolds-notes-donaldson",
+    "title": "Topology of Manifolds: Lecture Notes",
+    "authors": [
+      "Simon Donaldson"
+    ],
+    "course_code": null,
+    "course_title": "Topology of Manifolds",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "topology",
+      "geometry"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~skdona/MANIFOLDSPROBLEMS.PDF",
+    "id": "imperial-topology-of-manifolds-problems-donaldson",
+    "title": "Topology of Manifolds: Problems",
+    "authors": [
+      "Simon Donaldson"
+    ],
+    "course_code": null,
+    "course_title": "Topology of Manifolds",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "topology"
+    ],
+    "year": 2012,
+    "priority": 80
+  },
+  {
+    "url": "http://www.ma.imperial.ac.uk/~svanstri/Files/de-4th.pdf",
+    "id": "imperial-ma2aa1-ode-lecture-notes-van-strien",
+    "title": "MA2AA1 (ODEs): Lecture Notes",
+    "authors": [
+      "Sebastian van Strien"
+    ],
+    "course_code": "MA2AA1",
+    "course_title": "Ordinary Differential Equations",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "differential-equations",
+      "dynamical-systems"
+    ],
+    "year": 2018,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~acorti/teaching/AlgTop15/sheet1_15.pdf",
+    "id": "imperial-m3p21-algebraic-topology-homework-1",
+    "title": "M3P21 Algebraic Topology: Homework 1",
+    "authors": [
+      "Alessio Corti"
+    ],
+    "course_code": "M3P21",
+    "course_title": "Algebraic Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology"
+    ],
+    "year": 2015,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~acorti/teaching/AlgTop15/sheet2_15.pdf",
+    "id": "imperial-m3p21-algebraic-topology-homework-2",
+    "title": "M3P21 Algebraic Topology: Homework 2",
+    "authors": [
+      "Alessio Corti"
+    ],
+    "course_code": "M3P21",
+    "course_title": "Algebraic Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology"
+    ],
+    "year": 2015,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~acorti/teaching/AlgTop15/sheet3_15.pdf",
+    "id": "imperial-m3p21-algebraic-topology-homework-3",
+    "title": "M3P21 Algebraic Topology: Homework 3",
+    "authors": [
+      "Alessio Corti"
+    ],
+    "course_code": "M3P21",
+    "course_title": "Algebraic Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology"
+    ],
+    "year": 2015,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~acorti/teaching/AlgTop15/sheet4_15.pdf",
+    "id": "imperial-m3p21-algebraic-topology-homework-4",
+    "title": "M3P21 Algebraic Topology: Homework 4",
+    "authors": [
+      "Alessio Corti"
+    ],
+    "course_code": "M3P21",
+    "course_title": "Algebraic Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology"
+    ],
+    "year": 2015,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~acorti/teaching/AlgTop15/solutions1_15.pdf",
+    "id": "imperial-m3p21-algebraic-topology-solutions-1",
+    "title": "M3P21 Algebraic Topology: Solutions 1",
+    "authors": [
+      "Alessio Corti"
+    ],
+    "course_code": "M3P21",
+    "course_title": "Algebraic Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology"
+    ],
+    "year": 2015,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~acorti/teaching/AlgTop15/solutions2_15.pdf",
+    "id": "imperial-m3p21-algebraic-topology-solutions-2",
+    "title": "M3P21 Algebraic Topology: Solutions 2",
+    "authors": [
+      "Alessio Corti"
+    ],
+    "course_code": "M3P21",
+    "course_title": "Algebraic Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology"
+    ],
+    "year": 2015,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~acorti/teaching/AlgTop15/solutions3_15.pdf",
+    "id": "imperial-m3p21-algebraic-topology-solutions-3",
+    "title": "M3P21 Algebraic Topology: Solutions 3",
+    "authors": [
+      "Alessio Corti"
+    ],
+    "course_code": "M3P21",
+    "course_title": "Algebraic Topology",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "topology"
+    ],
+    "year": 2015,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~acorti/teaching/icl1_08.pdf",
+    "id": "imperial-m3p14-number-theory-problem-sheet-1",
+    "title": "M3P14 Elementary Number Theory: Problem Sheet 1",
+    "authors": [
+      "Alessio Corti"
+    ],
+    "course_code": "M3P14",
+    "course_title": "Elementary Number Theory",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "number-theory"
+    ],
+    "year": 2008,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~acorti/teaching/icl2_08.pdf",
+    "id": "imperial-m3p14-number-theory-problem-sheet-2",
+    "title": "M3P14 Elementary Number Theory: Problem Sheet 2",
+    "authors": [
+      "Alessio Corti"
+    ],
+    "course_code": "M3P14",
+    "course_title": "Elementary Number Theory",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "number-theory"
+    ],
+    "year": 2008,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~acorti/teaching/icl3_08.pdf",
+    "id": "imperial-m3p14-number-theory-problem-sheet-3",
+    "title": "M3P14 Elementary Number Theory: Problem Sheet 3",
+    "authors": [
+      "Alessio Corti"
+    ],
+    "course_code": "M3P14",
+    "course_title": "Elementary Number Theory",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "number-theory"
+    ],
+    "year": 2008,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~acorti/teaching/icl4_08.pdf",
+    "id": "imperial-m3p14-number-theory-problem-sheet-4",
+    "title": "M3P14 Elementary Number Theory: Problem Sheet 4",
+    "authors": [
+      "Alessio Corti"
+    ],
+    "course_code": "M3P14",
+    "course_title": "Elementary Number Theory",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "number-theory"
+    ],
+    "year": 2008,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~acorti/teaching/icl5_08.pdf",
+    "id": "imperial-m3p14-number-theory-problem-sheet-5",
+    "title": "M3P14 Elementary Number Theory: Problem Sheet 5",
+    "authors": [
+      "Alessio Corti"
+    ],
+    "course_code": "M3P14",
+    "course_title": "Elementary Number Theory",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "number-theory"
+    ],
+    "year": 2008,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~acorti/teaching/sol02.pdf",
+    "id": "imperial-m3p14-number-theory-solutions-2",
+    "title": "M3P14 Elementary Number Theory: Sheet 2 Solutions",
+    "authors": [
+      "Alessio Corti"
+    ],
+    "course_code": "M3P14",
+    "course_title": "Elementary Number Theory",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "number-theory"
+    ],
+    "year": 2008,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~acorti/teaching/sol04.pdf",
+    "id": "imperial-m3p14-number-theory-solutions-4",
+    "title": "M3P14 Elementary Number Theory: Sheet 4 Solutions",
+    "authors": [
+      "Alessio Corti"
+    ],
+    "course_code": "M3P14",
+    "course_title": "Elementary Number Theory",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "number-theory"
+    ],
+    "year": 2008,
+    "priority": 80
+  },
+  {
+    "url": "https://www.ma.imperial.ac.uk/~acorti/teaching/enhanced.pdf",
+    "id": "imperial-m4p14-number-theory-enhanced-coursework",
+    "title": "M4P14 Elementary Number Theory: Enhanced Coursework",
+    "authors": [
+      "Alessio Corti"
+    ],
+    "course_code": "M3P14",
+    "course_title": "Elementary Number Theory",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "number-theory"
+    ],
+    "year": 2008,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/02/Lecture-1.pdf",
+    "id": "epfl-integer-optimization-2023-lecture-1",
+    "title": "Integer Optimization: Basic Concepts and Examples (handwritten notes)",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Integer Optimization",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization",
+      "combinatorics"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/02/Lecture-2.pdf",
+    "id": "epfl-integer-optimization-2023-lecture-2",
+    "title": "Integer Optimization: Integer Hull and Minkowski–Weyl (handwritten notes)",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Integer Optimization",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization",
+      "combinatorics"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/03/Lecture-4.pdf",
+    "id": "epfl-integer-optimization-2023-knapsack",
+    "title": "Integer Optimization: Knapsack and Dynamic Programming (handwritten notes)",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Integer Optimization",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization",
+      "combinatorics"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/03/Steinitz.pdf",
+    "id": "epfl-integer-optimization-2023-dynamic-programming",
+    "title": "Integer Optimization: Dynamic Programming for Integer Programming",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Integer Optimization",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization",
+      "combinatorics"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/02/exercise01-1.pdf",
+    "id": "epfl-integer-optimization-2023-problem-set-1",
+    "title": "Integer Optimization: Problem Set 1",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Integer Optimization",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization",
+      "combinatorics"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/02/exercise02-1.pdf",
+    "id": "epfl-integer-optimization-2023-problem-set-2",
+    "title": "Integer Optimization: Problem Set 2",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Integer Optimization",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization",
+      "combinatorics"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/03/exercise03-2.pdf",
+    "id": "epfl-integer-optimization-2023-problem-set-3",
+    "title": "Integer Optimization: Problem Set 3",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Integer Optimization",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization",
+      "combinatorics"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/03/exercise04-1.pdf",
+    "id": "epfl-integer-optimization-2023-problem-set-4",
+    "title": "Integer Optimization: Problem Set 4",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Integer Optimization",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization",
+      "combinatorics"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/03/exercise05-1.pdf",
+    "id": "epfl-integer-optimization-2023-problem-set-5",
+    "title": "Integer Optimization: Problem Set 5",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Integer Optimization",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization",
+      "combinatorics"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/04/exercise06-1.pdf",
+    "id": "epfl-integer-optimization-2023-problem-set-6",
+    "title": "Integer Optimization: Problem Set 6",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Integer Optimization",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization",
+      "combinatorics"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/05/exercise07-1.pdf",
+    "id": "epfl-integer-optimization-2023-problem-set-7",
+    "title": "Integer Optimization: Problem Set 7",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Integer Optimization",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization",
+      "combinatorics"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/05/Exercise08-1.pdf",
+    "id": "epfl-integer-optimization-2023-problem-set-8",
+    "title": "Integer Optimization: Problem Set 8",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Integer Optimization",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization",
+      "combinatorics"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/05/Exercise09-1.pdf",
+    "id": "epfl-integer-optimization-2023-problem-set-9",
+    "title": "Integer Optimization: Problem Set 9",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Integer Optimization",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization",
+      "combinatorics"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/05/Exercise10-2.pdf",
+    "id": "epfl-integer-optimization-2023-problem-set-10",
+    "title": "Integer Optimization: Problem Set 10",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Integer Optimization",
+    "level": "graduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization",
+      "combinatorics"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/02/Exercises-4.pdf",
+    "id": "epfl-discrete-optimization-2023-week-1-solutions",
+    "title": "Discrete Optimization: Problem Set Week 1, with Solutions",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Discrete Optimization",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/02/ps2-sol.pdf",
+    "id": "epfl-discrete-optimization-2023-week-2-solutions",
+    "title": "Discrete Optimization: Problem Set Week 2, with Solutions",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Discrete Optimization",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/03/Ex4_sol.pdf",
+    "id": "epfl-discrete-optimization-2023-week-4",
+    "title": "Discrete Optimization: Problem Set Week 4",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Discrete Optimization",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2023/04/Exercises-14.pdf",
+    "id": "epfl-linear-programming-2023-week-7",
+    "title": "Linear Programming: Problem Set Week 7",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Discrete Optimization",
+    "level": "undergraduate",
+    "type": "problem-set",
+    "topics": [
+      "optimization"
+    ],
+    "year": 2023,
+    "priority": 80
+  },
+  {
+    "url": "https://www.epfl.ch/labs/disopt/wp-content/uploads/2021/02/notes02.pdf",
+    "id": "epfl-fine-grained-parameterized-complexity-notes-2",
+    "title": "Fine-Grained and Parameterized Complexity: Notes on Better Branching for Vertex Cover",
+    "authors": [],
+    "course_code": null,
+    "course_title": "Fine-Grained and Parameterized Complexity",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "information-computation",
+      "combinatorics"
+    ],
+    "year": 2021,
+    "priority": 80
+  },
+  {
+    "url": "https://www.comp.nus.edu.sg/~fstephan/automatatheory-pstopdf.pdf",
+    "id": "nus-cs5236-advanced-automata-theory-notes",
+    "title": "Advanced Automata Theory: Lecture Notes",
+    "authors": [
+      "Frank Stephan"
+    ],
+    "course_code": "CS5236",
+    "course_title": "Advanced Automata Theory",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "information-computation",
+      "logic"
+    ],
+    "year": 2022,
+    "priority": 80
+  },
+  {
+    "url": "https://www.comp.nus.edu.sg/~fstephan/theoryofcomputation.pdf",
+    "id": "nus-ma4207-mathematical-logic-course-notes",
+    "title": "Course Notes for MA4207 Mathematical Logic",
+    "authors": [
+      "Frank Stephan"
+    ],
+    "course_code": "MA4207",
+    "course_title": "Mathematical Logic",
+    "level": "undergraduate",
+    "type": "lecture-notes",
+    "topics": [
+      "logic"
+    ],
+    "year": 2018,
+    "priority": 80
+  },
+  {
+    "url": "https://www.comp.nus.edu.sg/~fstephan/recursiontheory-pstopdf.pdf",
+    "id": "nus-recursion-theory-lecture-notes-stephan",
+    "title": "Recursion Theory: Lecture Notes",
+    "authors": [
+      "Frank Stephan"
+    ],
+    "course_code": null,
+    "course_title": "Recursion Theory",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "logic",
+      "information-computation"
+    ],
+    "year": 2025,
+    "priority": 80
+  },
+  {
+    "url": "https://www.comp.nus.edu.sg/~fstephan/cs5230year2025final.pdf",
+    "id": "nus-cs5230-computational-complexity-final-exam-2025",
+    "title": "CS5230 Computational Complexity: Final Exam",
+    "authors": [],
+    "course_code": "CS5230",
+    "course_title": "Computational Complexity",
+    "level": "graduate",
+    "type": "exam",
+    "topics": [
+      "information-computation"
+    ],
+    "year": 2025,
+    "priority": 80
+  },
+  {
+    "url": "https://math.pku.edu.cn/teachers/litj/notes/appl_stoch/lect1.pdf",
+    "id": "peking-applied-stochastic-analysis-lecture-1",
+    "title": "Applied Stochastic Analysis, Lecture 1: Introduction",
+    "authors": [
+      "Tiejun Li"
+    ],
+    "course_code": null,
+    "course_title": "Applied Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://math.pku.edu.cn/teachers/litj/notes/appl_stoch/lect2.pdf",
+    "id": "peking-applied-stochastic-analysis-lecture-2",
+    "title": "Applied Stochastic Analysis, Lecture 2: Random Variables",
+    "authors": [
+      "Tiejun Li"
+    ],
+    "course_code": null,
+    "course_title": "Applied Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://math.pku.edu.cn/teachers/litj/notes/appl_stoch/lect3.pdf",
+    "id": "peking-applied-stochastic-analysis-lecture-3",
+    "title": "Applied Stochastic Analysis, Lecture 3: Generation of RVs",
+    "authors": [
+      "Tiejun Li"
+    ],
+    "course_code": null,
+    "course_title": "Applied Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "numerical-analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://math.pku.edu.cn/teachers/litj/notes/appl_stoch/lect4.pdf",
+    "id": "peking-applied-stochastic-analysis-lecture-4",
+    "title": "Applied Stochastic Analysis, Lecture 4: Variance Reduction",
+    "authors": [
+      "Tiejun Li"
+    ],
+    "course_code": null,
+    "course_title": "Applied Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "numerical-analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://math.pku.edu.cn/teachers/litj/notes/appl_stoch/lect5.pdf",
+    "id": "peking-applied-stochastic-analysis-lecture-5",
+    "title": "Applied Stochastic Analysis, Lecture 5: Limit theorems",
+    "authors": [
+      "Tiejun Li"
+    ],
+    "course_code": null,
+    "course_title": "Applied Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://math.pku.edu.cn/teachers/litj/notes/appl_stoch/lect6.pdf",
+    "id": "peking-applied-stochastic-analysis-lecture-6",
+    "title": "Applied Stochastic Analysis, Lecture 6: Markov Chains",
+    "authors": [
+      "Tiejun Li"
+    ],
+    "course_code": null,
+    "course_title": "Applied Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://math.pku.edu.cn/teachers/litj/notes/appl_stoch/lect7.pdf",
+    "id": "peking-applied-stochastic-analysis-lecture-7",
+    "title": "Applied Stochastic Analysis, Lecture 7: Metropolis Algorithm",
+    "authors": [
+      "Tiejun Li"
+    ],
+    "course_code": null,
+    "course_title": "Applied Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "numerical-analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://math.pku.edu.cn/teachers/litj/notes/appl_stoch/lect8.pdf",
+    "id": "peking-applied-stochastic-analysis-lecture-8",
+    "title": "Applied Stochastic Analysis, Lecture 8: Multilevel sampling and KMC",
+    "authors": [
+      "Tiejun Li"
+    ],
+    "course_code": null,
+    "course_title": "Applied Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "numerical-analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://math.pku.edu.cn/teachers/litj/notes/appl_stoch/lect9.pdf",
+    "id": "peking-applied-stochastic-analysis-lecture-9",
+    "title": "Applied Stochastic Analysis, Lecture 9: Simulated Annealing and QMC",
+    "authors": [
+      "Tiejun Li"
+    ],
+    "course_code": null,
+    "course_title": "Applied Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "numerical-analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://math.pku.edu.cn/teachers/litj/notes/appl_stoch/lect10.pdf",
+    "id": "peking-applied-stochastic-analysis-lecture-10",
+    "title": "Applied Stochastic Analysis, Lecture 10: Random Walk and Brownian motion",
+    "authors": [
+      "Tiejun Li"
+    ],
+    "course_code": null,
+    "course_title": "Applied Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://math.pku.edu.cn/teachers/litj/notes/appl_stoch/lect11.pdf",
+    "id": "peking-applied-stochastic-analysis-lecture-11",
+    "title": "Applied Stochastic Analysis, Lecture 11: Stochastic Process and Brownian Motion",
+    "authors": [
+      "Tiejun Li"
+    ],
+    "course_code": null,
+    "course_title": "Applied Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://math.pku.edu.cn/teachers/litj/notes/appl_stoch/lect12.pdf",
+    "id": "peking-applied-stochastic-analysis-lecture-12",
+    "title": "Applied Stochastic Analysis, Lecture 12: Construction of BM and its properties",
+    "authors": [
+      "Tiejun Li"
+    ],
+    "course_code": null,
+    "course_title": "Applied Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://math.pku.edu.cn/teachers/litj/notes/appl_stoch/lect13.pdf",
+    "id": "peking-applied-stochastic-analysis-lecture-13",
+    "title": "Applied Stochastic Analysis, Lecture 13: SDE and Ito’s formula",
+    "authors": [
+      "Tiejun Li"
+    ],
+    "course_code": null,
+    "course_title": "Applied Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://math.pku.edu.cn/teachers/litj/notes/appl_stoch/lect14.pdf",
+    "id": "peking-applied-stochastic-analysis-lecture-14",
+    "title": "Applied Stochastic Analysis, Lecture 14: Connections with PDE",
+    "authors": [
+      "Tiejun Li"
+    ],
+    "course_code": null,
+    "course_title": "Applied Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://math.pku.edu.cn/teachers/litj/notes/appl_stoch/lect15.pdf",
+    "id": "peking-applied-stochastic-analysis-lecture-16",
+    "title": "Applied Stochastic Analysis, Lecture 16: Numerical SDEs: Basics",
+    "authors": [
+      "Tiejun Li"
+    ],
+    "course_code": null,
+    "course_title": "Applied Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "numerical-analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://math.pku.edu.cn/teachers/litj/notes/appl_stoch/lect16.pdf",
+    "id": "peking-applied-stochastic-analysis-lecture-17",
+    "title": "Applied Stochastic Analysis, Lecture 17: Numerical SDEs: Advanced topics",
+    "authors": [
+      "Tiejun Li"
+    ],
+    "course_code": null,
+    "course_title": "Applied Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "numerical-analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://math.pku.edu.cn/teachers/litj/notes/appl_stoch/lect18.pdf",
+    "id": "peking-applied-stochastic-analysis-lecture-18",
+    "title": "Applied Stochastic Analysis, Lecture 18: Path integral",
+    "authors": [
+      "Tiejun Li"
+    ],
+    "course_code": null,
+    "course_title": "Applied Stochastic Analysis",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "probability",
+      "analysis"
+    ],
+    "year": null,
+    "priority": 80
+  },
+  {
+    "url": "https://lchizat.github.io/files2021ot/lecture1.pdf",
+    "id": "paris-saclay-optimal-transport-2021-lecture-1",
+    "title": "Introduction to Optimal Transport Theory, Lecture 1: Monge and Kantorovich Problems: from Primal to Dual",
+    "authors": [
+      "Luca Nenna"
+    ],
+    "course_code": null,
+    "course_title": "Introduction to Optimal Transport Theory",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization",
+      "analysis",
+      "probability"
+    ],
+    "year": 2021,
+    "priority": 80
+  },
+  {
+    "url": "https://lchizat.github.io/files2021ot/lecture2.pdf",
+    "id": "paris-saclay-optimal-transport-2021-lecture-2",
+    "title": "Introduction to Optimal Transport Theory, Lecture 2: Optimality Conditions and Consequences",
+    "authors": [
+      "Lénaïc Chizat"
+    ],
+    "course_code": null,
+    "course_title": "Introduction to Optimal Transport Theory",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization",
+      "analysis",
+      "probability"
+    ],
+    "year": 2021,
+    "priority": 80
+  },
+  {
+    "url": "https://lchizat.github.io/files2021ot/lecture3.pdf",
+    "id": "paris-saclay-optimal-transport-2021-lecture-3",
+    "title": "Introduction to Optimal Transport Theory, Lecture 3: Entropic Optimal Transport and Numerics",
+    "authors": [
+      "Luca Nenna"
+    ],
+    "course_code": null,
+    "course_title": "Introduction to Optimal Transport Theory",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization",
+      "analysis",
+      "probability"
+    ],
+    "year": 2021,
+    "priority": 80
+  },
+  {
+    "url": "https://lchizat.github.io/files2021ot/lecture4.pdf",
+    "id": "paris-saclay-optimal-transport-2021-lecture-4",
+    "title": "Introduction to Optimal Transport Theory, Lecture 4: Wasserstein Space",
+    "authors": [
+      "Lénaïc Chizat"
+    ],
+    "course_code": null,
+    "course_title": "Introduction to Optimal Transport Theory",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization",
+      "analysis",
+      "probability"
+    ],
+    "year": 2021,
+    "priority": 80
+  },
+  {
+    "url": "https://lchizat.github.io/files2021ot/lecture5.pdf",
+    "id": "paris-saclay-optimal-transport-2021-lecture-5",
+    "title": "Introduction to Optimal Transport Theory, Lecture 5: Functionals over P(Ω)",
+    "authors": [
+      "Luca Nenna"
+    ],
+    "course_code": null,
+    "course_title": "Introduction to Optimal Transport Theory",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization",
+      "analysis",
+      "probability"
+    ],
+    "year": 2021,
+    "priority": 80
+  },
+  {
+    "url": "https://lchizat.github.io/files2021ot/lecture6.pdf",
+    "id": "paris-saclay-optimal-transport-2021-lecture-6",
+    "title": "Introduction to Optimal Transport Theory, Lecture 6: Divergences between Probability Measures",
+    "authors": [
+      "Lénaïc Chizat"
+    ],
+    "course_code": null,
+    "course_title": "Introduction to Optimal Transport Theory",
+    "level": "graduate",
+    "type": "lecture-notes",
+    "topics": [
+      "optimization",
+      "analysis",
+      "probability"
+    ],
+    "year": 2021,
+    "priority": 80
   }
 ]

@@ -483,7 +483,11 @@
       "https://people.maths.ox.ac.uk/gilesm/AIMS/index_AIMS.html",
       "https://people.maths.ox.ac.uk/gilesm/cuda/index.html",
       "https://people.maths.ox.ac.uk/gilesm/OpenMP/",
-      "https://people.maths.ox.ac.uk/bays/"
+      "https://people.maths.ox.ac.uk/bays/",
+      "https://people.maths.ox.ac.uk/greenbj/notes.html",
+      "https://people.maths.ox.ac.uk/mcgerty/",
+      "https://people.maths.ox.ac.uk/suli/",
+      "https://people.maths.ox.ac.uk/zilber/"
     ],
     "scope": [],
     "maxDepth": 0,
@@ -650,7 +654,10 @@
       "https://www.hairer.org/notes/",
       "https://www.ma.imperial.ac.uk/~mwl/m4p72/",
       "https://www.ma.imperial.ac.uk/~ejm/M3S4/",
-      "https://www.ma.imperial.ac.uk/~ejm/MSE201/"
+      "https://www.ma.imperial.ac.uk/~ejm/MSE201/",
+      "https://www.ma.imperial.ac.uk/~skdona/",
+      "https://www.ma.imperial.ac.uk/~svanstri/teaching.php",
+      "https://www.ma.imperial.ac.uk/~acorti/teaching.html"
     ],
     "scope": [],
     "maxDepth": 0,
@@ -749,7 +756,9 @@
       "https://blog.nus.edu.sg/sprekeler/lecture-materials/",
       "https://blog.nus.edu.sg/qianxiaoli/teaching/",
       "https://blog.nus.edu.sg/matzdq/teaching/",
-      "https://blog.nus.edu.sg/matbwz/ma5232-modeling-and-numerical-simulations-2/"
+      "https://blog.nus.edu.sg/matbwz/ma5232-modeling-and-numerical-simulations-2/",
+      "https://www.comp.nus.edu.sg/~fstephan/index.html",
+      "https://www.comp.nus.edu.sg/~fstephan/complexity.html"
     ],
     "scope": [],
     "notes": "www.math.nus.edu.sg is behind an Incapsula JS wall (not attempted). Seeds are NUS maths faculty pages on other NUS hosts: Frank Stephan's (Maths/CS joint) MA5219/MA3205/MA3219/MA6219 course pages on www.comp.nus.edu.sg (lecture-note books plus weekly homework PDFs), and blog.nus.edu.sg teaching pages of Wong Yan Loi, Timo Sprekeler, Qianxiao Li, De-Qi Zhang and Weizhu Bao. blog.nus.edu.sg PDF links 302-redirect to bpb-us-w2.wpmucdn.com (200 application/pdf) and its robots.txt sets Crawl-delay: 30.",
@@ -842,7 +851,8 @@
       "https://faculty.bicmr.pku.edu.cn/~wyang/ggt/2023.html",
       "https://faculty.bicmr.pku.edu.cn/~wyang/geom/index.html",
       "https://faculty.bicmr.pku.edu.cn/~wyang/geom2/index.html",
-      "https://faculty.bicmr.pku.edu.cn/~wyang/132382/index.html"
+      "https://faculty.bicmr.pku.edu.cn/~wyang/132382/index.html",
+      "https://math.pku.edu.cn/teachers/litj/LASA-2025.htm"
     ],
     "scope": [],
     "maxDepth": 0,
@@ -882,7 +892,10 @@
       "https://www.epfl.ch/labs/pde/fr/enseignement/equations-differentielles-ordinaires-2022-2/",
       "https://www.epfl.ch/labs/disopt/teaching/fall-2019-courses/graph-theory/",
       "https://www.epfl.ch/labs/disopt/teaching/metric-embeddings-fall-2022/",
-      "https://www.epfl.ch/labs/anchp/index-html/teaching/ala/"
+      "https://www.epfl.ch/labs/anchp/index-html/teaching/ala/",
+      "https://www.epfl.ch/labs/disopt/teaching/spring-2023-courses/integer-optimisation-spring-2023/",
+      "https://www.epfl.ch/labs/disopt/teaching/spring-2023-courses/discrete-optimisation/",
+      "https://www.epfl.ch/labs/disopt/teaching/spring-2021-courses/fine-grained/"
     ],
     "scope": [],
     "maxDepth": 0,
@@ -901,7 +914,8 @@
       "https://www.imo.universite-paris-saclay.fr/~jean-francois.le-gall/notes.html",
       "https://www.imo.universite-paris-saclay.fr/~jean-francois.le-gall/teaching.html",
       "https://www.imo.universite-paris-saclay.fr/~christophe.giraud/Orsay/HDPS.html",
-      "https://www.imo.universite-paris-saclay.fr/~christophe.giraud/Orsay/M2PS.html"
+      "https://www.imo.universite-paris-saclay.fr/~christophe.giraud/Orsay/M2PS.html",
+      "https://lchizat.github.io/ot2021orsay.html"
     ],
     "scope": [
       "http://www.math.u-psud.fr/%7Eharari/enseignement/",
