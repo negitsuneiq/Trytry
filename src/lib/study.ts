@@ -116,7 +116,7 @@ const DEFS: PathDef[] = [
       {
         title: { tr: 'Fonksiyonel analiz', en: 'Functional analysis' },
         why: { tr: 'Sonsuz boyutta doğrusal cebir: Banach ve Hilbert uzayları.', en: 'Linear algebra in infinite dimensions: Banach and Hilbert spaces.' },
-        courses: ['mit-18-102', 'princeton-mat-520'],
+        courses: ['mit-18-102', 'berkeley-math-202b', 'princeton-mat-520'],
       },
       {
         title: { tr: 'Fourier ve harmonik analiz', en: 'Fourier and harmonic analysis' },
@@ -155,7 +155,7 @@ const DEFS: PathDef[] = [
       {
         title: { tr: 'Temsil teorisi', en: 'Representation theory' },
         why: { tr: 'Grupları matrislerle görmek.', en: 'Seeing groups through matrices.' },
-        courses: ['mit-18-712', 'oxford-b2-1'],
+        courses: ['mit-18-712', 'oxford-b2-1', 'berkeley-math-252'],
         book: 'book-grabowski-representation-theory',
       },
       {
@@ -183,7 +183,7 @@ const DEFS: PathDef[] = [
       {
         title: { tr: 'Temel sayılar teorisi', en: 'Elementary number theory' },
         why: { tr: 'Asallar, kongrüanslar ve ikinci dereceden karşılıklılık. Ağır bir ön bilgi istemez.', en: 'Primes, congruences and quadratic reciprocity, with no heavy prerequisites.' },
-        courses: ['mit-18-781'],
+        courses: ['mit-18-781', 'berkeley-math-115', 'imperial-m3p14'],
         book: 'book-crisman-number-theory-in-context',
       },
       {
@@ -237,12 +237,12 @@ const DEFS: PathDef[] = [
       {
         title: { tr: 'Temel grup ve örtü uzayları', en: 'The fundamental group and covering spaces' },
         why: { tr: 'Bir uzaydaki delikleri cebirle saymak.', en: 'Counting the holes of a space with algebra.' },
-        courses: ['harvard-math-131', 'mit-18-905'],
+        courses: ['harvard-math-131', 'mit-18-905', 'imperial-m3p21'],
       },
       {
         title: { tr: 'Türevlenebilir manifoldlar', en: 'Smooth manifolds' },
         why: { tr: 'Hesabı eğri uzaylara taşımak.', en: 'Taking calculus to curved spaces.' },
-        courses: ['peking-differential-topology', 'mit-18-101', 'toronto-mat-1300', 'mit-18-965'],
+        courses: ['peking-differential-topology', 'berkeley-math-141', 'mit-18-101', 'toronto-mat-1300', 'mit-18-965'],
       },
       {
         title: { tr: 'Lie grupları', en: 'Lie groups' },
@@ -276,12 +276,12 @@ const DEFS: PathDef[] = [
       {
         title: { tr: 'İstatistik', en: 'Statistics' },
         why: { tr: 'Tahmin, güven aralığı ve hipotez testi, gerekçeleriyle.', en: 'Estimation, confidence intervals and tests, with their reasons.' },
-        courses: ['mit-18-650', 'mit-18-443', 'mit-18-655'],
+        courses: ['mit-18-650', 'mit-18-443', 'toronto-sta-302', 'berkeley-stat-210a', 'mit-18-655'],
       },
       {
         title: { tr: 'Stokastik süreçler', en: 'Stochastic processes' },
         why: { tr: 'Zamanla değişen rastlantı: Markov zincirleri ve martingaller.', en: 'Chance that unfolds in time: Markov chains and martingales.' },
-        courses: ['mit-18-445', 'nyu-stochastic-processes'],
+        courses: ['mit-18-445', 'nyu-stochastic-processes', 'caltech-acm-217'],
       },
       {
         title: { tr: 'Ölçü teorisiyle olasılık', en: 'Probability with measure theory' },
@@ -329,7 +329,7 @@ const DEFS: PathDef[] = [
       {
         title: { tr: 'Optimizasyon', en: 'Optimization' },
         why: { tr: 'En iyi seçeneği bulmak: doğrusal ve konveks problemler.', en: 'Finding the best option: linear and convex problems.' },
-        courses: ['mit-15-093j', 'mit-6-253', 'mit-6-079', 'toronto-apm-236'],
+        courses: ['mit-15-093j', 'mit-6-253', 'mit-6-079', 'princeton-ele-522', 'ucla-math-164', 'toronto-apm-236'],
       },
       {
         title: { tr: 'Denklemleri bilgisayarda çözmek', en: 'Solving PDEs by computer' },
@@ -350,7 +350,7 @@ const DEFS: PathDef[] = [
       {
         title: { tr: 'Ayrık matematik', en: 'Discrete mathematics' },
         why: { tr: 'Sayma, olasılık, çizgeler ve algoritmalar tek derste.', en: 'Counting, probability, graphs and algorithms in one course.' },
-        courses: ['mit-18-200', 'mit-18-310'],
+        courses: ['mit-18-200', 'toronto-mat344', 'mit-18-310'],
         book: 'book-levin-discrete-mathematics-open-introduction',
       },
       {
