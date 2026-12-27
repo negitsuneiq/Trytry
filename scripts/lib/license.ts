@@ -35,7 +35,7 @@ const CC_TEXT: [RegExp, License][] = [
 
 /** MIT OCW and similar: third-party items carved out of the course licence. */
 const EXCLUSION = /(excluded from (?:our|the) Creative Commons license|not covered by (?:the|this|our) (?:Creative Commons|CC) licen[cs]e|used with permission|courtesy of [^.]{0,80}\. used with permission)/i;
-const ARR = /(all rights reserved|may not be (?:reproduced|redistributed|copied)|do not (?:redistribute|distribute|post|share)|for (?:the )?(?:personal|private) use of (?:students|enrolled))/i;
+const ARR = /(all rights reserved|may not be (?:reproduced|redistributed|copied,? (?:or|without|for))|do not (?:redistribute|distribute|post|share)|for (?:the )?(?:personal|private) use of (?:students|enrolled))/i;
 const PUBLIC_DOMAIN = /(?:is in|placed (?:in|into)|dedicated to) the public domain/i;
 
 /** The licence exactly as versioned in the source; a version we cannot name (e.g. 1.0) is `unknown`, never rounded. */
