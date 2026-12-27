@@ -28,6 +28,10 @@ for (const line of GLOSSARY.split('\n')) {
   MAX_PHRASE = Math.max(MAX_PHRASE, key.split(' ').length);
 }
 const GLOSS_KEYS = [...GLOSS.keys()];
+/** Folded Turkish word → its normal spelling, for the words of the glossary. */
+const TR_WORDS = new Map<string, string>();
+for (const line of GLOSSARY.split('\n'))
+  if (line.includes('=')) for (const w of line.split('=')[0].trim().split(/\s+/)) TR_WORDS.set(fold(w), w);
 
 /** Turkish plural / possessive endings, tried on the last word when the exact form is unknown. */
 const STEMS = (w: string): string[] => {
@@ -132,6 +136,12 @@ export function buildCourseIndex(recs: CourseRec[], cfg: CardCfg): Doc[] {
   });
 }
 
+/** The same kind of record for lists with their own data (the building, the books page). */
+export function makeDoc(x: { code?: string | null; title: string; people?: string; rest?: string }): Doc {
+  const code = x.code ?? '';
+  return { f: [words(code), words(x.title), words(x.people ?? ''), [], words(x.rest ?? '')], code: fold(code).replace(/[^a-z0-9]/g, '') };
+}
+
 /** Type labels in both languages, whichever page language is active. */
 const TYPE_TR: Record<string, string> = {
   'lecture-notes': 'ders notları ders notu',
@@ -184,3 +194,76 @@ export function scoreDoc(d: Doc, q: Query): number {
   }
   return total;
 }
+
+// ── Typing mistakes ────────────────────────────────────────────────────────
+/** Edits between two words (a swap of neighbours counts as one), or `max + 1` when there are more. */
+export function distance(a: string, b: string, max: number): number {
+  if (Math.abs(a.length - b.length) > max) return max + 1;
+  let before: number[] = [];
+  let prev = Array.from({ length: b.length + 1 }, (_, j) => j);
+  for (let i = 1; i <= a.length; i++) {
+    const row = [i];
+    let least = i;
+    for (let j = 1; j <= b.length; j++) {
+      let d = Math.min(prev[j] + 1, row[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) d = Math.min(d, before[j - 2] + 1);
+      row.push(d);
+      if (d < least) least = d;
+    }
+    if (least > max) return max + 1;
+    before = prev;
+    prev = row;
+  }
+  return prev[b.length];
+}
+
+const VOCAB = new WeakMap<Doc[], Map<string, number>>();
+function vocabulary(docs: Doc[]): Map<string, number> {
+  let v = VOCAB.get(docs);
+  if (!v) {
+    v = new Map();
+    for (const d of docs) for (const f of d.f) for (const w of f) if (w.length > 3 && !/\d/.test(w)) v.set(w, (v.get(w) ?? 0) + 1);
+    VOCAB.set(docs, v);
+  }
+  return v;
+}
+
+/** The query with its unknown words replaced by the nearest known ones, or null when there is nothing to correct. */
+function correct(raw: string, docs: Doc[]): string | null {
+  const vocab = vocabulary(docs);
+  let changed = false;
+  const out = words(raw).map((w) => {
+    if (w.length < 4 || /\d/.test(w)) return w;
+    if (STEMS(w).some((x) => TR_WORDS.has(x))) return w;
+    for (const v of vocab.keys()) if (v.startsWith(w)) return w;
+    const max = w.length > 8 ? 2 : 1;
+    let pick = '';
+    let score = Infinity;
+    const weigh = (v: string, n: number) => {
+      const d = distance(w, v, max);
+      if (d > max) return;
+      // Fewest edits first, then the same first letter, then the more common word.
+      const sc = d * 10 + (v[0] === w[0] ? 0 : 5) - Math.min(n, 1000) / 1000;
+      if (sc < score) [score, pick] = [sc, v];
+    };
+    for (const [v, n] of vocab) weigh(v, n);
+    for (const v of TR_WORDS.keys()) if (v.length > 3) weigh(v, 0);
+    if (!pick) return w;
+    changed = true;
+    return TR_WORDS.get(pick) ?? pick;
+  });
+  return changed ? out.join(' ') : null;
+}
+
+/** The query as typed when it matches something, otherwise as corrected (`fixed`) when that does. */
+export function resolveQuery(raw: string, docs: Doc[]): { query: Query | null; fixed: string | null } {
+  const query = parseQuery(raw);
+  const hits = (q: Query) => docs.some((d) => scoreDoc(d, q) >= 0);
+  if (!query || hits(query)) return { query, fixed: null };
+  const fixed = correct(raw, docs);
+  const again = fixed ? parseQuery(fixed) : null;
+  return again && hits(again) ? { query: again, fixed } : { query, fixed: null };
+}
+
+/** "No results for X. Showing Y instead." */
+export const fixedNote = (tpl: string, typed: string, fixed: string) => tpl.replace(/\{(q|s)\}/g, (_, k) => (k === 'q' ? typed : fixed));

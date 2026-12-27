@@ -1,7 +1,7 @@
 // Course search over the building. It works before (and without) the film:
 // results are links to course pages, which the film turns into "fly to the book".
 
-import { fold } from '../search';
+import { fixedNote, makeDoc, resolveQuery, scoreDoc, type Doc } from '../search';
 import { COL } from './art.js';
 import type { BinaCourse, BinaFloor } from '../../lib/bina';
 
@@ -34,7 +34,8 @@ export function wireSearch(stage: HTMLElement, cfg: BinaCfg, open: (slug: string
   const input = stage.querySelector<HTMLInputElement>('[data-q]')!;
   const box = stage.querySelector<HTMLElement>('[data-res]')!;
   const floorOf = new Map(cfg.floors.map((f, i) => [f.s, i]));
-  let index: { all: string; title: string; c: BinaCourse }[] | null = null;
+  let courses: BinaCourse[] = [];
+  let index: Doc[] | null = null;
 
   const row = (c: BinaCourse) => {
     const i = floorOf.get(c.u)!;
@@ -59,16 +60,16 @@ export function wireSearch(stage: HTMLElement, cfg: BinaCfg, open: (slug: string
   };
 
   const run = async () => {
-    const q = fold(input.value.trim()).split(/\s+/).filter(Boolean);
+    const typed = input.value.trim();
     if (!index) {
       try {
-        index = (await loadCourses(cfg)).map((c) => ({
-          all: fold([c.t, c.k, c.i.join(' '), cfg.floors[floorOf.get(c.u)!].k, cfg.topics[c.p[0]]].join(' ')),
-          title: fold(c.t),
-          c,
-        }));
+        courses = await loadCourses(cfg);
+        index = courses.map((c) => {
+          const floor = cfg.floors[floorOf.get(c.u)!];
+          return makeDoc({ code: c.k, title: c.t, people: c.i.join(' '), rest: [floor.k, floor.n, ...c.p.map((p) => cfg.topics[p])].join(' ') });
+        });
       } catch {
-        if (q.length) {
+        if (typed) {
           box.replaceChildren(el('p', cfg.s.searchFailed));
           box.hidden = false;
         }
@@ -76,15 +77,18 @@ export function wireSearch(stage: HTMLElement, cfg: BinaCfg, open: (slug: string
       }
       return run(); // the text may have changed meanwhile
     }
-    if (!q.length) {
+    const { query, fixed } = resolveQuery(typed, index);
+    if (!query) {
       box.hidden = true;
       return;
     }
     const hits = index
-      .filter((x) => q.every((w) => x.all.includes(w)))
-      .sort((a, b) => Number(b.title.startsWith(q[0])) - Number(a.title.startsWith(q[0])) || b.c.d.length - a.c.d.length)
+      .map((d, i) => ({ c: courses[i], score: scoreDoc(d, query) }))
+      .filter((x) => x.score >= 0)
+      .sort((a, b) => b.score - a.score || b.c.d.length - a.c.d.length)
       .slice(0, 12);
     box.replaceChildren(...(hits.length ? hits.map((h) => row(h.c)) : [el('p', cfg.s.searchNone)]));
+    if (fixed) box.prepend(el('p', fixedNote(cfg.s.searchFixed, typed, fixed)));
     box.hidden = false;
   };
 
@@ -99,7 +103,7 @@ export function wireSearch(stage: HTMLElement, cfg: BinaCfg, open: (slug: string
   });
   box.addEventListener('keydown', (e) => {
     const at = document.activeElement;
-    const to = e.key === 'ArrowDown' ? at?.nextElementSibling : e.key === 'ArrowUp' ? (at?.previousElementSibling ?? input) : null;
+    const to = e.key === 'ArrowDown' ? at?.nextElementSibling : e.key === 'ArrowUp' ? (at?.previousElementSibling?.closest('a') ?? input) : null;
     if (!to) return;
     e.preventDefault();
     (to as HTMLElement).focus();

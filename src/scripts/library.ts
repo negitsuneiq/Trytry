@@ -5,7 +5,7 @@
 
 import { appendCards, loadIndex, readCfg } from './cards';
 import { BATCH, createPager } from './pager';
-import { buildCourseIndex, buildIndex, parseQuery, scoreDoc } from './search';
+import { buildCourseIndex, buildIndex, fixedNote, resolveQuery, scoreDoc } from './search';
 import { appendCourseCards, loadCourses, readCourseCfg, stripRowHtml } from './courseCards';
 import type { CardRec } from '../lib/cardRec';
 import type { CourseRec } from '../lib/courseRec';
@@ -77,6 +77,7 @@ function setup(root: HTMLElement, grid: HTMLElement, cfg: ReturnType<typeof read
   const docs = buildIndex(recs, cfg);
   const haveCourses = !!ccfg && crecs.length > 0;
   const cdocs = haveCourses ? buildCourseIndex(crecs, cfg) : [];
+  const all = [...cdocs, ...docs];
   const switcher = root.querySelector<HTMLElement>('[data-view-switch]');
   const viewBtns = [...(switcher?.querySelectorAll<HTMLButtonElement>('[data-view]') ?? [])];
   const strip = root.querySelector<HTMLElement>('[data-strip]')!;
@@ -101,12 +102,16 @@ function setup(root: HTMLElement, grid: HTMLElement, cfg: ReturnType<typeof read
     },
   });
   const none = root.querySelector<HTMLElement>('[data-none]')!;
+  const noneMsg = none.querySelector<HTMLElement>('[data-none-msg]')!;
+  const noneHint = none.querySelector<HTMLElement>('.none-h')!;
+  const toDocs = [...root.querySelectorAll<HTMLButtonElement>('[data-to-docs]')];
   const clearQ = root.querySelector<HTMLButtonElement>('[data-clear-q]')!;
   const clearF = root.querySelector<HTMLButtonElement>('[data-clear-f]')!;
   const toggle = root.querySelector<HTMLButtonElement>('[data-fs-toggle]')!;
   const panel = root.querySelector<HTMLElement>('[data-panel]')!;
   const activeCount = root.querySelector<HTMLElement>('[data-active-count]')!;
   const chips = root.querySelector<HTMLElement>('[data-active]')!;
+  const fixedEl = root.querySelector<HTMLElement>('[data-fixed]')!;
   const showResults = root.querySelector<HTMLElement>('[data-show-results]')!;
 
   // URL → controls
@@ -138,7 +143,9 @@ function setup(root: HTMLElement, grid: HTMLElement, cfg: ReturnType<typeof read
   const apply = () => {
     syncView();
     const query = q.value.trim();
-    const parsed = parseQuery(query);
+    const { query: parsed, fixed } = resolveQuery(query, all);
+    fixedEl.hidden = !fixed;
+    fixedEl.textContent = fixed ? fixedNote(fixedEl.dataset.template!, query, fixed) : '';
     const active = Object.fromEntries(FACETS.map((k) => [k, selected(k)]));
     const hostedOn = hosted.checked;
 
@@ -169,7 +176,8 @@ function setup(root: HTMLElement, grid: HTMLElement, cfg: ReturnType<typeof read
 
     const scores = new Map<string, number>();
     const visible: CardRec[] = [];
-    if (view === 'docs') {
+    // In the course view a query also counts its documents, so a term that only lecture titles use is not a dead end.
+    if (view === 'docs' || parsed) {
       if (parsed) {
         for (let k = 0; k < recs.length; k++) {
           const sc = scoreDoc(docs[k], parsed);
@@ -228,6 +236,13 @@ function setup(root: HTMLElement, grid: HTMLElement, cfg: ReturnType<typeof read
     countLabel.textContent = tpl(countLabel, n === 1).replace(/\d+/, String(n));
     showResults.textContent = tpl(showResults, n === 1).replace(/\d+/, String(n));
     none.hidden = n > 0;
+    const also = view === 'courses' && parsed ? visible.length : 0;
+    for (const b of toDocs) {
+      b.hidden = !also;
+      b.textContent = also ? (also === 1 ? b.dataset.one! : b.dataset.many!).replace(/\d+/, String(also)) : '';
+    }
+    noneHint.hidden = also > 0;
+    noneMsg.textContent = also ? noneMsg.dataset.course! : noneMsg.dataset.any!;
 
     // Active filters, shown (and removable) outside the panel.
     const picked: { label: string; input: HTMLInputElement }[] = [];
@@ -273,6 +288,12 @@ function setup(root: HTMLElement, grid: HTMLElement, cfg: ReturnType<typeof read
     apply();
   };
   viewBtns.forEach((b) => b.addEventListener('click', () => setView(b.dataset.view as View)));
+  toDocs.forEach((b) =>
+    b.addEventListener('click', () => {
+      setView('docs');
+      viewBtns.find((v) => v.dataset.view === 'docs')?.focus({ preventScroll: true });
+    }),
+  );
   stripAll.addEventListener('click', () => {
     setView('courses');
     root.querySelector('.status')?.scrollIntoView({ block: 'start' });

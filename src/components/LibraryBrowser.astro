@@ -139,7 +139,9 @@ const groups = [
         <p class="mono muted count" aria-live="polite" data-count-label data-template-one={s.library.results(1)} data-template={s.library.results(2)} data-template-one-c={s.library.courseResults(1)} data-template-c={s.library.courseResults(2)}>
           {defaultView === 'courses' && hasCourses ? s.library.courseResults(courses.length) : s.library.results(documents.length)}
         </p>
+        <button class="mono link-u" type="button" hidden data-to-docs data-one={s.library.alsoDocs(1)} data-many={s.library.alsoDocs(2)}></button>
         <ul class="active" data-active data-remove={s.library.removeFilter} />
+        <p class="fixed" aria-live="polite" hidden data-fixed data-template={s.library.fixed}></p>
       </div>
 
       <div class="results">
@@ -160,9 +162,10 @@ const groups = [
         </noscript>
         <LoadMore lang={lang} />
         <div class="none" hidden data-none>
-          <p class="none-t" data-none-msg>{s.library.noResults}</p>
+          <p class="none-t" data-none-msg data-any={s.library.noResults} data-course={s.library.noCourse}>{s.library.noResults}</p>
           <p class="none-h" data-none-extra>{s.library.noResultsHint}</p>
           <div class="none-act" data-none-extra>
+            <button class="btn btn-sm btn-primary" type="button" hidden data-to-docs data-one={s.library.showDocs(1)} data-many={s.library.showDocs(2)}></button>
             <button class="btn btn-sm" type="button" data-clear-q hidden>{s.library.clearSearch}</button>
             <button class="btn btn-sm" type="button" data-clear-f hidden>{s.library.clear}</button>
           </div>
@@ -467,6 +470,15 @@ const groups = [
     gap: 10px 16px;
     min-height: 34px;
     margin: 16px 0 24px;
+  }
+  .status > .link-u {
+    padding: 0;
+    color: var(--fg);
+  }
+  .fixed {
+    flex-basis: 100%;
+    margin: 0;
+    color: var(--fg-muted);
   }
   /* View switch: the same pill as the language switch in the header. */
   .seg {

@@ -51,12 +51,13 @@ const topicOptions = TOPICS.filter((tp) => books.some((bk) => bk.topics.includes
                 {b.results(books.length)}
               </p>
               <button class="btn btn-sm" type="button" data-clear hidden>{b.clear}</button>
+              <p class="fixed" aria-live="polite" hidden data-fixed data-template={s.library.fixed}></p>
             </div>
 
             <ul class="list">
               {
                 books.map((bk) => (
-                  <li class="book" data-book data-topics={bk.topics.join(' ')} data-search={`${bk.title} ${bk.authors.join(' ')}`.toLowerCase()}>
+                  <li class="book" data-book data-topics={bk.topics.join(' ')} data-title={bk.title} data-by={bk.authors.join(' ')}>
                     <article>
                       <p class="mono meta">
                         <span>{s.levels[bk.level]}</span>
@@ -172,11 +173,16 @@ const topicOptions = TOPICS.filter((tp) => books.some((bk) => bk.topics.includes
   }
   .status {
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-between;
     gap: 16px;
     min-height: 56px;
     padding-block: 8px;
+  }
+  .fixed {
+    flex-basis: 100%;
+    color: var(--fg-muted);
   }
   .status .btn[hidden] {
     display: none;
